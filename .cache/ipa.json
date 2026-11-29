@@ -25448,5 +25448,15 @@
     "size": 1080631470,
     "modified": "2026-11-28T13:31:52.262+08:00",
     "file_name": "地球末日_生存_1.54.2_全功能版.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Reloc_1.0.5_虚拟定位.ipa": {
+    "bundle_id": "dev.reloc.ios",
+    "version": "1.0.5",
+    "build": "6",
+    "name": "Reloc",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Reloc_1.0.5_虚拟定位.ipa",
+    "size": 3777311,
+    "modified": "2026-11-29T08:37:58.234+08:00",
+    "file_name": "Reloc_1.0.5_虚拟定位.ipa"
   }
 }

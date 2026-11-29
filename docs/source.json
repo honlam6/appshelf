@@ -18,11 +18,19 @@
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "App Shelf",
-      "subtitle": "Reloc_1.0.5_虚拟定位_最低支持iOS16.0+系统.ipa",
-      "localizedDescription": "Reloc_1.0.5_虚拟定位_最低支持iOS16.0+系统.ipa",
+      "subtitle": "Reloc_1.0.5_虚拟定位.ipa",
+      "localizedDescription": "Reloc_1.0.5_虚拟定位.ipa",
       "iconURL": "https://appshelf-egm.pages.dev/icons/dev.reloc.ios.png",
       "tintColor": "#6385ef",
       "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "6",
+          "date": "2026-11-29",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FReloc_1.0.5_%E8%99%9A%E6%8B%9F%E5%AE%9A%E4%BD%8D.ipa",
+          "size": 3777311,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.0.5",
           "buildVersion": "6",
@@ -11582,14 +11590,6 @@
           "date": "2026-06-17",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F3%2F%E8%81%8C%E4%B8%9A%E6%A3%92%E7%90%839_3.9.2.ipa",
           "size": 288682136,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.9.1",
-          "buildVersion": "541",
-          "date": "2026-06-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F3%2F%E8%81%8C%E4%B8%9A%E6%A3%92%E7%90%839_3.9.1.ipa",
-          "size": 288899076,
           "minOSVersion": "14.0"
         }
       ]
