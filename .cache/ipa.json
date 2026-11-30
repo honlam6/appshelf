@@ -25458,5 +25458,115 @@
     "size": 3777311,
     "modified": "2026-11-29T08:37:58.234+08:00",
     "file_name": "Reloc_1.0.5_虚拟定位.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/电影猎手_3.1.2.4.ipa": {
+    "bundle_id": "com.zan.quotes",
+    "version": "3.1.2.4",
+    "build": "8",
+    "name": "电影猎手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/电影猎手_3.1.2.4.ipa",
+    "size": 37544283,
+    "modified": "2026-11-30T09:43:31.417+08:00",
+    "file_name": "电影猎手_3.1.2.4.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/七龙珠：爆裂激战_6.7.0.ipa": {
+    "bundle_id": "jp.co.bandainamcogames.BNGI0211",
+    "version": "6.7.0",
+    "build": "470.0",
+    "name": "七龙珠：爆裂激战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/七龙珠：爆裂激战_6.7.0.ipa",
+    "size": 329150973,
+    "modified": "2026-11-30T09:49:01.12+08:00",
+    "file_name": "七龙珠：爆裂激战_6.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/APP_2.8.0@com.pxx917144686.App.ipa": {
+    "bundle_id": "com.pxx917144686.App",
+    "version": "2.8.0",
+    "build": "5",
+    "name": "APP",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/APP_2.8.0@com.pxx917144686.App.ipa",
+    "size": 58353623,
+    "modified": "2026-11-30T09:41:34.944+08:00",
+    "file_name": "APP_2.8.0@com.pxx917144686.App.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/小红书_9.55@com.xingin.discover.ipa": {
+    "bundle_id": "com.xingin.discover",
+    "version": "9.55",
+    "build": "9550815",
+    "name": "小红书",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/小红书_9.55@com.xingin.discover.ipa",
+    "size": 218830619,
+    "modified": "2026-11-30T09:43:39.814+08:00",
+    "file_name": "小红书_9.55@com.xingin.discover.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/uzn1.8.0.ipa": {
+    "bundle_id": "com.example.uzn",
+    "version": "1.8.0",
+    "build": "21",
+    "name": "UZN",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/uzn1.8.0.ipa",
+    "size": 56146635,
+    "modified": "2026-11-30T11:39:40.077+08:00",
+    "file_name": "uzn1.8.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音pro_41.3.0.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme😡",
+    "version": "41.3.0",
+    "build": "413036",
+    "name": "抖音pro",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音pro_41.3.0.ipa",
+    "size": 713054056,
+    "modified": "2026-11-30T09:42:32.57+08:00",
+    "file_name": "抖音pro_41.3.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.3.0@com.ss.iphone.ugc.Aweme.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme",
+    "version": "41.3.0",
+    "build": "413036",
+    "name": "抖音",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.3.0@com.ss.iphone.ugc.Aweme.ipa",
+    "size": 732013229,
+    "modified": "2026-11-30T09:42:42.142+08:00",
+    "file_name": "抖音_41.3.0@com.ss.iphone.ugc.Aweme.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/冷酷灵魂_8.7.0.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.7.0",
+    "build": "807000813",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/冷酷灵魂_8.7.0.ipa",
+    "size": 426409289,
+    "modified": "2026-11-30T09:49:00.771+08:00",
+    "file_name": "冷酷灵魂_8.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/地球末日：生存之战_1.54.2.ipa": {
+    "bundle_id": "zombie.survival.craft.z",
+    "version": "1.54.2",
+    "build": "989",
+    "name": "地球末日：生存之战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/地球末日：生存之战_1.54.2.ipa",
+    "size": 1102558001,
+    "modified": "2026-11-30T09:50:02.458+08:00",
+    "file_name": "地球末日：生存之战_1.54.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Reloc虚拟定位_1.0.7版.ipa": {
+    "bundle_id": "dev.reloc.ios",
+    "version": "1.0.7",
+    "build": "8",
+    "name": "Reloc",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Reloc虚拟定位_1.0.7版.ipa",
+    "size": 4749498,
+    "modified": "2026-11-30T10:04:15.716+08:00",
+    "file_name": "Reloc虚拟定位_1.0.7版.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.30@com.taobao.fleamarket.ipa": {
+    "bundle_id": "com.taobao.fleamarket",
+    "version": "7.29.30",
+    "build": "60293898",
+    "name": "闲鱼",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.30@com.taobao.fleamarket.ipa",
+    "size": 185620602,
+    "modified": "2026-11-30T09:41:15.029+08:00",
+    "file_name": "闲鱼_7.29.30@com.taobao.fleamarket.ipa"
   }
 }
