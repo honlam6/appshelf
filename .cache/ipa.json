@@ -25748,5 +25748,125 @@
     "size": 542535431,
     "modified": "2026-12-01T00:56:43.016+08:00",
     "file_name": "微信_8.0.79官替美化版1201.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/刀锋养成_1.84.1.ipa": {
+    "bundle_id": "com.mobirix.mbbi",
+    "version": "1.84.1",
+    "build": "1",
+    "name": "刀锋养成",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/刀锋养成_1.84.1.ipa",
+    "size": 393784299,
+    "modified": "2026-12-01T10:33:39.596+08:00",
+    "file_name": "刀锋养成_1.84.1.ipa"
+  },
+  "/苹果应用 - Appstore apps/Reloc_1.0.7_最低支持iOS16.0+系统.ipa": {
+    "bundle_id": "dev.reloc.ios",
+    "version": "1.0.7",
+    "build": "8",
+    "name": "Reloc",
+    "path": "/苹果应用 - Appstore apps/Reloc_1.0.7_最低支持iOS16.0+系统.ipa",
+    "size": 4749498,
+    "modified": "2026-12-01T09:37:10.773+08:00",
+    "file_name": "Reloc_1.0.7_最低支持iOS16.0+系统.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/求生合并_1.59.1.ipa": {
+    "bundle_id": "com.stickyhands.mergesurvival",
+    "version": "1.59.1",
+    "build": "100",
+    "name": "求生合并",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/求生合并_1.59.1.ipa",
+    "size": 1059149024,
+    "modified": "2026-12-01T10:38:34.539+08:00",
+    "file_name": "求生合并_1.59.1.ipa"
+  },
+  "/巨魔商店 - TrollStore/台球世界_9.9101_全功能_巨魔专用.ipa": {
+    "bundle_id": "com.dreamtop.DevelopBall8",
+    "version": "6.9101",
+    "build": "6.91",
+    "name": "台球世界",
+    "path": "/巨魔商店 - TrollStore/台球世界_9.9101_全功能_巨魔专用.ipa",
+    "size": 258710282,
+    "modified": "2026-12-01T09:37:17.806+08:00",
+    "file_name": "台球世界_9.9101_全功能_巨魔专用.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/大师兄影视_5.3.0.ipa": {
+    "bundle_id": "com.qiu.okw.opg.mhunfu",
+    "version": "5.3.0",
+    "build": "5302",
+    "name": "大师兄影视",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/大师兄影视_5.3.0.ipa",
+    "size": 39593719,
+    "modified": "2026-12-01T10:30:10.219+08:00",
+    "file_name": "大师兄影视_5.3.0.ipa"
+  },
+  "/苹果应用 - Appstore apps/手动挡停车2_1.4.7_所有车辆可购买，包括高级付费等.ipa": {
+    "bundle_id": "com.olzhas.carparking.multyplayer2.ios",
+    "version": "1.4.7",
+    "build": "139",
+    "name": "Car Parking 2",
+    "path": "/苹果应用 - Appstore apps/手动挡停车2_1.4.7_所有车辆可购买，包括高级付费等.ipa",
+    "size": 3139469626,
+    "modified": "2026-12-01T09:39:01.848+08:00",
+    "file_name": "手动挡停车2_1.4.7_所有车辆可购买，包括高级付费等.ipa"
+  },
+  "/苹果应用 - Appstore apps/WQFiles_0.9.30_支持iOS26～iOS27.3Beta1.ipa": {
+    "bundle_id": "cz.kolbi.wqfiles",
+    "version": "0.9.30",
+    "build": "115",
+    "name": "WQ Files",
+    "path": "/苹果应用 - Appstore apps/WQFiles_0.9.30_支持iOS26～iOS27.3Beta1.ipa",
+    "size": 2268148,
+    "modified": "2026-12-01T09:37:10.833+08:00",
+    "file_name": "WQFiles_0.9.30_支持iOS26～iOS27.3Beta1.ipa"
+  },
+  "/苹果应用 - Appstore apps/Reloc_1.0.6_最低支持iOS16.0+系统.ipa": {
+    "bundle_id": "dev.reloc.ios",
+    "version": "1.0.6",
+    "build": "7",
+    "name": "Reloc",
+    "path": "/苹果应用 - Appstore apps/Reloc_1.0.6_最低支持iOS16.0+系统.ipa",
+    "size": 4452977,
+    "modified": "2026-12-01T09:37:10.819+08:00",
+    "file_name": "Reloc_1.0.6_最低支持iOS16.0+系统.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/QQ_9.3.90.ipa": {
+    "bundle_id": "com.tencent.mqq.watchapp",
+    "version": "9.3.90",
+    "build": "9.3.90.610",
+    "name": "QQ",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/QQ_9.3.90.ipa",
+    "size": 387517941,
+    "modified": "2026-12-01T11:45:35.523+08:00",
+    "file_name": "QQ_9.3.90.ipa"
+  },
+  "/苹果应用 - Appstore apps/猛鬼宿舍_2.5.9_无限道具金币无敌等.ipa": {
+    "bundle_id": "com.mihuan.haunteddorm",
+    "version": "2.5.9",
+    "build": "13",
+    "name": "mgss",
+    "path": "/苹果应用 - Appstore apps/猛鬼宿舍_2.5.9_无限道具金币无敌等.ipa",
+    "size": 78382373,
+    "modified": "2026-12-01T09:37:08.671+08:00",
+    "file_name": "猛鬼宿舍_2.5.9_无限道具金币无敌等.ipa"
+  },
+  "/苹果应用 - Appstore apps/8球台球_56.35.0_全功能.ipa": {
+    "bundle_id": "com.miniclip.8ballpoolmult36",
+    "version": "56.28.2",
+    "build": "5313",
+    "name": "8 Ball Pool",
+    "path": "/苹果应用 - Appstore apps/8球台球_56.35.0_全功能.ipa",
+    "size": 158911264,
+    "modified": "2026-12-01T09:37:09.489+08:00",
+    "file_name": "8球台球_56.35.0_全功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/小红书_9.57_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa": {
+    "bundle_id": "com.xingin.discover",
+    "version": "9.57",
+    "build": "9570853",
+    "name": "小红书",
+    "path": "/苹果应用 - Appstore apps/小红书_9.57_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa",
+    "size": 220176068,
+    "modified": "2026-12-01T09:37:01.951+08:00",
+    "file_name": "小红书_9.57_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa"
   }
 }
