@@ -25868,5 +25868,15 @@
     "size": 220176068,
     "modified": "2026-12-01T09:37:01.951+08:00",
     "file_name": "小红书_9.57_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/抖音_41.3.0_插件版.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme",
+    "version": "41.3.0",
+    "build": "413036",
+    "name": "抖音",
+    "path": "/苹果应用 - Appstore apps/抖音_41.3.0_插件版.ipa",
+    "size": 709257772,
+    "modified": "2026-12-01T22:11:15.569+08:00",
+    "file_name": "抖音_41.3.0_插件版.ipa"
   }
 }

@@ -7,13 +7,104 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "com.ss.iphone.ugc.Aweme",
     "com.tencent.mqq.watchapp",
     "com.stickyhands.mergesurvival",
     "com.mobirix.mbbi",
-    "com.qiu.okw.opg.mhunfu",
-    "com.olzhas.carparking.multyplayer2.ios"
+    "com.qiu.okw.opg.mhunfu"
   ],
   "apps": [
+    {
+      "name": "抖音",
+      "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
+      "developerName": "App Shelf",
+      "subtitle": "抖音_41.3.0_插件版.ipa",
+      "localizedDescription": "抖音_41.3.0_插件版.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ss.iphone.ugc.Aweme.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "41.3.0",
+          "buildVersion": "413036",
+          "date": "2026-12-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_41.3.0_%E6%8F%92%E4%BB%B6%E7%89%88.ipa",
+          "size": 709257772,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.3.0",
+          "buildVersion": "413036",
+          "date": "2026-11-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.3.0%40com.ss.iphone.ugc.Aweme.ipa",
+          "size": 732013229,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.2.0",
+          "buildVersion": "412021",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.2.0.ipa",
+          "size": 755061274,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.2.0",
+          "buildVersion": "412021",
+          "date": "2026-11-18",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_41.2.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+          "size": 720034470,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.0.0",
+          "buildVersion": "410017",
+          "date": "2026-11-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.0.0.ipa",
+          "size": 766296477,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.9.0",
+          "buildVersion": "409015",
+          "date": "2026-10-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.9.0.ipa",
+          "size": 779849710,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.8.0",
+          "buildVersion": "408018",
+          "date": "2026-10-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_40.8.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+          "size": 673711770,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.7.0",
+          "buildVersion": "407019",
+          "date": "2026-10-18",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_40.7.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+          "size": 683160202,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.7.0",
+          "buildVersion": "407019",
+          "date": "2026-10-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.7.0%281%29.ipa",
+          "size": 696838758,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.5.0",
+          "buildVersion": "405020",
+          "date": "2026-09-23",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.5.0.ipa",
+          "size": 709345028,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "QQ",
       "bundleIdentifier": "com.tencent.mqq.watchapp",
@@ -5325,89 +5416,6 @@
       ]
     },
     {
-      "name": "抖音",
-      "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
-      "developerName": "App Shelf",
-      "subtitle": "抖音_41.3.0@com.ss.iphone.ugc.Aweme.ipa",
-      "localizedDescription": "抖音_41.3.0@com.ss.iphone.ugc.Aweme.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ss.iphone.ugc.Aweme.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "41.3.0",
-          "buildVersion": "413036",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.3.0%40com.ss.iphone.ugc.Aweme.ipa",
-          "size": 732013229,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.2.0",
-          "buildVersion": "412021",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.2.0.ipa",
-          "size": 755061274,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.2.0",
-          "buildVersion": "412021",
-          "date": "2026-11-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_41.2.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
-          "size": 720034470,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.0.0",
-          "buildVersion": "410017",
-          "date": "2026-11-09",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.0.0.ipa",
-          "size": 766296477,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.9.0",
-          "buildVersion": "409015",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.9.0.ipa",
-          "size": 779849710,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.8.0",
-          "buildVersion": "408018",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_40.8.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
-          "size": 673711770,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.7.0",
-          "buildVersion": "407019",
-          "date": "2026-10-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_40.7.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
-          "size": 683160202,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.7.0",
-          "buildVersion": "407019",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.7.0%281%29.ipa",
-          "size": 696838758,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.5.0",
-          "buildVersion": "405020",
-          "date": "2026-09-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.5.0.ipa",
-          "size": 709345028,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "抖音pro",
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme😡",
       "developerName": "App Shelf",
@@ -10226,6 +10234,22 @@
           "minOSVersion": "14.0"
         },
         {
+          "version": "1.5.7",
+          "buildVersion": "10397",
+          "date": "2026-11-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2FV200%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FTurrit_1.5.7_Lead.ipa",
+          "size": 102638108,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.5.7",
+          "buildVersion": "10397",
+          "date": "2026-11-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FTurrit_1.5.7_Lead.ipa",
+          "size": 102638108,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.4.9",
           "buildVersion": "10302",
           "date": "2026-06-22",
@@ -13056,25 +13080,6 @@
           "date": "2026-08-03",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.55.ipa",
           "size": 198140967,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "com",
-      "bundleIdentifier": "com.lm.william.TwinklingCard",
-      "developerName": "App Shelf",
-      "subtitle": "闪卡_2.20.2_解锁会员.ipa",
-      "localizedDescription": "闪卡_2.20.2_解锁会员.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.lm.william.TwinklingCard.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "2.20.2",
-          "buildVersion": "1960",
-          "date": "2026-10-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%97%AA%E5%8D%A1_2.20.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 44237137,
           "minOSVersion": "14.0"
         }
       ]
