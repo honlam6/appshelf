@@ -7,22 +7,116 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "com.imxieyi.andarium",
+    "com.ss.iphone.ugc.Aweme😡",
     "com.ss.iphone.ugc.Aweme",
-    "com.tencent.mqq.watchapp",
-    "com.stickyhands.mergesurvival",
-    "com.mobirix.mbbi",
-    "com.qiu.okw.opg.mhunfu"
+    "com.gamedevltd.wwh",
+    "com.tencent.mqq.watchapp"
   ],
   "apps": [
+    {
+      "name": "Andarium",
+      "bundleIdentifier": "com.imxieyi.andarium",
+      "developerName": "App Shelf",
+      "subtitle": "Andarium1 219安卓模拟器.ipa",
+      "localizedDescription": "Andarium1 219安卓模拟器.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FAndarium1%20219%E5%AE%89%E5%8D%93%E6%A8%A1%E6%8B%9F%E5%99%A8.ipa",
+          "size": 1269242800,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "抖音",
+      "bundleIdentifier": "com.ss.iphone.ugc.Aweme😡",
+      "developerName": "App Shelf",
+      "subtitle": "抖音_41.4.0.ipa",
+      "localizedDescription": "抖音_41.4.0.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ss.iphone.ugc.Aweme%F0%9F%98%A1.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "41.4.0",
+          "buildVersion": "414023",
+          "date": "2026-12-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.4.0.ipa",
+          "size": 720502858,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.3.0",
+          "buildVersion": "413036",
+          "date": "2026-11-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.3.0.ipa",
+          "size": 713054056,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.2.0",
+          "buildVersion": "412021",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.2.0.ipa",
+          "size": 755061007,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "41.0.0",
+          "buildVersion": "410017",
+          "date": "2026-11-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.0.0.ipa",
+          "size": 766296617,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.9.0",
+          "buildVersion": "409015",
+          "date": "2026-10-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.9.0.ipa",
+          "size": 779849867,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.7.0",
+          "buildVersion": "407019",
+          "date": "2026-10-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.7.0.ipa",
+          "size": 696838753,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "40.5.0",
+          "buildVersion": "405020",
+          "date": "2026-09-23",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.5.0.ipa",
+          "size": 709344722,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "抖音",
       "bundleIdentifier": "com.ss.iphone.ugc.Aweme",
       "developerName": "App Shelf",
-      "subtitle": "抖音_41.3.0_插件版.ipa",
-      "localizedDescription": "抖音_41.3.0_插件版.ipa",
+      "subtitle": "抖音_41.4.0(1).ipa",
+      "localizedDescription": "抖音_41.4.0(1).ipa",
       "iconURL": "https://appshelf-egm.pages.dev/icons/com.ss.iphone.ugc.Aweme.png",
       "tintColor": "#6385ef",
       "versions": [
+        {
+          "version": "41.4.0",
+          "buildVersion": "414023",
+          "date": "2026-12-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.4.0%281%29.ipa",
+          "size": 720503125,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "41.3.0",
           "buildVersion": "413036",
@@ -101,6 +195,33 @@
           "date": "2026-09-23",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.5.0.ipa",
           "size": 709345028,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "世界战争·英雄",
+      "bundleIdentifier": "com.gamedevltd.wwh",
+      "developerName": "App Shelf",
+      "subtitle": "世界战争·英雄_1.58.0.ipa",
+      "localizedDescription": "世界战争·英雄_1.58.0.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.gamedevltd.wwh.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.58.0",
+          "buildVersion": "4577",
+          "date": "2026-12-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E4%B8%96%E7%95%8C%E6%88%98%E4%BA%89%C2%B7%E8%8B%B1%E9%9B%84_1.58.0.ipa",
+          "size": 1055810582,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.58.0",
+          "buildVersion": "4577",
+          "date": "2026-11-28",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E4%B8%96%E7%95%8C%E6%88%98%E4%BA%89_%E8%8B%B1%E9%9B%84_1.58.0_%E6%97%A0%E6%95%8C%E6%97%A0%E9%99%90%E5%AD%90%E5%BC%B9.ipa",
+          "size": 1032181833,
           "minOSVersion": "14.0"
         }
       ]
@@ -5416,65 +5537,6 @@
       ]
     },
     {
-      "name": "抖音pro",
-      "bundleIdentifier": "com.ss.iphone.ugc.Aweme😡",
-      "developerName": "App Shelf",
-      "subtitle": "抖音pro_41.3.0.ipa",
-      "localizedDescription": "抖音pro_41.3.0.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ss.iphone.ugc.Aweme%F0%9F%98%A1.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "41.3.0",
-          "buildVersion": "413036",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.3.0.ipa",
-          "size": 713054056,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.2.0",
-          "buildVersion": "412021",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.2.0.ipa",
-          "size": 755061007,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.0.0",
-          "buildVersion": "410017",
-          "date": "2026-11-09",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.0.0.ipa",
-          "size": 766296617,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.9.0",
-          "buildVersion": "409015",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.9.0.ipa",
-          "size": 779849867,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.7.0",
-          "buildVersion": "407019",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.7.0.ipa",
-          "size": 696838753,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.5.0",
-          "buildVersion": "405020",
-          "date": "2026-09-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.5.0.ipa",
-          "size": 709344722,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "App Shelf",
@@ -5548,25 +5610,6 @@
           "date": "2026-09-28",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E9%97%B2%E9%B1%BC_7.28.30.ipa",
           "size": 167879486,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "World War Heroes",
-      "bundleIdentifier": "com.gamedevltd.wwh",
-      "developerName": "App Shelf",
-      "subtitle": "世界战争_英雄_1.58.0_无敌无限子弹.ipa",
-      "localizedDescription": "世界战争_英雄_1.58.0_无敌无限子弹.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.gamedevltd.wwh.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.58.0",
-          "buildVersion": "4577",
-          "date": "2026-11-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E4%B8%96%E7%95%8C%E6%88%98%E4%BA%89_%E8%8B%B1%E9%9B%84_1.58.0_%E6%97%A0%E6%95%8C%E6%97%A0%E9%99%90%E5%AD%90%E5%BC%B9.ipa",
-          "size": 1032181833,
           "minOSVersion": "14.0"
         }
       ]
@@ -9870,14 +9913,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "2.720",
-          "buildVersion": "2.720",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%97%B2%E7%BD%AE%E5%BF%8D%E8%80%85%E5%9C%A8%E7%BA%BF_2.720.ipa",
-          "size": 157770690,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "2.680",
           "buildVersion": "2.680",
           "date": "2026-08-23",
@@ -11365,14 +11400,6 @@
           "buildVersion": "8.0.75.33",
           "date": "2026-06-21",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.75_%E5%8E%9F%E7%89%88%E7%A0%B8%E5%A3%B3.ipa",
-          "size": 358274382,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.75",
-          "buildVersion": "8.0.75.33",
-          "date": "2026-06-14",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75_%E7%BA%AF%E5%87%80%E7%89%88_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS15%E7%B3%BB%E7%BB%9F.ipa",
           "size": 358274382,
           "minOSVersion": "14.0"
         }
@@ -15249,14 +15276,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FShadowrocket%2FShadowrocket_2.2.90.ipa",
           "size": 22981489,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.88",
-          "buildVersion": "3308",
-          "date": "2026-06-14",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FShadowrocket%2FShadowrocket_2.2.88.ipa",
-          "size": 22750740,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -15872,25 +15891,6 @@
           "date": "2026-06-17",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F3%2F%E7%8E%B0%E4%BB%A3%E6%88%98%E4%BA%89_9.84.ipa",
           "size": 893993598,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "小企鹅",
-      "bundleIdentifier": "com.xqe.cn",
-      "developerName": "App Shelf",
-      "subtitle": "小企鹅_1.2.0.ipa",
-      "localizedDescription": "小企鹅_1.2.0.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.xqe.cn.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "buildVersion": "22",
-          "date": "2026-06-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E4%BC%81%E9%B9%85_1.2.0.ipa",
-          "size": 19205260,
           "minOSVersion": "14.0"
         }
       ]
