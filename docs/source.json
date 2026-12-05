@@ -7,13 +7,182 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "com.zhiliaoapp.musically",
+    "com.nordcurrent.airplanecn",
+    "com.ares.twd",
     "com.look.vbox",
-    "com.imxieyi.andarium",
-    "com.ss.iphone.ugc.Aweme😡",
-    "com.ss.iphone.ugc.Aweme",
-    "com.gamedevltd.wwh"
+    "com.imxieyi.andarium"
   ],
   "apps": [
+    {
+      "name": "TikTok",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "App Shelf",
+      "subtitle": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+      "localizedDescription": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zhiliaoapp.musically.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "48.0.0",
+          "buildVersion": "480032",
+          "date": "2026-12-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_48.0.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 568338301,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.8.0",
+          "buildVersion": "478036",
+          "date": "2026-11-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 545463575,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.7.0",
+          "buildVersion": "477034",
+          "date": "2026-11-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 539911739,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.5.0",
+          "buildVersion": "475038",
+          "date": "2026-11-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.5.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 528705770,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.4.0",
+          "buildVersion": "474032",
+          "date": "2026-10-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_47.4.0.ipa",
+          "size": 526492313,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.4.0",
+          "buildVersion": "474032",
+          "date": "2026-10-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.4.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 522692463,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.1.0",
+          "buildVersion": "471044",
+          "date": "2026-10-13",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.1.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 511925228,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "46.9.0",
+          "buildVersion": "469036",
+          "date": "2026-09-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_46.9.0.ipa",
+          "size": 494202218,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Airplane Chefs",
+      "bundleIdentifier": "com.nordcurrent.airplanecn",
+      "developerName": "App Shelf",
+      "subtitle": "飞机大厨_16.1.0_全功能.ipa",
+      "localizedDescription": "飞机大厨_16.1.0_全功能.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.nordcurrent.airplanecn.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "16.1.0",
+          "buildVersion": "2567",
+          "date": "2026-12-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%A3%9E%E6%9C%BA%E5%A4%A7%E5%8E%A8_16.1.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 186783976,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "The Walking Dead",
+      "bundleIdentifier": "com.ares.twd",
+      "developerName": "App Shelf",
+      "subtitle": "行尸走肉_4.0.1_全功能.ipa",
+      "localizedDescription": "行尸走肉_4.0.1_全功能.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ares.twd.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "4.0.1",
+          "buildVersion": "130",
+          "date": "2026-12-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89_4.0.1_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 890430048,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.2",
+          "buildVersion": "127",
+          "date": "2026-11-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.2.ipa",
+          "size": 844630800,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.1",
+          "buildVersion": "126",
+          "date": "2026-11-15",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.1.ipa",
+          "size": 844548279,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.0",
+          "buildVersion": "124",
+          "date": "2026-11-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.0.ipa",
+          "size": 848001039,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "115",
+          "date": "2026-10-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.3.1.ipa",
+          "size": 763043394,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.2",
+          "buildVersion": "109",
+          "date": "2026-10-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.2.ipa",
+          "size": 734899293,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "106",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.1.ipa",
+          "size": 734891919,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.1.3",
+          "buildVersion": "102",
+          "date": "2026-09-28",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.1.3.ipa",
+          "size": 704963479,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "怪兽聚合",
       "bundleIdentifier": "com.look.vbox",
@@ -6666,73 +6835,6 @@
       ]
     },
     {
-      "name": "TikTok",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "App Shelf",
-      "subtitle": "TikTok_47.8.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
-      "localizedDescription": "TikTok_47.8.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zhiliaoapp.musically.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "47.8.0",
-          "buildVersion": "478036",
-          "date": "2026-11-25",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 545463575,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.7.0",
-          "buildVersion": "477034",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 539911739,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.5.0",
-          "buildVersion": "475038",
-          "date": "2026-11-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.5.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 528705770,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.4.0",
-          "buildVersion": "474032",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_47.4.0.ipa",
-          "size": 526492313,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.4.0",
-          "buildVersion": "474032",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.4.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 522692463,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.1.0",
-          "buildVersion": "471044",
-          "date": "2026-10-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.1.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 511925228,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "46.9.0",
-          "buildVersion": "469036",
-          "date": "2026-09-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_46.9.0.ipa",
-          "size": 494202218,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "红果漫剧",
       "bundleIdentifier": "com.kylin.readnew",
       "developerName": "App Shelf",
@@ -8577,73 +8679,6 @@
       ]
     },
     {
-      "name": "行尸走肉终局",
-      "bundleIdentifier": "com.ares.twd",
-      "developerName": "App Shelf",
-      "subtitle": "行尸走肉终局_3.1.2.ipa",
-      "localizedDescription": "行尸走肉终局_3.1.2.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ares.twd.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "3.1.2",
-          "buildVersion": "127",
-          "date": "2026-11-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.2.ipa",
-          "size": 844630800,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.1.1",
-          "buildVersion": "126",
-          "date": "2026-11-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.1.ipa",
-          "size": 844548279,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.1.0",
-          "buildVersion": "124",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.0.ipa",
-          "size": 848001039,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.3.1",
-          "buildVersion": "115",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.3.1.ipa",
-          "size": 763043394,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.2",
-          "buildVersion": "109",
-          "date": "2026-10-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.2.ipa",
-          "size": 734899293,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "106",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.1.ipa",
-          "size": 734891919,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.1.3",
-          "buildVersion": "102",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.1.3.ipa",
-          "size": 704963479,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "模拟城市",
       "bundleIdentifier": "com.ea.simcitymobile.bv",
       "developerName": "App Shelf",
@@ -10344,14 +10379,6 @@
           "date": "2026-11-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E8%A7%A3%E9%94%81%E5%AE%8C%E6%95%B4%E7%89%88.ipa",
           "size": 20590797,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.0",
-          "buildVersion": "0",
-          "date": "2026-10-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FFilza_4.0_%E7%A0%B4%E8%A7%A3%E5%8A%A0%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91.ipa",
-          "size": 14701681,
           "minOSVersion": "14.0"
         }
       ]
@@ -13066,52 +13093,6 @@
       ]
     },
     {
-      "name": "kedamanga",
-      "bundleIdentifier": "com.xiaogd.kedamanga",
-      "developerName": "App Shelf",
-      "subtitle": "可达阅读器_2.4.3_解锁会员.ipa",
-      "localizedDescription": "可达阅读器_2.4.3_解锁会员.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.xiaogd.kedamanga.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "2.4.3",
-          "buildVersion": "142",
-          "date": "2026-10-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%8F%AF%E8%BE%BE%E9%98%85%E8%AF%BB%E5%99%A8_2.4.3_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 157214968,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "网易云音乐",
-      "bundleIdentifier": "com.netease.cloudmusic",
-      "developerName": "App Shelf",
-      "subtitle": "网易云音乐_9.6.07_解锁会员.ipa",
-      "localizedDescription": "网易云音乐_9.6.07_解锁会员.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.netease.cloudmusic.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "9.6.07",
-          "buildVersion": "7482",
-          "date": "2026-10-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.6.07_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 202336586,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.5.55",
-          "buildVersion": "7096",
-          "date": "2026-08-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.55.ipa",
-          "size": 198140967,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "全剧视界",
       "bundleIdentifier": "com.duanju.duanjuApp",
       "developerName": "App Shelf",
@@ -14741,6 +14722,25 @@
           "date": "2026-08-03",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_9.4.94.ipa",
           "size": 238046332,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "网易云音乐",
+      "bundleIdentifier": "com.netease.cloudmusic",
+      "developerName": "App Shelf",
+      "subtitle": "网易云音乐_9.5.55.ipa",
+      "localizedDescription": "网易云音乐_9.5.55.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.netease.cloudmusic.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "9.5.55",
+          "buildVersion": "7096",
+          "date": "2026-08-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.55.ipa",
+          "size": 198140967,
           "minOSVersion": "14.0"
         }
       ]

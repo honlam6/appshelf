@@ -25928,5 +25928,35 @@
     "size": 24875752,
     "modified": "2026-12-05T01:20:09.862+08:00",
     "file_name": "怪兽聚合_1.0.5_第一次进入软件选择网络后大退在重新进入即可.ipa"
+  },
+  "/苹果应用 - Appstore apps/行尸走肉_4.0.1_全功能.ipa": {
+    "bundle_id": "com.ares.twd",
+    "version": "4.0.1",
+    "build": "130",
+    "name": "The Walking Dead",
+    "path": "/苹果应用 - Appstore apps/行尸走肉_4.0.1_全功能.ipa",
+    "size": 890430048,
+    "modified": "2026-12-05T08:33:56.131+08:00",
+    "file_name": "行尸走肉_4.0.1_全功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/飞机大厨_16.1.0_全功能.ipa": {
+    "bundle_id": "com.nordcurrent.airplanecn",
+    "version": "16.1.0",
+    "build": "2567",
+    "name": "Airplane Chefs",
+    "path": "/苹果应用 - Appstore apps/飞机大厨_16.1.0_全功能.ipa",
+    "size": 186783976,
+    "modified": "2026-12-05T08:34:11.293+08:00",
+    "file_name": "飞机大厨_16.1.0_全功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa": {
+    "bundle_id": "com.zhiliaoapp.musically",
+    "version": "48.0.0",
+    "build": "480032",
+    "name": "TikTok",
+    "path": "/苹果应用 - Appstore apps/TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+    "size": 568338301,
+    "modified": "2026-12-05T08:34:41.934+08:00",
+    "file_name": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
   }
 }
