@@ -25958,5 +25958,55 @@
     "size": 568338301,
     "modified": "2026-12-05T08:34:41.934+08:00",
     "file_name": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信纯净_8.0.81.ipa": {
+    "bundle_id": "com.tencent.qy.xin.watchapp",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信纯净_8.0.81.ipa",
+    "size": 450992933,
+    "modified": "2026-12-06T12:51:55.71+08:00",
+    "file_name": "微信纯净_8.0.81.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.81(管替).ipa": {
+    "bundle_id": "com.tencent.xin.watchapp",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.81(管替).ipa",
+    "size": 492220310,
+    "modified": "2026-12-06T12:50:46.517+08:00",
+    "file_name": "微信_8.0.81(管替).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.81.ipa": {
+    "bundle_id": "com.tencent.jisuan.watchapp",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.81.ipa",
+    "size": 493547131,
+    "modified": "2026-12-06T13:16:09.362+08:00",
+    "file_name": "计算器_8.0.81.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信Vx _8.0.81.ipa": {
+    "bundle_id": "com.tencent.wx.watchapp",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信Vx _8.0.81.ipa",
+    "size": 492220163,
+    "modified": "2026-12-06T12:50:48.331+08:00",
+    "file_name": "微信Vx _8.0.81.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.81qy.ipa": {
+    "bundle_id": "com.tencent.qy.xin.watchapp",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.81qy.ipa",
+    "size": 492220327,
+    "modified": "2026-12-06T12:50:57.602+08:00",
+    "file_name": "微信_8.0.81qy.ipa"
   }
 }
