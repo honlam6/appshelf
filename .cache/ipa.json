@@ -26008,5 +26008,435 @@
     "size": 492220327,
     "modified": "2026-12-06T12:50:57.602+08:00",
     "file_name": "微信_8.0.81qy.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替精简版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替精简版1206.ipa",
+    "size": 502371375,
+    "modified": "2026-12-07T02:00:33.511+08:00",
+    "file_name": "微信_8.0.81官替精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替美化LC版1206.ipa",
+    "size": 562887334,
+    "modified": "2026-12-07T02:07:55.091+08:00",
+    "file_name": "微信_8.0.80官替美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替简洁LC版1206.ipa",
+    "size": 496373178,
+    "modified": "2026-12-07T02:03:04.605+08:00",
+    "file_name": "微信_8.0.79官替简洁LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx简洁版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx简洁版1206.ipa",
+    "size": 508987030,
+    "modified": "2026-12-07T02:09:06.966+08:00",
+    "file_name": "微信_8.0.80多开wx简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替精简LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替精简LC版1206.ipa",
+    "size": 505884606,
+    "modified": "2026-12-07T02:10:18.277+08:00",
+    "file_name": "微信_8.0.81官替精简LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替精简版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替精简版1206.ipa",
+    "size": 484440392,
+    "modified": "2026-12-07T01:59:22.703+08:00",
+    "file_name": "微信_8.0.80官替精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx简洁版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx简洁版1206.ipa",
+    "size": 492859771,
+    "modified": "2026-12-07T02:05:24.917+08:00",
+    "file_name": "微信_8.0.79多开wx简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy精简版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy精简版1206.ipa",
+    "size": 502371113,
+    "modified": "2026-12-07T02:06:35.81+08:00",
+    "file_name": "微信_8.0.81多开qy精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx精简版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx精简版1206.ipa",
+    "size": 484440096,
+    "modified": "2026-12-07T02:04:12.386+08:00",
+    "file_name": "微信_8.0.80多开wx精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx美化LC版1206.ipa",
+    "size": 580817727,
+    "modified": "2026-12-07T02:01:55.077+08:00",
+    "file_name": "微信_8.0.81多开wx美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替精简LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替精简LC版1206.ipa",
+    "size": 487953934,
+    "modified": "2026-12-07T01:49:43.412+08:00",
+    "file_name": "微信_8.0.80官替精简LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx美化LC版1206.ipa",
+    "size": 546759325,
+    "modified": "2026-12-07T01:53:18.212+08:00",
+    "file_name": "微信_8.0.79多开wx美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx美化版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx美化版1206.ipa",
+    "size": 577305060,
+    "modified": "2026-12-07T01:47:20.417+08:00",
+    "file_name": "微信_8.0.81多开wx美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替简洁版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替简洁版1206.ipa",
+    "size": 508987326,
+    "modified": "2026-12-07T01:55:47.1+08:00",
+    "file_name": "微信_8.0.80官替简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替美化版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替美化版1206.ipa",
+    "size": 577305339,
+    "modified": "2026-12-07T01:57:08.505+08:00",
+    "file_name": "微信_8.0.81官替美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy简洁版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy简洁版1206.ipa",
+    "size": 526918403,
+    "modified": "2026-12-07T01:48:34.751+08:00",
+    "file_name": "微信_8.0.81多开qy简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy简洁版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy简洁版1206.ipa",
+    "size": 508987048,
+    "modified": "2026-12-07T01:50:55.36+08:00",
+    "file_name": "微信_8.0.80多开qy简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替美化LC版1206.ipa",
+    "size": 546759610,
+    "modified": "2026-12-07T01:54:35.35+08:00",
+    "file_name": "微信_8.0.79官替美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx精简版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx精简版1206.ipa",
+    "size": 468312620,
+    "modified": "2026-12-07T01:58:14.533+08:00",
+    "file_name": "微信_8.0.79多开wx精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替精简版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替精简版1206.ipa",
+    "size": 468312905,
+    "modified": "2026-12-07T01:52:01.253+08:00",
+    "file_name": "微信_8.0.79官替精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替精简LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替精简LC版1206.ipa",
+    "size": 471826210,
+    "modified": "2026-12-07T01:45:58.774+08:00",
+    "file_name": "微信_8.0.79官替精简LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx美化LC版1206.ipa",
+    "size": 562887038,
+    "modified": "2026-12-07T01:44:52.512+08:00",
+    "file_name": "微信_8.0.80多开wx美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx美化版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx美化版1206.ipa",
+    "size": 559373505,
+    "modified": "2026-12-07T01:41:01.471+08:00",
+    "file_name": "微信_8.0.80多开wx美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx美化版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx美化版1206.ipa",
+    "size": 543246415,
+    "modified": "2026-12-07T01:42:18.238+08:00",
+    "file_name": "微信_8.0.79多开wx美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替简洁版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替简洁版1206.ipa",
+    "size": 526918665,
+    "modified": "2026-12-07T01:39:42.465+08:00",
+    "file_name": "微信_8.0.81官替简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy美化版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy美化版1206.ipa",
+    "size": 577305077,
+    "modified": "2026-12-07T01:34:55.547+08:00",
+    "file_name": "微信_8.0.81多开qy美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开wx简洁LC版1206.ipa",
+    "size": 512500606,
+    "modified": "2026-12-07T01:38:27.797+08:00",
+    "file_name": "微信_8.0.80多开wx简洁LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx简洁版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx简洁版1206.ipa",
+    "size": 526918386,
+    "modified": "2026-12-07T01:43:32.987+08:00",
+    "file_name": "微信_8.0.81多开wx简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx精简版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx精简版1206.ipa",
+    "size": 502371096,
+    "modified": "2026-12-07T01:37:15.555+08:00",
+    "file_name": "微信_8.0.81多开wx精简版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy简洁LC版1206.ipa",
+    "size": 512500624,
+    "modified": "2026-12-07T01:33:33.749+08:00",
+    "file_name": "微信_8.0.80多开qy简洁LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy美化LC版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy美化LC版1206.ipa",
+    "size": 580817744,
+    "modified": "2026-12-07T01:32:21.412+08:00",
+    "file_name": "微信_8.0.81多开qy美化LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80官替简洁LC版1206.ipa",
+    "size": 512500902,
+    "modified": "2026-12-07T01:25:51.863+08:00",
+    "file_name": "微信_8.0.80官替简洁LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替简洁版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79官替简洁版1206.ipa",
+    "size": 492860056,
+    "modified": "2026-12-07T01:24:39.612+08:00",
+    "file_name": "微信_8.0.79官替简洁版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81官替简洁LC版1206.ipa",
+    "size": 530431574,
+    "modified": "2026-12-07T01:27:09.253+08:00",
+    "file_name": "微信_8.0.81官替简洁LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx精简LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx精简LC版1206.ipa",
+    "size": 505884327,
+    "modified": "2026-12-07T01:29:40.282+08:00",
+    "file_name": "微信_8.0.81多开wx精简LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy美化版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信_8.0.80多开qy美化版1206.ipa",
+    "size": 559373523,
+    "modified": "2026-12-07T01:28:28.297+08:00",
+    "file_name": "微信_8.0.80多开qy美化版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx精简LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开wx精简LC版1206.ipa",
+    "size": 471825925,
+    "modified": "2026-12-07T01:13:39.064+08:00",
+    "file_name": "微信_8.0.79多开wx精简LC版1206.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开qy简洁LC版1206.ipa",
+    "size": 530431312,
+    "modified": "2026-12-07T01:19:43.663+08:00",
+    "file_name": "微信_8.0.81多开qy简洁LC版1206.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/玻璃助手121.ipa": {
+    "bundle_id": "com.ssdsl.qqglasshelper",
+    "version": "1.2.1",
+    "build": "4",
+    "name": "玻璃助手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/玻璃助手121.ipa",
+    "size": 1013312,
+    "modified": "2026-12-06T22:10:00.778+08:00",
+    "file_name": "玻璃助手121.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx简洁LC版1206.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.81",
+    "build": "8.0.81.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.81/微信_8.0.81多开wx简洁LC版1206.ipa",
+    "size": 530431295,
+    "modified": "2026-12-07T01:23:29.888+08:00",
+    "file_name": "微信_8.0.81多开wx简洁LC版1206.ipa"
+  },
+  "/全球资源 - Global resources/V200网盘/iphone/ipa软件/Selene-iOS-unsigned.ipa": {
+    "bundle_id": "rog.v200ddbot.tv",
+    "version": "4.0.4",
+    "build": "2168",
+    "name": "tv",
+    "path": "/全球资源 - Global resources/V200网盘/iphone/ipa软件/Selene-iOS-unsigned.ipa",
+    "size": 19397616,
+    "modified": "2026-12-06T21:48:32+08:00",
+    "file_name": "Selene-iOS-unsigned.ipa"
+  },
+  "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/Selene-iOS-unsigned.ipa": {
+    "bundle_id": "rog.v200ddbot.tv",
+    "version": "4.0.4",
+    "build": "2168",
+    "name": "tv",
+    "path": "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/Selene-iOS-unsigned.ipa",
+    "size": 19397616,
+    "modified": "2026-12-06T21:48:32+08:00",
+    "file_name": "Selene-iOS-unsigned.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开qy简洁版1206.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.79",
+    "build": "8.0.79.35",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.79/微信_8.0.79多开qy简洁版1206.ipa",
+    "size": 492859791,
+    "modified": "2026-12-07T01:07:47.325+08:00",
+    "file_name": "微信_8.0.79多开qy简洁版1206.ipa"
   }
 }
