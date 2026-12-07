@@ -26578,5 +26578,115 @@
     "size": 496372913,
     "modified": "2026-12-07T01:06:38.053+08:00",
     "file_name": "微信_8.0.79多开qy简洁LC版1206.ipa"
+  },
+  "/苹果应用 - Appstore apps/WCDuoGlass_支持iOS26～iOS27.3b1_微信版本：8.0.81_液态玻璃.ipa": {
+    "bundle_id": "com.example.wcduoglass",
+    "version": "1.0",
+    "build": "1",
+    "name": "微信玻璃开关",
+    "path": "/苹果应用 - Appstore apps/WCDuoGlass_支持iOS26～iOS27.3b1_微信版本：8.0.81_液态玻璃.ipa",
+    "size": 190846,
+    "modified": "2026-12-07T13:40:53.284+08:00",
+    "file_name": "WCDuoGlass_支持iOS26～iOS27.3b1_微信版本：8.0.81_液态玻璃.ipa"
+  },
+  "/苹果应用 - Appstore apps/One_1.7.2_致敬韩寒.ipa": {
+    "bundle_id": "com.ios151.one",
+    "version": "1.7.2",
+    "build": "23",
+    "name": "One",
+    "path": "/苹果应用 - Appstore apps/One_1.7.2_致敬韩寒.ipa",
+    "size": 1705590,
+    "modified": "2026-12-07T14:24:00.02+08:00",
+    "file_name": "One_1.7.2_致敬韩寒.ipa"
+  },
+  "/苹果应用 - Appstore apps/玻璃助手_1.5.2_支持iOS26～iOS27.3b1_支持最新版微信，QQ，推特，京东，微博液态玻璃.ipa": {
+    "bundle_id": "com.ssdsl.qqglasshelper",
+    "version": "1.5.2",
+    "build": "10",
+    "name": "玻璃助手",
+    "path": "/苹果应用 - Appstore apps/玻璃助手_1.5.2_支持iOS26～iOS27.3b1_支持最新版微信，QQ，推特，京东，微博液态玻璃.ipa",
+    "size": 1170480,
+    "modified": "2026-12-07T15:24:36.162+08:00",
+    "file_name": "玻璃助手_1.5.2_支持iOS26～iOS27.3b1_支持最新版微信，QQ，推特，京东，微博液态玻璃.ipa"
+  },
+  "/苹果应用 - Appstore apps/玻璃助手_1.2.1_支持iOS26～iOS27.3b1_支持微信QQ推特.ipa": {
+    "bundle_id": "com.ssdsl.qqglasshelper",
+    "version": "1.2.1",
+    "build": "4",
+    "name": "玻璃助手",
+    "path": "/苹果应用 - Appstore apps/玻璃助手_1.2.1_支持iOS26～iOS27.3b1_支持微信QQ推特.ipa",
+    "size": 1013312,
+    "modified": "2026-12-07T13:40:53.215+08:00",
+    "file_name": "玻璃助手_1.2.1_支持iOS26～iOS27.3b1_支持微信QQ推特.ipa"
+  },
+  "/苹果应用 - Appstore apps/植物大战僵尸杂交版_0.34.0_无限阳光等.ipa": {
+    "bundle_id": "com.xiaozhu.pvzhv",
+    "version": "0.34.0.0",
+    "build": "20261205.2",
+    "name": "植物大战僵尸杂交版",
+    "path": "/苹果应用 - Appstore apps/植物大战僵尸杂交版_0.34.0_无限阳光等.ipa",
+    "size": 520608888,
+    "modified": "2026-12-07T13:43:03.183+08:00",
+    "file_name": "植物大战僵尸杂交版_0.34.0_无限阳光等.ipa"
+  },
+  "/苹果应用 - Appstore apps/元气骑士_8.8.1_全功能_全角色解锁全皮肤解锁 .ipa": {
+    "bundle_id": "com.ChillyRoom.DungeonShooter",
+    "version": "8.8.1",
+    "build": "1542",
+    "name": "SoulKnight",
+    "path": "/苹果应用 - Appstore apps/元气骑士_8.8.1_全功能_全角色解锁全皮肤解锁 .ipa",
+    "size": 830375388,
+    "modified": "2026-12-07T13:44:14.135+08:00",
+    "file_name": "元气骑士_8.8.1_全功能_全角色解锁全皮肤解锁 .ipa"
+  },
+  "/苹果应用 - Appstore apps/黄果短剧_3.4.1_需要使用魔法哦_导入视频源.ipa": {
+    "bundle_id": "com.hghubx.app",
+    "version": "3.4.1",
+    "build": "3.4.1",
+    "name": "HGhubX",
+    "path": "/苹果应用 - Appstore apps/黄果短剧_3.4.1_需要使用魔法哦_导入视频源.ipa",
+    "size": 5519883,
+    "modified": "2026-12-07T15:17:40.807+08:00",
+    "file_name": "黄果短剧_3.4.1_需要使用魔法哦_导入视频源.ipa"
+  },
+  "/苹果应用 - Appstore apps/元气骑士前传_1.14.0_全功能_全皮肤解锁等.ipa": {
+    "bundle_id": "com.chillyroom.soulknightprequel",
+    "version": "1.14.0",
+    "build": "2",
+    "name": "SoulKnightPrequel",
+    "path": "/苹果应用 - Appstore apps/元气骑士前传_1.14.0_全功能_全皮肤解锁等.ipa",
+    "size": 565040241,
+    "modified": "2026-12-07T13:42:59.779+08:00",
+    "file_name": "元气骑士前传_1.14.0_全功能_全皮肤解锁等.ipa"
+  },
+  "/苹果应用 - Appstore apps/ALink Apps+_1.1.3_最低支持iOS15+系统_在iPhone上安装和运行apk文件.ipa": {
+    "bundle_id": "com.pcgger.alink.apps.plus",
+    "version": "1.1.3",
+    "build": "226",
+    "name": "ALink Apps+",
+    "path": "/苹果应用 - Appstore apps/ALink Apps+_1.1.3_最低支持iOS15+系统_在iPhone上安装和运行apk文件.ipa",
+    "size": 576001029,
+    "modified": "2026-12-07T13:41:00.732+08:00",
+    "file_name": "ALink Apps+_1.1.3_最低支持iOS15+系统_在iPhone上安装和运行apk文件.ipa"
+  },
+  "/苹果应用 - Appstore apps/明日方舟_2.8.01_KAlert573_五功能_部署无冷却、无消耗.ipa": {
+    "bundle_id": "com.hypergryph.arknights",
+    "version": "2.8.01",
+    "build": "84",
+    "name": "明日方舟",
+    "path": "/苹果应用 - Appstore apps/明日方舟_2.8.01_KAlert573_五功能_部署无冷却、无消耗.ipa",
+    "size": 2813725167,
+    "modified": "2026-12-07T13:46:30.048+08:00",
+    "file_name": "明日方舟_2.8.01_KAlert573_五功能_部署无冷却、无消耗.ipa"
+  },
+  "/苹果应用 - Appstore apps/腾讯桌球_3.61.0_全功能_多种自动击球模式.ipa": {
+    "bundle_id": "com.tencent.pocket",
+    "version": "3.61.0",
+    "build": "101",
+    "name": "腾讯桌球",
+    "path": "/苹果应用 - Appstore apps/腾讯桌球_3.61.0_全功能_多种自动击球模式.ipa",
+    "size": 104619669,
+    "modified": "2026-12-07T13:40:53.044+08:00",
+    "file_name": "腾讯桌球_3.61.0_全功能_多种自动击球模式.ipa"
   }
 }
