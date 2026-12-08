@@ -26688,5 +26688,15 @@
     "size": 104619669,
     "modified": "2026-12-07T13:40:53.044+08:00",
     "file_name": "腾讯桌球_3.61.0_全功能_多种自动击球模式.ipa"
+  },
+  "/苹果应用 - Appstore apps/One_2.0.0_懂得都懂_致敬韩寒.ipa": {
+    "bundle_id": "com.ios151.one",
+    "version": "2.0.0",
+    "build": "24",
+    "name": "One",
+    "path": "/苹果应用 - Appstore apps/One_2.0.0_懂得都懂_致敬韩寒.ipa",
+    "size": 1743406,
+    "modified": "2026-12-08T08:50:14.395+08:00",
+    "file_name": "One_2.0.0_懂得都懂_致敬韩寒.ipa"
   }
 }
