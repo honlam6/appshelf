@@ -7,13 +7,201 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
-    "com.ios151.one",
-    "com.ssdsl.qqglasshelper",
-    "com.hghubx.app",
-    "com.hypergryph.arknights",
-    "com.ChillyRoom.DungeonShooter"
+    "com.zhiliaoapp.musically",
+    "com.LYG.Dungeon",
+    "net.colorfulclouds.app.pro",
+    "ph.telegra.Telegraph",
+    "com.ios151.one"
   ],
   "apps": [
+    {
+      "name": "TikTok",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "App Shelf",
+      "subtitle": "TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+      "localizedDescription": "TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zhiliaoapp.musically.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "48.1.0",
+          "buildVersion": "481032",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_48.1.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 572803141,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "48.0.0",
+          "buildVersion": "480032",
+          "date": "2026-12-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_48.0.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 568338301,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.8.0",
+          "buildVersion": "478036",
+          "date": "2026-11-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 545463575,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.7.0",
+          "buildVersion": "477034",
+          "date": "2026-11-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 539911739,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.5.0",
+          "buildVersion": "475038",
+          "date": "2026-11-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.5.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 528705770,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.4.0",
+          "buildVersion": "474032",
+          "date": "2026-10-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_47.4.0.ipa",
+          "size": 526492313,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "47.4.0",
+          "buildVersion": "474032",
+          "date": "2026-10-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.4.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
+          "size": 522692463,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "46.9.0",
+          "buildVersion": "469036",
+          "date": "2026-09-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_46.9.0.ipa",
+          "size": 494202218,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "藏武",
+      "bundleIdentifier": "com.LYG.Dungeon",
+      "developerName": "App Shelf",
+      "subtitle": "藏武_1.97_全功能_无敌伤害倍率调节.ipa",
+      "localizedDescription": "藏武_1.97_全功能_无敌伤害倍率调节.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.LYG.Dungeon.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.97",
+          "buildVersion": "5",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%97%8F%E6%AD%A6_1.97_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E6%95%8C%E4%BC%A4%E5%AE%B3%E5%80%8D%E7%8E%87%E8%B0%83%E8%8A%82.ipa",
+          "size": 107003366,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.96",
+          "buildVersion": "1",
+          "date": "2026-11-24",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%97%8F%E6%AD%A6_1.96_%E8%A7%A3%E9%94%81%E5%86%85%E8%B4%AD.ipa",
+          "size": 252130911,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.95",
+          "buildVersion": "5",
+          "date": "2026-11-20",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%97%8F%E6%AD%A6_1.95_%E8%A7%A3%E9%94%81%E5%86%85%E8%B4%AD.ipa",
+          "size": 252119641,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "彩云天气",
+      "bundleIdentifier": "net.colorfulclouds.app.pro",
+      "developerName": "App Shelf",
+      "subtitle": "彩云天气_7.64.0_解锁会员_签名移除EMB不会提示版本过低.ipa",
+      "localizedDescription": "彩云天气_7.64.0_解锁会员_签名移除EMB不会提示版本过低.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/net.colorfulclouds.app.pro.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "7.64.0",
+          "buildVersion": "11",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94_7.64.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E7%AD%BE%E5%90%8D%E7%A7%BB%E9%99%A4EMB%E4%B8%8D%E4%BC%9A%E6%8F%90%E7%A4%BA%E7%89%88%E6%9C%AC%E8%BF%87%E4%BD%8E.ipa",
+          "size": 122687566,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "7.64.0",
+          "buildVersion": "10",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94Pro_7.64.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E8%AF%81%E4%B9%A6%E5%8F%AF%E8%83%BD%E4%B8%8D%E6%94%AF%E6%8C%81Pro_%E7%AD%BE%E5%90%8D%E7%A7%BB%E9%99%A4EMB%E4%B8%8D%E4%BC%9A%E6%8F%90%E7%A4%BA%E7%89%88%E6%9C%AC%E8%BF%87%E4%BD%8E.ipa",
+          "size": 73720823,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "7.63.2",
+          "buildVersion": "6",
+          "date": "2026-10-20",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94_7.63.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+          "size": 119216024,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "7.63.1",
+          "buildVersion": "1",
+          "date": "2026-10-20",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94Pro_7.63.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
+          "size": 74063280,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Telegram",
+      "bundleIdentifier": "ph.telegra.Telegraph",
+      "developerName": "App Shelf",
+      "subtitle": "Telegram_13.5_TGM_1.1.0_20261209_183854.ipa",
+      "localizedDescription": "Telegram_13.5_TGM_1.1.0_20261209_183854.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "13.5",
+          "buildVersion": "37946",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTelegram_13.5_TGM_1.1.0_20261209_183854.ipa",
+          "size": 123667789,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.5",
+          "buildVersion": "37946",
+          "date": "2026-12-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTelegram_13.5_TGM_1.1.0.ipa",
+          "size": 123667789,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "36535",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTelegram_13.2_%E9%98%B2%E6%92%A4%E5%9B%9E%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%EF%BC%8C%E4%BF%9D%E5%AD%98%E5%8F%97%E9%99%90%E5%88%B6%E7%9A%84%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%AD%89.ipa",
+          "size": 86716050,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "One",
       "bundleIdentifier": "com.ios151.one",
@@ -1435,14 +1623,6 @@
           "date": "2026-06-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75%E5%AE%98%E6%9B%BF%E7%B2%BE%E7%AE%80%E7%89%880622.ipa",
           "size": 433070338,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.75",
-          "buildVersion": "8.0.75.33",
-          "date": "2026-06-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75%E5%AE%98%E6%9B%BF%E7%AE%80%E6%B4%81%E7%89%880622.ipa",
-          "size": 461689041,
           "minOSVersion": "14.0"
         },
         {
@@ -3078,14 +3258,6 @@
           "date": "2026-06-27",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75%E5%A4%9A%E5%BC%80wx%E7%AE%80%E6%B4%81%E7%89%880627.ipa",
           "size": 460917484,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.75",
-          "buildVersion": "8.0.75.33",
-          "date": "2026-06-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75%E5%A4%9A%E5%BC%80wx%E7%BE%8E%E5%8C%96%E7%89%880622.ipa",
-          "size": 492801762,
           "minOSVersion": "14.0"
         },
         {
@@ -5461,73 +5633,6 @@
       ]
     },
     {
-      "name": "TikTok",
-      "bundleIdentifier": "com.zhiliaoapp.musically",
-      "developerName": "App Shelf",
-      "subtitle": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
-      "localizedDescription": "TikTok_48.0.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zhiliaoapp.musically.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "48.0.0",
-          "buildVersion": "480032",
-          "date": "2026-12-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_48.0.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 568338301,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.8.0",
-          "buildVersion": "478036",
-          "date": "2026-11-25",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.8.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 545463575,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.7.0",
-          "buildVersion": "477034",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.7.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 539911739,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.5.0",
-          "buildVersion": "475038",
-          "date": "2026-11-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.5.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 528705770,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.4.0",
-          "buildVersion": "474032",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_47.4.0.ipa",
-          "size": 526492313,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.4.0",
-          "buildVersion": "474032",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.4.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 522692463,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "46.9.0",
-          "buildVersion": "469036",
-          "date": "2026-09-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_46.9.0.ipa",
-          "size": 494202218,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Airplane Chefs",
       "bundleIdentifier": "com.nordcurrent.airplanecn",
       "developerName": "App Shelf",
@@ -6757,14 +6862,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%A3%93%E9%A3%8E%E7%9B%B8%E6%9C%BA_1.8.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
           "size": 75616823,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.8.6",
-          "buildVersion": "226",
-          "date": "2026-10-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%A3%93%E9%A3%8E%E7%9B%B8%E6%9C%BA_1.8.6_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E7%9B%B8%E6%9C%BA%E6%A8%A1%E5%BC%8F_%E9%9C%80%E8%A6%8117.0%E4%BB%A5%E4%B8%8A%E7%B3%BB%E7%BB%9F.ipa",
-          "size": 79612226,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -7737,33 +7834,6 @@
           "date": "2026-10-12",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.9.ipa",
           "size": 314438425,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "藏武",
-      "bundleIdentifier": "com.LYG.Dungeon",
-      "developerName": "App Shelf",
-      "subtitle": "藏武_1.96_解锁内购.ipa",
-      "localizedDescription": "藏武_1.96_解锁内购.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.LYG.Dungeon.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.96",
-          "buildVersion": "1",
-          "date": "2026-11-24",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%97%8F%E6%AD%A6_1.96_%E8%A7%A3%E9%94%81%E5%86%85%E8%B4%AD.ipa",
-          "size": 252130911,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.95",
-          "buildVersion": "5",
-          "date": "2026-11-20",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%97%8F%E6%AD%A6_1.95_%E8%A7%A3%E9%94%81%E5%86%85%E8%B4%AD.ipa",
-          "size": 252119641,
           "minOSVersion": "14.0"
         }
       ]
@@ -10955,25 +11025,6 @@
       ]
     },
     {
-      "name": "Telegram",
-      "bundleIdentifier": "ph.telegra.Telegraph",
-      "developerName": "App Shelf",
-      "subtitle": "Telegram_13.2_防撤回，去广告，保存受限制的照片视频等.ipa",
-      "localizedDescription": "Telegram_13.2_防撤回，去广告，保存受限制的照片视频等.ipa",
-      "iconURL": "https://github.com/honlam6.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "13.2",
-          "buildVersion": "36535",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTelegram_13.2_%E9%98%B2%E6%92%A4%E5%9B%9E%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%EF%BC%8C%E4%BF%9D%E5%AD%98%E5%8F%97%E9%99%90%E5%88%B6%E7%9A%84%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%AD%89.ipa",
-          "size": 86716050,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Filza",
       "bundleIdentifier": "com.tigisoftware.Filza",
       "developerName": "App Shelf",
@@ -12268,33 +12319,6 @@
       ]
     },
     {
-      "name": "彩云天气",
-      "bundleIdentifier": "net.colorfulclouds.app.pro",
-      "developerName": "App Shelf",
-      "subtitle": "彩云天气_7.63.2_解锁会员.ipa",
-      "localizedDescription": "彩云天气_7.63.2_解锁会员.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/net.colorfulclouds.app.pro.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "7.63.2",
-          "buildVersion": "6",
-          "date": "2026-10-20",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94_7.63.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 119216024,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.63.1",
-          "buildVersion": "1",
-          "date": "2026-10-20",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%A9%E4%BA%91%E5%A4%A9%E6%B0%94Pro_7.63.2_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 74063280,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Loon",
       "bundleIdentifier": "com.ruikq.decar",
       "developerName": "App Shelf",
@@ -12727,14 +12751,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "1.60.1",
-          "buildVersion": "1.1",
-          "date": "2026-10-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%90%91%E5%83%B5%E5%B0%B8%E5%BC%80%E7%82%AE_1.60.1_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80_%E5%85%A8%E5%B1%80%E5%8A%A0%E9%80%9F%EF%BC%8C%E4%B8%8D%E8%A6%81%E5%8D%87%E7%BA%A7%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD.ipa",
-          "size": 2276923867,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "1.58.1",
           "buildVersion": "1.0",
           "date": "2026-08-17",
@@ -13030,14 +13046,6 @@
           "version": "1.1.1",
           "buildVersion": "2026100902",
           "date": "2026-10-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7_1.1.1.ipa",
-          "size": 7763893,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.1.1",
-          "buildVersion": "2026100902",
-          "date": "2026-10-13",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7_1.1.1.ipa",
           "size": 7763893,
           "minOSVersion": "14.0"
@@ -13064,25 +13072,6 @@
           "date": "2026-07-09",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7_1.0.9.ipa",
           "size": 14940097,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "MiniWatts",
-      "bundleIdentifier": "org.zhaohe.MiniWatts",
-      "developerName": "App Shelf",
-      "subtitle": "MiniWatts（充电信息）_1.5.0_最低支持iOS17.0+系统.ipa",
-      "localizedDescription": "MiniWatts（充电信息）_1.5.0_最低支持iOS17.0+系统.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/org.zhaohe.MiniWatts.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.5.0",
-          "buildVersion": "19",
-          "date": "2026-10-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FMiniWatts%EF%BC%88%E5%85%85%E7%94%B5%E4%BF%A1%E6%81%AF%EF%BC%89_1.5.0_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS17.0%2B%E7%B3%BB%E7%BB%9F.ipa",
-          "size": 3284306,
           "minOSVersion": "14.0"
         }
       ]

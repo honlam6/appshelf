@@ -26698,5 +26698,65 @@
     "size": 1743406,
     "modified": "2026-12-08T08:50:14.395+08:00",
     "file_name": "One_2.0.0_懂得都懂_致敬韩寒.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Telegram_13.5_TGM_1.1.0_20261209_183854.ipa": {
+    "bundle_id": "ph.telegra.Telegraph",
+    "version": "13.5",
+    "build": "37946",
+    "name": "Telegram",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Telegram_13.5_TGM_1.1.0_20261209_183854.ipa",
+    "size": 123667789,
+    "modified": "2026-12-09T18:38:54.309+08:00",
+    "file_name": "Telegram_13.5_TGM_1.1.0_20261209_183854.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Telegram_13.5_TGM_1.1.0.ipa": {
+    "bundle_id": "ph.telegra.Telegraph",
+    "version": "13.5",
+    "build": "37946",
+    "name": "Telegram",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Telegram_13.5_TGM_1.1.0.ipa",
+    "size": 123667789,
+    "modified": "2026-12-09T18:38:53.432+08:00",
+    "file_name": "Telegram_13.5_TGM_1.1.0.ipa"
+  },
+  "/苹果应用 - Appstore apps/彩云天气Pro_7.64.0_解锁会员_证书可能不支持Pro_签名移除EMB不会提示版本过低.ipa": {
+    "bundle_id": "net.colorfulclouds.app.pro",
+    "version": "7.64.0",
+    "build": "10",
+    "name": "彩云天气Pro",
+    "path": "/苹果应用 - Appstore apps/彩云天气Pro_7.64.0_解锁会员_证书可能不支持Pro_签名移除EMB不会提示版本过低.ipa",
+    "size": 73720823,
+    "modified": "2026-12-09T19:36:18.808+08:00",
+    "file_name": "彩云天气Pro_7.64.0_解锁会员_证书可能不支持Pro_签名移除EMB不会提示版本过低.ipa"
+  },
+  "/苹果应用 - Appstore apps/彩云天气_7.64.0_解锁会员_签名移除EMB不会提示版本过低.ipa": {
+    "bundle_id": "net.colorfulclouds.app.pro",
+    "version": "7.64.0",
+    "build": "11",
+    "name": "彩云天气",
+    "path": "/苹果应用 - Appstore apps/彩云天气_7.64.0_解锁会员_签名移除EMB不会提示版本过低.ipa",
+    "size": 122687566,
+    "modified": "2026-12-09T19:36:18.67+08:00",
+    "file_name": "彩云天气_7.64.0_解锁会员_签名移除EMB不会提示版本过低.ipa"
+  },
+  "/苹果应用 - Appstore apps/藏武_1.97_全功能_无敌伤害倍率调节.ipa": {
+    "bundle_id": "com.LYG.Dungeon",
+    "version": "1.97",
+    "build": "5",
+    "name": "藏武",
+    "path": "/苹果应用 - Appstore apps/藏武_1.97_全功能_无敌伤害倍率调节.ipa",
+    "size": 107003366,
+    "modified": "2026-12-09T19:36:31.762+08:00",
+    "file_name": "藏武_1.97_全功能_无敌伤害倍率调节.ipa"
+  },
+  "/苹果应用 - Appstore apps/TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa": {
+    "bundle_id": "com.zhiliaoapp.musically",
+    "version": "48.1.0",
+    "build": "481032",
+    "name": "TikTok",
+    "path": "/苹果应用 - Appstore apps/TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+    "size": 572803141,
+    "modified": "2026-12-09T19:37:08.26+08:00",
+    "file_name": "TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
   }
 }
