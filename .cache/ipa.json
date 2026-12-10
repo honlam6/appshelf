@@ -26758,5 +26758,95 @@
     "size": 572803141,
     "modified": "2026-12-09T19:37:08.26+08:00",
     "file_name": "TikTok_48.1.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/twoyi_1.5.0.ipa": {
+    "bundle_id": "app.twoyi",
+    "version": "1.5.0",
+    "build": "968",
+    "name": "twoyi",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/twoyi_1.5.0.ipa",
+    "size": 640197846,
+    "modified": "2026-12-10T10:25:57.344+08:00",
+    "file_name": "twoyi_1.5.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/神魔之塔_2026.700.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.700",
+    "build": "27833",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/神魔之塔_2026.700.ipa",
+    "size": 216449983,
+    "modified": "2026-12-10T10:23:24.522+08:00",
+    "file_name": "神魔之塔_2026.700.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/DJ串烧集_2.7.0.ipa": {
+    "bundle_id": "com.lanhaizhixing.chuanShaoJi",
+    "version": "2.7.0",
+    "build": "270",
+    "name": "DJ串烧集",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/DJ串烧集_2.7.0.ipa",
+    "size": 69395695,
+    "modified": "2026-12-10T10:22:47.497+08:00",
+    "file_name": "DJ串烧集_2.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/机甲战队_12.6.0.ipa": {
+    "bundle_id": "com.pixonic.wwr",
+    "version": "12.6.0",
+    "build": "296442",
+    "name": "机甲战队",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/机甲战队_12.6.0.ipa",
+    "size": 860926635,
+    "modified": "2026-12-10T10:26:26.936+08:00",
+    "file_name": "机甲战队_12.6.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/三角洲特种部队_1.203.37119.ipa": {
+    "bundle_id": "com.garena.game.dfvn",
+    "version": "1.203.37119",
+    "build": "47",
+    "name": "三角洲特种部队",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/三角洲特种部队_1.203.37119.ipa",
+    "size": 1149768461,
+    "modified": "2026-12-10T10:31:04.385+08:00",
+    "file_name": "三角洲特种部队_1.203.37119.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/PGA巡回赛_5.27.0.ipa": {
+    "bundle_id": "com.concretesoftware.golf",
+    "version": "5.27.0",
+    "build": "19693",
+    "name": "PGA巡回赛",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/PGA巡回赛_5.27.0.ipa",
+    "size": 162649398,
+    "modified": "2026-12-10T10:22:47.714+08:00",
+    "file_name": "PGA巡回赛_5.27.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/魔法时代_3.12.6.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.12.6",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/魔法时代_3.12.6.ipa",
+    "size": 386244149,
+    "modified": "2026-12-10T10:27:57.619+08:00",
+    "file_name": "魔法时代_3.12.6.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/潜水员戴夫_1.0.53.ipa": {
+    "bundle_id": "com.xd.dave.ios.cn",
+    "version": "1.0.53",
+    "build": "115",
+    "name": "潜水员戴夫",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/潜水员戴夫_1.0.53.ipa",
+    "size": 3241722483,
+    "modified": "2026-12-10T10:32:53.694+08:00",
+    "file_name": "潜水员戴夫_1.0.53.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/羊了个羊_1.27.5.ipa": {
+    "bundle_id": "com.easygame2021.sheepmatch",
+    "version": "1.27.5",
+    "build": "2",
+    "name": "羊了个羊",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/羊了个羊_1.27.5.ipa",
+    "size": 287247342,
+    "modified": "2026-12-10T10:29:24.212+08:00",
+    "file_name": "羊了个羊_1.27.5.ipa"
   }
 }
