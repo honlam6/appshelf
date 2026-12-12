@@ -27478,5 +27478,115 @@
     "size": 438954302,
     "modified": "2026-07-20T13:07:51.474+08:00",
     "file_name": "微信_8.0.70多开qy简洁版0720.ipa"
+  },
+  "/苹果应用 - Appstore apps/弓箭传说国际服_8.4.1_无敌秒杀等.ipa": {
+    "bundle_id": "com.habby.archero",
+    "version": "8.4.1",
+    "build": "4",
+    "name": "Archero",
+    "path": "/苹果应用 - Appstore apps/弓箭传说国际服_8.4.1_无敌秒杀等.ipa",
+    "size": 885571058,
+    "modified": "2026-12-11T18:18:53.44+08:00",
+    "file_name": "弓箭传说国际服_8.4.1_无敌秒杀等.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开qy简洁LC版1210.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开qy简洁LC版1210.ipa",
+    "size": 541465692,
+    "modified": "2026-12-11T18:32:39.902+08:00",
+    "file_name": "微信8.0.80多开qy简洁LC版1210.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80官替美化LC版1210.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80官替美化LC版1210.ipa",
+    "size": 610050267,
+    "modified": "2026-12-11T18:33:04.171+08:00",
+    "file_name": "微信8.0.80官替美化LC版1210.ipa"
+  },
+  "/苹果应用 - Appstore apps/弓箭传说_4.2.0_无敌秒杀等.ipa": {
+    "bundle_id": "com.habby.gongjian",
+    "version": "4.2.0",
+    "build": "5",
+    "name": "弓箭传说",
+    "path": "/苹果应用 - Appstore apps/弓箭传说_4.2.0_无敌秒杀等.ipa",
+    "size": 755989998,
+    "modified": "2026-12-11T18:18:46.351+08:00",
+    "file_name": "弓箭传说_4.2.0_无敌秒杀等.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1022.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1022.ipa",
+    "size": 415481416,
+    "modified": "2026-10-22T23:29:26.088+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版1022.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1028.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1028.ipa",
+    "size": 415851803,
+    "modified": "2026-10-29T02:12:14.599+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版1028.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1009.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1009.ipa",
+    "size": 413302444,
+    "modified": "2026-10-09T19:07:00.626+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版1009.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1016.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1016.ipa",
+    "size": 413537803,
+    "modified": "2026-10-16T01:32:17.17+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版1016.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0921.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0921.ipa",
+    "size": 413747207,
+    "modified": "2026-09-21T03:22:32.508+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版0921.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1005.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版1005.ipa",
+    "size": 412929606,
+    "modified": "2026-10-05T23:19:05.555+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版1005.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0713.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0713.ipa",
+    "size": 438404103,
+    "modified": "2026-07-14T02:24:44.381+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版0713.ipa"
   }
 }

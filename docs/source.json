@@ -10,8 +10,8 @@
     "com.tencent.xin",
     "com.tencent.wx",
     "com.tencent.qy.xin",
-    "com.zyx.xuncha",
-    "com.atebits.Tweetie2"
+    "com.habby.archero",
+    "com.habby.gongjian"
   ],
   "apps": [
     {
@@ -117,6 +117,14 @@
           "date": "2026-12-07",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.81%2F%E5%BE%AE%E4%BF%A1_8.0.81%E5%AE%98%E6%9B%BF%E7%BE%8E%E5%8C%96LC%E7%89%881206.ipa",
           "size": 580818006,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.80",
+          "buildVersion": "8.0.80.34",
+          "date": "2026-12-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.80%2F%E5%BE%AE%E4%BF%A18.0.80%E5%AE%98%E6%9B%BF%E7%BE%8E%E5%8C%96LC%E7%89%881210.ipa",
+          "size": 610050267,
           "minOSVersion": "14.0"
         },
         {
@@ -3497,6 +3505,14 @@
           "version": "8.0.80",
           "buildVersion": "8.0.80.34",
           "date": "2026-12-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.80%2F%E5%BE%AE%E4%BF%A18.0.80%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81LC%E7%89%881210.ipa",
+          "size": 541465692,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.80",
+          "buildVersion": "8.0.80.34",
+          "date": "2026-12-11",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.80%2F%E5%BE%AE%E4%BF%A18.0.80%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881210.ipa",
           "size": 538017788,
           "minOSVersion": "14.0"
@@ -4536,6 +4552,14 @@
         {
           "version": "8.0.70",
           "buildVersion": "8.0.70.33",
+          "date": "2026-10-29",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881028.ipa",
+          "size": 415851803,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
           "date": "2026-10-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%BE%8E%E5%8C%96%E7%89%881022.ipa",
           "size": 458314910,
@@ -4547,6 +4571,14 @@
           "date": "2026-10-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%B2%BE%E7%AE%80%E7%89%881022.ipa",
           "size": 392393995,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
+          "date": "2026-10-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881022.ipa",
+          "size": 415481416,
           "minOSVersion": "14.0"
         },
         {
@@ -4568,6 +4600,14 @@
         {
           "version": "8.0.70",
           "buildVersion": "8.0.70.33",
+          "date": "2026-10-16",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881016.ipa",
+          "size": 413537803,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
           "date": "2026-10-09",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%BE%8E%E5%8C%96%E7%89%881009.ipa",
           "size": 455252320,
@@ -4584,6 +4624,22 @@
         {
           "version": "8.0.70",
           "buildVersion": "8.0.70.33",
+          "date": "2026-10-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881009.ipa",
+          "size": 413302444,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%881005.ipa",
+          "size": 412929606,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
           "date": "2026-10-05",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%BE%8E%E5%8C%96%E7%89%881005.ipa",
           "size": 454866071,
@@ -4595,6 +4651,14 @@
           "date": "2026-09-21",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%B2%BE%E7%AE%80%E7%89%880921.ipa",
           "size": 391253231,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
+          "date": "2026-09-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%880921.ipa",
+          "size": 413747207,
           "minOSVersion": "14.0"
         },
         {
@@ -4886,6 +4950,14 @@
           "minOSVersion": "14.0"
         },
         {
+          "version": "8.0.70",
+          "buildVersion": "8.0.70.33",
+          "date": "2026-07-14",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.70%2F%E5%BE%AE%E4%BF%A1_8.0.70%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%880713.ipa",
+          "size": 438404103,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "8.0.69",
           "buildVersion": "8.0.69.33",
           "date": "2026-09-03",
@@ -4947,6 +5019,60 @@
           "date": "2026-07-31",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.69%2F%E5%BE%AE%E4%BF%A18.0.69%E5%A4%9A%E5%BC%80qy%E7%AE%80%E6%B4%81%E7%89%880730.ipa",
           "size": 435575611,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Archero",
+      "bundleIdentifier": "com.habby.archero",
+      "developerName": "App Shelf",
+      "subtitle": "弓箭传说国际服_8.4.1_无敌秒杀等.ipa",
+      "localizedDescription": "弓箭传说国际服_8.4.1_无敌秒杀等.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.habby.archero.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "8.4.1",
+          "buildVersion": "4",
+          "date": "2026-12-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4%E5%9B%BD%E9%99%85%E6%9C%8D_8.4.1_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80%E7%AD%89.ipa",
+          "size": 885571058,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "弓箭传说",
+      "bundleIdentifier": "com.habby.gongjian",
+      "developerName": "App Shelf",
+      "subtitle": "弓箭传说_4.2.0_无敌秒杀等.ipa",
+      "localizedDescription": "弓箭传说_4.2.0_无敌秒杀等.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.habby.gongjian.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "buildVersion": "5",
+          "date": "2026-12-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4_4.2.0_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80%E7%AD%89.ipa",
+          "size": 755989998,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.0.2",
+          "buildVersion": "2",
+          "date": "2026-11-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4_4.0.2.ipa",
+          "size": 762628921,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.11.0",
+          "buildVersion": "2",
+          "date": "2026-08-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4_3.11.0.ipa",
+          "size": 700995262,
           "minOSVersion": "14.0"
         }
       ]
@@ -7190,6 +7316,14 @@
           "date": "2026-11-21",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.3_%E5%85%A8%E6%96%B0UI_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
           "size": 24875404,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "101",
+          "date": "2026-10-29",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.1_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
+          "size": 31176376,
           "minOSVersion": "14.0"
         },
         {
@@ -9632,6 +9766,49 @@
       ]
     },
     {
+      "name": "Swiftgram",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "App Shelf",
+      "subtitle": "Swiftgram_13.2_全功能.ipa",
+      "localizedDescription": "Swiftgram_13.2_全功能.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "13.2",
+          "buildVersion": "361",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FSwiftgram_13.2_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 82756252,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.2",
+          "buildVersion": "361",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FSwiftgram_13.2_%E5%B7%A8%E9%AD%94%E7%89%88%E6%9C%AC.ipa",
+          "size": 82934482,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.1.2",
+          "buildVersion": "350",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FSwiftgram_13.1.2_%E9%98%B2%E6%92%A4%E5%9B%9E%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%EF%BC%8C%E4%BF%9D%E5%AD%98%E5%8F%97%E9%99%90%E5%88%B6%E7%9A%84%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%AD%89.ipa",
+          "size": 86533421,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.1.2",
+          "buildVersion": "350",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FSwiftgram_13.1.2_%E8%A7%A3%E9%94%81Pro.ipa",
+          "size": 82037570,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "CounterFlame",
       "bundleIdentifier": "com.ScarletWork.CounterFlame",
       "developerName": "App Shelf",
@@ -10919,6 +11096,33 @@
       ]
     },
     {
+      "name": "美式台球",
+      "bundleIdentifier": "com.miniclip.8ballpoolmult36",
+      "developerName": "App Shelf",
+      "subtitle": "美式台球_56.31.0.ipa",
+      "localizedDescription": "美式台球_56.31.0.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "56.31.0",
+          "buildVersion": "5330",
+          "date": "2026-11-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E7%BE%8E%E5%BC%8F%E5%8F%B0%E7%90%83_56.31.0.ipa",
+          "size": 180208927,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "56.28.2",
+          "buildVersion": "5313",
+          "date": "2026-12-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F8%E7%90%83%E5%8F%B0%E7%90%83_56.35.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 158911264,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "泰拉瑞亚",
       "bundleIdentifier": "com.idreamsky.terraria",
       "developerName": "App Shelf",
@@ -10957,33 +11161,6 @@
           "date": "2026-10-20",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A_14.58001_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80%E7%AD%89.ipa",
           "size": 331836814,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "弓箭传说",
-      "bundleIdentifier": "com.habby.gongjian",
-      "developerName": "App Shelf",
-      "subtitle": "弓箭传说_4.0.2.ipa",
-      "localizedDescription": "弓箭传说_4.0.2.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.habby.gongjian.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "4.0.2",
-          "buildVersion": "2",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4_4.0.2.ipa",
-          "size": 762628921,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.11.0",
-          "buildVersion": "2",
-          "date": "2026-08-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%BC%93%E7%AE%AD%E4%BC%A0%E8%AF%B4_3.11.0.ipa",
-          "size": 700995262,
           "minOSVersion": "14.0"
         }
       ]
@@ -11143,25 +11320,6 @@
           "date": "2026-07-06",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%BC%AB%E5%A8%81%EF%BC%9A%E8%B6%85%E7%BA%A7%E4%BA%89%E9%9C%B8%E6%88%98_57.0.0.ipa",
           "size": 2203663761,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "美式台球",
-      "bundleIdentifier": "com.miniclip.8ballpoolmult36",
-      "developerName": "App Shelf",
-      "subtitle": "美式台球_56.31.0.ipa",
-      "localizedDescription": "美式台球_56.31.0.ipa",
-      "iconURL": "https://github.com/honlam6.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "56.31.0",
-          "buildVersion": "5330",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E7%BE%8E%E5%BC%8F%E5%8F%B0%E7%90%83_56.31.0.ipa",
-          "size": 180208927,
           "minOSVersion": "14.0"
         }
       ]
@@ -11448,33 +11606,6 @@
           "date": "2026-11-06",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FTurrit_1.5.7_Lead.ipa",
           "size": 102638108,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Swiftgram",
-      "bundleIdentifier": "app.swiftgram.ios",
-      "developerName": "App Shelf",
-      "subtitle": "Swiftgram_13.1.2_防撤回，去广告，保存受限制的照片视频等.ipa",
-      "localizedDescription": "Swiftgram_13.1.2_防撤回，去广告，保存受限制的照片视频等.ipa",
-      "iconURL": "https://github.com/honlam6.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "13.1.2",
-          "buildVersion": "350",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FSwiftgram_13.1.2_%E9%98%B2%E6%92%A4%E5%9B%9E%EF%BC%8C%E5%8E%BB%E5%B9%BF%E5%91%8A%EF%BC%8C%E4%BF%9D%E5%AD%98%E5%8F%97%E9%99%90%E5%88%B6%E7%9A%84%E7%85%A7%E7%89%87%E8%A7%86%E9%A2%91%E7%AD%89.ipa",
-          "size": 86533421,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "13.1.2",
-          "buildVersion": "350",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FSwiftgram_13.1.2_%E8%A7%A3%E9%94%81Pro.ipa",
-          "size": 82037570,
           "minOSVersion": "14.0"
         }
       ]
@@ -14998,6 +15129,25 @@
           "date": "2026-07-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2Fuz%E5%BD%B1%E8%A7%86_1.6.76.ipa",
           "size": 46679330,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "巨魔清理",
+      "bundleIdentifier": "com.local.trollcleaner",
+      "developerName": "App Shelf",
+      "subtitle": "TrollCleaner_2.1_清理垃圾_支持巨魔.ipa",
+      "localizedDescription": "TrollCleaner_2.1_清理垃圾_支持巨魔.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "12",
+          "date": "2026-07-19",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FTrollCleaner_2.1_%E6%B8%85%E7%90%86%E5%9E%83%E5%9C%BE_%E6%94%AF%E6%8C%81%E5%B7%A8%E9%AD%94.ipa",
+          "size": 2809989,
           "minOSVersion": "14.0"
         }
       ]
