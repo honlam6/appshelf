@@ -28298,5 +28298,55 @@
     "size": 603386675,
     "modified": "2026-12-15T08:38:29.382+08:00",
     "file_name": "微信8.0.80多开qy美化LC版1214.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/旅游小镇_2.12.1871.ipa": {
+    "bundle_id": "io.randomco.travel",
+    "version": "2.12.1871",
+    "build": "94542",
+    "name": "旅游小镇",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/旅游小镇_2.12.1871.ipa",
+    "size": 159041873,
+    "modified": "2026-12-16T18:11:28.849+08:00",
+    "file_name": "旅游小镇_2.12.1871.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/生化危机4_1.0.7@jp.co.capcom.RE4US.ipa": {
+    "bundle_id": "jp.co.capcom.RE4US",
+    "version": "1.0.7",
+    "build": "26011300.17.0",
+    "name": "生化危机4",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/生化危机4_1.0.7@jp.co.capcom.RE4US.ipa",
+    "size": 484872455,
+    "modified": "2026-12-16T18:10:35.049+08:00",
+    "file_name": "生化危机4_1.0.7@jp.co.capcom.RE4US.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/VideoGo_7.9.9.ipa": {
+    "bundle_id": "com.hikvision.videogo",
+    "version": "7.9.9",
+    "build": "2956179",
+    "name": "VideoGo",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/VideoGo_7.9.9.ipa",
+    "size": 344480885,
+    "modified": "2026-12-16T18:12:17.306+08:00",
+    "file_name": "VideoGo_7.9.9.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/七龙珠：爆裂激战_6.7.6.ipa": {
+    "bundle_id": "jp.co.bandainamcogames.BNGI0211",
+    "version": "6.7.6",
+    "build": "481.0",
+    "name": "七龙珠：爆裂激战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/七龙珠：爆裂激战_6.7.6.ipa",
+    "size": 288886622,
+    "modified": "2026-12-16T18:12:12.325+08:00",
+    "file_name": "七龙珠：爆裂激战_6.7.6.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/魔法琴键3_13.121.007.ipa": {
+    "bundle_id": "com.amanotes.magictiles",
+    "version": "13.121.007",
+    "build": "2612111014",
+    "name": "魔法琴键3",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/魔法琴键3_13.121.007.ipa",
+    "size": 269278489,
+    "modified": "2026-12-16T18:12:23.067+08:00",
+    "file_name": "魔法琴键3_13.121.007.ipa"
   }
 }
