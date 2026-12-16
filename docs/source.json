@@ -7,13 +7,32 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "com.fengqing.lockipcc27",
     "com.amanotes.magictiles",
     "com.hikvision.videogo",
     "jp.co.bandainamcogames.BNGI0211",
-    "io.randomco.travel",
-    "jp.co.capcom.RE4US"
+    "io.randomco.travel"
   ],
   "apps": [
+    {
+      "name": "LockIPCC27",
+      "bundleIdentifier": "com.fengqing.lockipcc27",
+      "developerName": "App Shelf",
+      "subtitle": "LockIPCC27v2.0正式版.ipa",
+      "localizedDescription": "LockIPCC27v2.0正式版.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.fengqing.lockipcc27.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "1",
+          "date": "2026-12-16",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FLockIPCC27v2.0%E6%AD%A3%E5%BC%8F%E7%89%88.ipa",
+          "size": 23208401,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "魔法琴键3",
       "bundleIdentifier": "com.amanotes.magictiles",
@@ -23,6 +42,14 @@
       "iconURL": "https://appshelf-egm.pages.dev/icons/com.amanotes.magictiles.png",
       "tintColor": "#6385ef",
       "versions": [
+        {
+          "version": "13.121.007",
+          "buildVersion": "2612111014",
+          "date": "2026-12-16",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F6%2F%E9%AD%94%E6%B3%95%E7%90%B4%E9%94%AE3_13.121.007.ipa",
+          "size": 269257420,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "13.121.007",
           "buildVersion": "2612111014",
@@ -7515,14 +7542,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_3.66.0.ipa",
           "size": 235236171,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.65.1",
-          "buildVersion": "92710",
-          "date": "2026-07-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_3.65.1.ipa",
-          "size": 229299837,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -7624,14 +7643,6 @@
           "date": "2026-07-19",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%8A%A8%E7%89%A9%E7%8E%8B%E8%80%85_6.22.0.ipa",
           "size": 216242799,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.21.0",
-          "buildVersion": "41524",
-          "date": "2026-07-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%8A%A8%E7%89%A9%E7%8E%8B%E8%80%85_6.21.0.ipa",
-          "size": 216244987,
           "minOSVersion": "14.0"
         }
       ]

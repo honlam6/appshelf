@@ -28348,5 +28348,25 @@
     "size": 269278489,
     "modified": "2026-12-16T18:12:23.067+08:00",
     "file_name": "魔法琴键3_13.121.007.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.0正式版.ipa": {
+    "bundle_id": "com.fengqing.lockipcc27",
+    "version": "2.0",
+    "build": "1",
+    "name": "LockIPCC27",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.0正式版.ipa",
+    "size": 23208401,
+    "modified": "2026-12-16T23:01:13.952+08:00",
+    "file_name": "LockIPCC27v2.0正式版.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/魔法琴键3_13.121.007.ipa": {
+    "bundle_id": "com.amanotes.magictiles",
+    "version": "13.121.007",
+    "build": "2612111014",
+    "name": "魔法琴键3",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/魔法琴键3_13.121.007.ipa",
+    "size": 269257420,
+    "modified": "2026-12-16T22:47:45.991+08:00",
+    "file_name": "魔法琴键3_13.121.007.ipa"
   }
 }
