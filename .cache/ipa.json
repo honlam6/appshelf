@@ -28158,5 +28158,145 @@
     "size": 820975,
     "modified": "2026-12-15T11:46:13.331+08:00",
     "file_name": "Facet_0.1.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Swiftgram_13.2.ipa": {
+    "bundle_id": "app.swiftgram.ios",
+    "version": "13.2",
+    "build": "361",
+    "name": "Swiftgram",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Swiftgram_13.2.ipa",
+    "size": 85508729,
+    "modified": "2026-12-15T12:58:38.897+08:00",
+    "file_name": "Swiftgram_13.2.ipa"
+  },
+  "/苹果应用 - Appstore apps/房产达人_1.720_无限金币金钱.ipa": {
+    "bundle_id": "com.imaginalis.HouseFlipperMobile",
+    "version": "1.720",
+    "build": "2",
+    "name": "House Flipper",
+    "path": "/苹果应用 - Appstore apps/房产达人_1.720_无限金币金钱.ipa",
+    "size": 514397606,
+    "modified": "2026-12-15T15:46:22.955+08:00",
+    "file_name": "房产达人_1.720_无限金币金钱.ipa"
+  },
+  "/苹果应用 - Appstore apps/小红书_9.59_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa": {
+    "bundle_id": "com.xingin.discover",
+    "version": "9.59",
+    "build": "9590838",
+    "name": "小红书",
+    "path": "/苹果应用 - Appstore apps/小红书_9.59_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa",
+    "size": 219819573,
+    "modified": "2026-12-15T15:46:19.761+08:00",
+    "file_name": "小红书_9.59_去水印_设置界面右上角打开菜单功能，打开插件才能使用功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/藏武_1.98_全功能_解锁内购_解锁所有角色技能等.ipa": {
+    "bundle_id": "com.LYG.Dungeon",
+    "version": "1.98",
+    "build": "5",
+    "name": "藏武",
+    "path": "/苹果应用 - Appstore apps/藏武_1.98_全功能_解锁内购_解锁所有角色技能等.ipa",
+    "size": 115500834,
+    "modified": "2026-12-15T15:46:17.308+08:00",
+    "file_name": "藏武_1.98_全功能_解锁内购_解锁所有角色技能等.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/极限越野摩托车特技竞速漂移比赛_8.34.0.ipa": {
+    "bundle_id": "com.topfreegames.bikeracefree",
+    "version": "8.34.0",
+    "build": "3826",
+    "name": "极限越野摩托车特技竞速漂移比赛",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/极限越野摩托车特技竞速漂移比赛_8.34.0.ipa",
+    "size": 136047795,
+    "modified": "2026-12-15T22:55:56.614+08:00",
+    "file_name": "极限越野摩托车特技竞速漂移比赛_8.34.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/支付宝_12.12.62.ipa": {
+    "bundle_id": "com.alipay.iphoneclient",
+    "version": "12.12.62",
+    "build": "12.12.62.6000",
+    "name": "支付宝",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/支付宝_12.12.62.ipa",
+    "size": 194932903,
+    "modified": "2026-12-15T22:55:40.453+08:00",
+    "file_name": "支付宝_12.12.62.ipa"
+  },
+  "/苹果应用 - Appstore apps/多邻国_7.151.1_解锁会员_无限红心等所有功能.ipa": {
+    "bundle_id": "com.duolingo.DuolingoMobile",
+    "version": "7.151.1",
+    "build": "7.151.1",
+    "name": "Duolingo",
+    "path": "/苹果应用 - Appstore apps/多邻国_7.151.1_解锁会员_无限红心等所有功能.ipa",
+    "size": 215888328,
+    "modified": "2026-12-15T15:46:18.542+08:00",
+    "file_name": "多邻国_7.151.1_解锁会员_无限红心等所有功能.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/狙击手3D_7.20.1.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "7.20.1",
+    "build": "36303",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/5/狙击手3D_7.20.1.ipa",
+    "size": 220713916,
+    "modified": "2026-12-15T22:55:59.754+08:00",
+    "file_name": "狙击手3D_7.20.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/扫描全能王_7.31.0.ipa": {
+    "bundle_id": "com.intsig.CamScannerLite",
+    "version": "7.31.0",
+    "build": "7.31.0.2612041403",
+    "name": "扫描全能王",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/扫描全能王_7.31.0.ipa",
+    "size": 208047350,
+    "modified": "2026-12-15T12:58:46.071+08:00",
+    "file_name": "扫描全能王_7.31.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/SOUL_6.46.0.ipa": {
+    "bundle_id": "com.soulapp.cn",
+    "version": "6.46.0",
+    "build": "261211202200",
+    "name": "SOUL",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/SOUL_6.46.0.ipa",
+    "size": 224002103,
+    "modified": "2026-12-15T12:58:46.253+08:00",
+    "file_name": "SOUL_6.46.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/防窥_2.0.0@com.ycwl.jiankong.ipa": {
+    "bundle_id": "com.ycwl.jiankong",
+    "version": "2.0.0",
+    "build": "1",
+    "name": "防窥",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/防窥_2.0.0@com.ycwl.jiankong.ipa",
+    "size": 21709454,
+    "modified": "2026-12-15T12:44:45.756+08:00",
+    "file_name": "防窥_2.0.0@com.ycwl.jiankong.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.0.ipa": {
+    "bundle_id": "com.huami.facet",
+    "version": "0.2.0",
+    "build": "1",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.0.ipa",
+    "size": 1544133,
+    "modified": "2026-12-15T12:34:31.384+08:00",
+    "file_name": "Facet_0.2.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/iReloc_1.1.0@com.ireloc.ios.ipa": {
+    "bundle_id": "com.ireloc.ios",
+    "version": "1.1.0",
+    "build": "10",
+    "name": "iReloc",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/iReloc_1.1.0@com.ireloc.ios.ipa",
+    "size": 7291772,
+    "modified": "2026-12-15T12:20:08.247+08:00",
+    "file_name": "iReloc_1.1.0@com.ireloc.ios.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开qy美化LC版1214.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开qy美化LC版1214.ipa",
+    "size": 603386675,
+    "modified": "2026-12-15T08:38:29.382+08:00",
+    "file_name": "微信8.0.80多开qy美化LC版1214.ipa"
   }
 }
