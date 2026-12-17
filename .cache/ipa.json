@@ -28368,5 +28368,15 @@
     "size": 269257420,
     "modified": "2026-12-16T22:47:45.991+08:00",
     "file_name": "魔法琴键3_13.121.007.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/动物王者_7.9.0.ipa": {
+    "bundle_id": "com.fungames.battleroyale",
+    "version": "7.9.0",
+    "build": "54824",
+    "name": "动物王者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/动物王者_7.9.0.ipa",
+    "size": 196842899,
+    "modified": "2026-12-17T08:57:38.897+08:00",
+    "file_name": "动物王者_7.9.0.ipa"
   }
 }
