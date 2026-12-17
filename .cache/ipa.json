@@ -28418,5 +28418,25 @@
     "size": 3439608008,
     "modified": "2026-12-17T22:21:59.094+08:00",
     "file_name": "Farlight84_843.7.100_骨骼绘制等多种绘制_自动瞄准等功能.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0627.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0627.ipa",
+    "size": 438223210,
+    "modified": "2026-06-27T11:45:27.225+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版0627.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0622.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.70/微信_8.0.70多开qy简洁版0622.ipa",
+    "size": 438994627,
+    "modified": "2026-06-22T22:14:18.795+08:00",
+    "file_name": "微信_8.0.70多开qy简洁版0622.ipa"
   }
 }
