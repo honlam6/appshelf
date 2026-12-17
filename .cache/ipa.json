@@ -28378,5 +28378,45 @@
     "size": 196842899,
     "modified": "2026-12-17T08:57:38.897+08:00",
     "file_name": "动物王者_7.9.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/ALink Apps+_1.2.6.ipa": {
+    "bundle_id": "com.pcgger.alink.apps.plus",
+    "version": "1.2.6",
+    "build": "255",
+    "name": "ALink Apps+",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/ALink Apps+_1.2.6.ipa",
+    "size": 635419894,
+    "modified": "2026-12-17T20:17:57.255+08:00",
+    "file_name": "ALink Apps+_1.2.6.ipa"
+  },
+  "/苹果应用 - Appstore apps/CS2手游_5.9.4_全功能_解锁所有刀，手套，枪皮等.ipa": {
+    "bundle_id": "com.ScarletWork.CounterFlame",
+    "version": "1.4.1",
+    "build": "7",
+    "name": "CounterFlame",
+    "path": "/苹果应用 - Appstore apps/CS2手游_5.9.4_全功能_解锁所有刀，手套，枪皮等.ipa",
+    "size": 1830366342,
+    "modified": "2026-12-17T22:17:56.989+08:00",
+    "file_name": "CS2手游_5.9.4_全功能_解锁所有刀，手套，枪皮等.ipa"
+  },
+  "/苹果应用 - Appstore apps/模拟城市_1.86.1_无限资源_若安装没有悬浮窗，关锁定旋转屏幕转一下就有了.ipa": {
+    "bundle_id": "com.ea.simcitymobile.bv",
+    "version": "1.86.1",
+    "build": "1.86.1.17001155",
+    "name": "SimCity",
+    "path": "/苹果应用 - Appstore apps/模拟城市_1.86.1_无限资源_若安装没有悬浮窗，关锁定旋转屏幕转一下就有了.ipa",
+    "size": 282008764,
+    "modified": "2026-12-17T22:17:54.795+08:00",
+    "file_name": "模拟城市_1.86.1_无限资源_若安装没有悬浮窗，关锁定旋转屏幕转一下就有了.ipa"
+  },
+  "/苹果应用 - Appstore apps/Farlight84_843.7.100_骨骼绘制等多种绘制_自动瞄准等功能.ipa": {
+    "bundle_id": "com.farlightgames.farlight84.iosglobal",
+    "version": "843.7.100",
+    "build": "0.111",
+    "name": "Farlight 84",
+    "path": "/苹果应用 - Appstore apps/Farlight84_843.7.100_骨骼绘制等多种绘制_自动瞄准等功能.ipa",
+    "size": 3439608008,
+    "modified": "2026-12-17T22:21:59.094+08:00",
+    "file_name": "Farlight84_843.7.100_骨骼绘制等多种绘制_自动瞄准等功能.ipa"
   }
 }
