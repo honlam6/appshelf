@@ -28438,5 +28438,155 @@
     "size": 438994627,
     "modified": "2026-06-22T22:14:18.795+08:00",
     "file_name": "微信_8.0.70多开qy简洁版0622.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/WQFiles_0.9.74.ipa": {
+    "bundle_id": "cz.kolbi.wqfiles",
+    "version": "0.9.74",
+    "build": "140",
+    "name": "WQ Files",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/WQFiles_0.9.74.ipa",
+    "size": 4032978,
+    "modified": "2026-12-18T10:07:05.947+08:00",
+    "file_name": "WQFiles_0.9.74.ipa"
+  },
+  "/苹果应用 - Appstore apps/元气骑士前传_1.14.0_全功能_超级秒杀超级攻速.ipa": {
+    "bundle_id": "com.chillyroom.soulknightprequel",
+    "version": "1.14.0",
+    "build": "2",
+    "name": "SoulKnightPrequel",
+    "path": "/苹果应用 - Appstore apps/元气骑士前传_1.14.0_全功能_超级秒杀超级攻速.ipa",
+    "size": 565154869,
+    "modified": "2026-12-18T10:17:37.659+08:00",
+    "file_name": "元气骑士前传_1.14.0_全功能_超级秒杀超级攻速.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/LiquidGlassHelper-1.0.3.ipa": {
+    "bundle_id": "com.zhosix.glass",
+    "version": "1.0.3",
+    "build": "4",
+    "name": "液态玻璃助手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/LiquidGlassHelper-1.0.3.ipa",
+    "size": 1937676,
+    "modified": "2026-12-18T10:00:48.256+08:00",
+    "file_name": "LiquidGlassHelper-1.0.3.ipa"
+  },
+  "/苹果应用 - Appstore apps/元气骑士_8.8.1_全功能_无限血量无限能量无限技能.ipa": {
+    "bundle_id": "com.ChillyRoom.DungeonShooter",
+    "version": "8.8.1",
+    "build": "1542",
+    "name": "SoulKnight",
+    "path": "/苹果应用 - Appstore apps/元气骑士_8.8.1_全功能_无限血量无限能量无限技能.ipa",
+    "size": 830382698,
+    "modified": "2026-12-18T10:17:38.017+08:00",
+    "file_name": "元气骑士_8.8.1_全功能_无限血量无限能量无限技能.ipa"
+  },
+  "/苹果应用 - Appstore apps/UrbanHeat_6.35.0_欲望之城全功能_骨骼绘制等多种绘制.ipa": {
+    "bundle_id": "gg.oneupgames.ggclient",
+    "version": "6.35.0",
+    "build": "33439",
+    "name": "Urban Heat",
+    "path": "/苹果应用 - Appstore apps/UrbanHeat_6.35.0_欲望之城全功能_骨骼绘制等多种绘制.ipa",
+    "size": 881124743,
+    "modified": "2026-12-18T10:17:37.625+08:00",
+    "file_name": "UrbanHeat_6.35.0_欲望之城全功能_骨骼绘制等多种绘制.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.6.0.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme",
+    "version": "41.6.0",
+    "build": "416027",
+    "name": "抖音",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.6.0.ipa",
+    "size": 730082845,
+    "modified": "2026-12-18T10:15:45.594+08:00",
+    "file_name": "抖音_41.6.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/飞机射击1945_15.94.ipa": {
+    "bundle_id": "com.os.airforce",
+    "version": "15.94",
+    "build": "0",
+    "name": "飞机射击1945",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/飞机射击1945_15.94.ipa",
+    "size": 344086685,
+    "modified": "2026-12-18T09:19:07.095+08:00",
+    "file_name": "飞机射击1945_15.94.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.60.ipa": {
+    "bundle_id": "com.taobao.fleamarket",
+    "version": "7.29.60",
+    "build": "61067844",
+    "name": "闲鱼",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.60.ipa",
+    "size": 173153782,
+    "modified": "2026-12-18T09:18:13.182+08:00",
+    "file_name": "闲鱼_7.29.60.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/爱神突袭者_1.2.83.ipa": {
+    "bundle_id": "com.evilzeppelin.erosraiders",
+    "version": "1.2.83",
+    "build": "1",
+    "name": "爱神突袭者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/爱神突袭者_1.2.83.ipa",
+    "size": 362057893,
+    "modified": "2026-12-18T09:18:56.759+08:00",
+    "file_name": "爱神突袭者_1.2.83.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音pro_41.6.0.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme😡",
+    "version": "41.6.0",
+    "build": "416027",
+    "name": "抖音pro",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音pro_41.6.0.ipa",
+    "size": 730082960,
+    "modified": "2026-12-18T10:15:34.988+08:00",
+    "file_name": "抖音pro_41.6.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/星陨计划_5.0.1.116851.ipa": {
+    "bundle_id": "com.nerversoft.ark.recode",
+    "version": "5.0.1.116851",
+    "build": "0",
+    "name": "星陨计划",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/星陨计划_5.0.1.116851.ipa",
+    "size": 369730994,
+    "modified": "2026-12-18T09:18:10.827+08:00",
+    "file_name": "星陨计划_5.0.1.116851.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/魅欲别墅_75.1.1.ipa": {
+    "bundle_id": "com.GreenT.HornyVilla",
+    "version": "75.1.1",
+    "build": "0",
+    "name": "魅欲别墅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/魅欲别墅_75.1.1.ipa",
+    "size": 158716938,
+    "modified": "2026-12-18T09:17:00.337+08:00",
+    "file_name": "魅欲别墅_75.1.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/机场模拟器_2.02.0100.ipa": {
+    "bundle_id": "com.playrion.airportmanager",
+    "version": "2.02.0100",
+    "build": "2.02.0100",
+    "name": "机场模拟器",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/机场模拟器_2.02.0100.ipa",
+    "size": 227917703,
+    "modified": "2026-12-18T09:17:57.95+08:00",
+    "file_name": "机场模拟器_2.02.0100.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/贤者同盟_3.13.0.ipa": {
+    "bundle_id": "com.studiosages.sage",
+    "version": "3.13.0",
+    "build": "26101600",
+    "name": "贤者同盟",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/贤者同盟_3.13.0.ipa",
+    "size": 165091368,
+    "modified": "2026-12-18T09:16:58.865+08:00",
+    "file_name": "贤者同盟_3.13.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/iBox影视_2.5.1.ipa": {
+    "bundle_id": "com.super.tvbox",
+    "version": "2.5.1",
+    "build": "1",
+    "name": "iBox影视",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/iBox影视_2.5.1.ipa",
+    "size": 103197112,
+    "modified": "2026-12-18T09:17:25.555+08:00",
+    "file_name": "iBox影视_2.5.1.ipa"
   }
 }
