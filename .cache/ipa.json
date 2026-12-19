@@ -28588,5 +28588,55 @@
     "size": 103197112,
     "modified": "2026-12-18T09:17:25.555+08:00",
     "file_name": "iBox影视_2.5.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/狙击手3D_7.22.0.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "7.22.0",
+    "build": "36634",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/狙击手3D_7.22.0.ipa",
+    "size": 222919819,
+    "modified": "2026-12-19T10:54:42.736+08:00",
+    "file_name": "狙击手3D_7.22.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/铁甲钢拳：冠军_86.86.106.ipa": {
+    "bundle_id": "com.reliancegames.rschampions",
+    "version": "86.86.106",
+    "build": "86.86.106",
+    "name": "铁甲钢拳：冠军",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/铁甲钢拳：冠军_86.86.106.ipa",
+    "size": 735519695,
+    "modified": "2026-12-19T10:56:44.959+08:00",
+    "file_name": "铁甲钢拳：冠军_86.86.106.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/iFBAs_2.4.5.ipa": {
+    "bundle_id": "com.eziochiu.iPFBA",
+    "version": "2.4.5",
+    "build": "2.4.5.10",
+    "name": "iFBAs",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/iFBAs_2.4.5.ipa",
+    "size": 172298873,
+    "modified": "2026-12-19T11:34:23.575+08:00",
+    "file_name": "iFBAs_2.4.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/地球末日：生存之战_1.55.1.ipa": {
+    "bundle_id": "zombie.survival.craft.z",
+    "version": "1.55.1",
+    "build": "992",
+    "name": "地球末日：生存之战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/地球末日：生存之战_1.55.1.ipa",
+    "size": 1105680925,
+    "modified": "2026-12-19T10:57:33.43+08:00",
+    "file_name": "地球末日：生存之战_1.55.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/边狱公司_1.121.1.ipa": {
+    "bundle_id": "com.ProjectMoon.LimbusCompany",
+    "version": "1.121.1",
+    "build": "1",
+    "name": "边狱公司",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/边狱公司_1.121.1.ipa",
+    "size": 600254098,
+    "modified": "2026-12-19T10:56:44.206+08:00",
+    "file_name": "边狱公司_1.121.1.ipa"
   }
 }
