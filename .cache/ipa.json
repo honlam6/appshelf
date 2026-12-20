@@ -28638,5 +28638,45 @@
     "size": 600254098,
     "modified": "2026-12-19T10:56:44.206+08:00",
     "file_name": "边狱公司_1.121.1.ipa"
+  },
+  "/苹果应用 - Appstore apps/TikTok_48.2.0_支持保存视频、去广告、自动下一条、纯净模式.ipa": {
+    "bundle_id": "com.zhiliaoapp.musically",
+    "version": "48.2.0",
+    "build": "482034",
+    "name": "TikTok",
+    "path": "/苹果应用 - Appstore apps/TikTok_48.2.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+    "size": 579881695,
+    "modified": "2026-12-20T08:41:38.202+08:00",
+    "file_name": "TikTok_48.2.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
+  },
+  "/苹果应用 - Appstore apps/飞机大厨_17.0.1_全功能_无限金币／无限宝石／无限燃油等资源.ipa": {
+    "bundle_id": "com.nordcurrent.airplanecn",
+    "version": "17.0.1",
+    "build": "2596",
+    "name": "Airplane Chefs",
+    "path": "/苹果应用 - Appstore apps/飞机大厨_17.0.1_全功能_无限金币／无限宝石／无限燃油等资源.ipa",
+    "size": 190981312,
+    "modified": "2026-12-20T08:41:38.205+08:00",
+    "file_name": "飞机大厨_17.0.1_全功能_无限金币／无限宝石／无限燃油等资源.ipa"
+  },
+  "/苹果应用 - Appstore apps/开心消消乐_1.164.180_无限道具等.ipa": {
+    "bundle_id": "com.happyelements.1OSAnimal",
+    "version": "1.164.180",
+    "build": "1.164.180",
+    "name": "开心消消乐",
+    "path": "/苹果应用 - Appstore apps/开心消消乐_1.164.180_无限道具等.ipa",
+    "size": 363393075,
+    "modified": "2026-12-20T08:41:38.207+08:00",
+    "file_name": "开心消消乐_1.164.180_无限道具等.ipa"
+  },
+  "/苹果应用 - Appstore apps/X_12.53_NFB_具有下载视频，翻译等多个功能__仅限iOS15.0及以上.ipa": {
+    "bundle_id": "com.atebits.Tweetie2",
+    "version": "12.53",
+    "build": "29",
+    "name": "X",
+    "path": "/苹果应用 - Appstore apps/X_12.53_NFB_具有下载视频，翻译等多个功能__仅限iOS15.0及以上.ipa",
+    "size": 301787080,
+    "modified": "2026-12-20T08:41:38.094+08:00",
+    "file_name": "X_12.53_NFB_具有下载视频，翻译等多个功能__仅限iOS15.0及以上.ipa"
   }
 }
