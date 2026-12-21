@@ -28698,5 +28698,55 @@
     "size": 25048895,
     "modified": "2026-12-20T23:06:11.471+08:00",
     "file_name": "怪兽1.0.6_第一次进入软件选择网络后大退在重新进入即可.ipa"
+  },
+  "/苹果应用 - Appstore apps/藏武_1.99_全功能.ipa": {
+    "bundle_id": "com.LYG.Dungeon",
+    "version": "1.99",
+    "build": "5",
+    "name": "藏武",
+    "path": "/苹果应用 - Appstore apps/藏武_1.99_全功能.ipa",
+    "size": 119330731,
+    "modified": "2026-12-21T08:15:40.841+08:00",
+    "file_name": "藏武_1.99_全功能.ipa"
+  },
+  "/苹果应用 - Appstore apps/植物大战僵尸杂交版_0.35.0_无限阳光等.ipa": {
+    "bundle_id": "com.xiaozhu.pvzhv",
+    "version": "0.35.0.0",
+    "build": "20261219.3",
+    "name": "植物大战僵尸杂交版",
+    "path": "/苹果应用 - Appstore apps/植物大战僵尸杂交版_0.35.0_无限阳光等.ipa",
+    "size": 522317267,
+    "modified": "2026-12-21T08:17:24.533+08:00",
+    "file_name": "植物大战僵尸杂交版_0.35.0_无限阳光等.ipa"
+  },
+  "/苹果应用 - Appstore apps/红果短剧_7.4.9_解锁会员.ipa": {
+    "bundle_id": "com.phoenix.video",
+    "version": "7.4.9",
+    "build": "7.4.9.32",
+    "name": "红果短剧",
+    "path": "/苹果应用 - Appstore apps/红果短剧_7.4.9_解锁会员.ipa",
+    "size": 345919200,
+    "modified": "2026-12-21T08:17:18.088+08:00",
+    "file_name": "红果短剧_7.4.9_解锁会员.ipa"
+  },
+  "/苹果应用 - Appstore apps/红果漫剧_7.4.9_解锁会员.ipa": {
+    "bundle_id": "com.kylin.readnew",
+    "version": "7.4.9",
+    "build": "7.4.9.33",
+    "name": "红果漫剧",
+    "path": "/苹果应用 - Appstore apps/红果漫剧_7.4.9_解锁会员.ipa",
+    "size": 361217102,
+    "modified": "2026-12-21T08:17:22.098+08:00",
+    "file_name": "红果漫剧_7.4.9_解锁会员.ipa"
+  },
+  "/苹果应用 - Appstore apps/地球末日_生存_1.55.2_全功能版.ipa": {
+    "bundle_id": "zombie.survival.craft.z",
+    "version": "1.55.2",
+    "build": "993",
+    "name": "Last Day On Earth: Survival",
+    "path": "/苹果应用 - Appstore apps/地球末日_生存_1.55.2_全功能版.ipa",
+    "size": 1080684166,
+    "modified": "2026-12-21T08:18:04.403+08:00",
+    "file_name": "地球末日_生存_1.55.2_全功能版.ipa"
   }
 }
