@@ -7,13 +7,126 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "com.yhhy.whrhx",
+    "com.ironhidegames.kingdomrush6.genesis",
+    "fantasy.survival.game.rpg",
     "com.severance.mobile.yuhsGW",
-    "com.huami.LoadController",
-    "com.huami.facet",
-    "com.netease.uuremote",
-    "com.pxx917144686.App"
+    "com.huami.LoadController"
   ],
   "apps": [
+    {
+      "name": "无悔华夏",
+      "bundleIdentifier": "com.yhhy.whrhx",
+      "developerName": "App Shelf",
+      "subtitle": "无悔华夏_1.2.431_全功能_超级秒杀_无限粮草金币.ipa",
+      "localizedDescription": "无悔华夏_1.2.431_全功能_超级秒杀_无限粮草金币.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.2.431",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%97%A0%E6%82%94%E5%8D%8E%E5%A4%8F_1.2.431_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%B6%85%E7%BA%A7%E7%A7%92%E6%9D%80_%E6%97%A0%E9%99%90%E7%B2%AE%E8%8D%89%E9%87%91%E5%B8%81.ipa",
+          "size": 1401277812,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.2.426",
+          "buildVersion": "1",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%97%A0%E6%82%94%E5%8D%8E%E5%A4%8F_1.2.426_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%87%AA%E5%8A%A8%E6%88%98%E6%96%97%E7%AD%96%E7%95%A5%E7%AD%89.ipa",
+          "size": 1417269643,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Genesis",
+      "bundleIdentifier": "com.ironhidegames.kingdomrush6.genesis",
+      "developerName": "App Shelf",
+      "subtitle": "王国保卫战6_3.00.018_全功能_解锁全内购英雄防御塔法术.ipa",
+      "localizedDescription": "王国保卫战6_3.00.018_全功能_解锁全内购英雄防御塔法术.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ironhidegames.kingdomrush6.genesis.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "3.00.018",
+          "buildVersion": "0",
+          "date": "2026-12-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E5%9B%BD%E4%BF%9D%E5%8D%AB%E6%88%986_3.00.018_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%A7%A3%E9%94%81%E5%85%A8%E5%86%85%E8%B4%AD%E8%8B%B1%E9%9B%84%E9%98%B2%E5%BE%A1%E5%A1%94%E6%B3%95%E6%9C%AF.ipa",
+          "size": 635711610,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.00.014",
+          "buildVersion": "0",
+          "date": "2026-12-13",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E5%9B%BD%E4%BF%9D%E5%8D%AB%E6%88%986_3.00.014_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%A7%A3%E9%94%81%E5%85%A8%E5%86%85%E8%B4%AD%E8%8B%B1%E9%9B%84%E9%98%B2%E5%BE%A1%E5%A1%94%E6%B3%95%E6%9C%AF.ipa",
+          "size": 635656457,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.00.026",
+          "buildVersion": "15",
+          "date": "2026-11-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E5%9B%BD%E4%BF%9D%E5%8D%AB%E6%88%986_1.00.040_%E5%85%A8%E5%8A%9F%E8%83%BD_20261122_144614.ipa",
+          "size": 560736235,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Grim Soul",
+      "bundleIdentifier": "fantasy.survival.game.rpg",
+      "developerName": "App Shelf",
+      "subtitle": "冷酷灵魂_8.8.2_全功能_免费制作建造，解锁全图.ipa",
+      "localizedDescription": "冷酷灵魂_8.8.2_全功能_免费制作建造，解锁全图.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/fantasy.survival.game.rpg.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "8.8.2",
+          "buildVersion": "808020826",
+          "date": "2026-12-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.8.2_%E5%85%A8%E5%8A%9F%E8%83%BD_%E5%85%8D%E8%B4%B9%E5%88%B6%E4%BD%9C%E5%BB%BA%E9%80%A0%EF%BC%8C%E8%A7%A3%E9%94%81%E5%85%A8%E5%9B%BE.ipa",
+          "size": 399489443,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.7.0",
+          "buildVersion": "807000813",
+          "date": "2026-11-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.7.0.ipa",
+          "size": 426409289,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.5.1",
+          "buildVersion": "805010807",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.5.1.ipa",
+          "size": 409990647,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.3.1",
+          "buildVersion": "803010792",
+          "date": "2026-07-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.3.1.ipa",
+          "size": 359483684,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.3.0",
+          "buildVersion": "803000791",
+          "date": "2026-07-19",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.3.0.ipa",
+          "size": 369840670,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "Facet",
       "bundleIdentifier": "com.severance.mobile.yuhsGW",
@@ -813,14 +926,6 @@
           "date": "2026-10-30",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTikTok_47.4.0.ipa",
           "size": 526492313,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "47.4.0",
-          "buildVersion": "474032",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FTikTok_47.4.0_%E6%94%AF%E6%8C%81%E4%BF%9D%E5%AD%98%E8%A7%86%E9%A2%91%E3%80%81%E5%8E%BB%E5%B9%BF%E5%91%8A%E3%80%81%E8%87%AA%E5%8A%A8%E4%B8%8B%E4%B8%80%E6%9D%A1%E3%80%81%E7%BA%AF%E5%87%80%E6%A8%A1%E5%BC%8F.ipa",
-          "size": 522692463,
           "minOSVersion": "14.0"
         },
         {
@@ -2010,14 +2115,6 @@
           "date": "2026-10-24",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%A8%A1%E6%8B%9F%E5%9F%8E%E5%B8%82_1.83.3_%E6%97%A0%E9%99%90%E8%B5%84%E6%BA%90.ipa",
           "size": 271510246,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.83.3",
-          "buildVersion": "1.83.3.15965422",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%A8%A1%E6%8B%9F%E5%9F%8E%E5%B8%82_1.83.3_%E6%89%80%E6%9C%89%E8%B5%84%E6%BA%90%E6%97%A0%E9%99%90.ipa",
-          "size": 271526525,
           "minOSVersion": "14.0"
         },
         {
@@ -8350,33 +8447,6 @@
       ]
     },
     {
-      "name": "Genesis",
-      "bundleIdentifier": "com.ironhidegames.kingdomrush6.genesis",
-      "developerName": "App Shelf",
-      "subtitle": "王国保卫战6_3.00.014_全功能_解锁全内购英雄防御塔法术.ipa",
-      "localizedDescription": "王国保卫战6_3.00.014_全功能_解锁全内购英雄防御塔法术.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ironhidegames.kingdomrush6.genesis.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "3.00.014",
-          "buildVersion": "0",
-          "date": "2026-12-13",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E5%9B%BD%E4%BF%9D%E5%8D%AB%E6%88%986_3.00.014_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%A7%A3%E9%94%81%E5%85%A8%E5%86%85%E8%B4%AD%E8%8B%B1%E9%9B%84%E9%98%B2%E5%BE%A1%E5%A1%94%E6%B3%95%E6%9C%AF.ipa",
-          "size": 635656457,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.00.026",
-          "buildVersion": "15",
-          "date": "2026-11-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E5%9B%BD%E4%BF%9D%E5%8D%AB%E6%88%986_1.00.040_%E5%85%A8%E5%8A%9F%E8%83%BD_20261122_144614.ipa",
-          "size": 560736235,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Brotato",
       "bundleIdentifier": "com.brotato.shooting.survivors.action.games.bullethell.ios",
       "developerName": "App Shelf",
@@ -10229,49 +10299,6 @@
           "date": "2026-11-30",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2Fuzn1.8.0.ipa",
           "size": 56146635,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "冷酷灵魂",
-      "bundleIdentifier": "fantasy.survival.game.rpg",
-      "developerName": "App Shelf",
-      "subtitle": "冷酷灵魂_8.7.0.ipa",
-      "localizedDescription": "冷酷灵魂_8.7.0.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/fantasy.survival.game.rpg.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "8.7.0",
-          "buildVersion": "807000813",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.7.0.ipa",
-          "size": 426409289,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.5.1",
-          "buildVersion": "805010807",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.5.1.ipa",
-          "size": 409990647,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.3.1",
-          "buildVersion": "803010792",
-          "date": "2026-07-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.3.1.ipa",
-          "size": 359483684,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.3.0",
-          "buildVersion": "803000791",
-          "date": "2026-07-19",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%86%B7%E9%85%B7%E7%81%B5%E9%AD%82_8.3.0.ipa",
-          "size": 369840670,
           "minOSVersion": "14.0"
         }
       ]
@@ -12470,25 +12497,6 @@
       ]
     },
     {
-      "name": "无悔华夏",
-      "bundleIdentifier": "com.yhhy.whrhx",
-      "developerName": "App Shelf",
-      "subtitle": "无悔华夏_1.2.426_全功能_自动战斗策略等.ipa",
-      "localizedDescription": "无悔华夏_1.2.426_全功能_自动战斗策略等.ipa",
-      "iconURL": "https://github.com/honlam6.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.2.426",
-          "buildVersion": "1",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%97%A0%E6%82%94%E5%8D%8E%E5%A4%8F_1.2.426_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%87%AA%E5%8A%A8%E6%88%98%E6%96%97%E7%AD%96%E7%95%A5%E7%AD%89.ipa",
-          "size": 1417269643,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Turrit",
       "bundleIdentifier": "com.seastar.turrit",
       "developerName": "App Shelf",
@@ -13219,14 +13227,6 @@
           "buildVersion": "10022",
           "date": "2026-10-23",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2F%E5%BF%AB%E6%89%8B_14.9.10_%E8%B5%9B%E5%8D%9A%E7%89%88_%E7%A7%8B%E5%90%8D%E5%B1%B1.ipa",
-          "size": 290298319,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "14.9.10",
-          "buildVersion": "10022",
-          "date": "2026-10-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BF%AB%E6%89%8B_14.9.10_%E4%BC%98%E5%8C%96%E5%A2%9E%E5%BC%BA.ipa",
           "size": 290298319,
           "minOSVersion": "14.0"
         },
