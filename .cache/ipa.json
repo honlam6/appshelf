@@ -28748,5 +28748,85 @@
     "size": 1080684166,
     "modified": "2026-12-21T08:18:04.403+08:00",
     "file_name": "地球末日_生存_1.55.2_全功能版.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.6新版.ipa": {
+    "bundle_id": "com.huami.facet",
+    "version": "0.2.6",
+    "build": "1",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.6新版.ipa",
+    "size": 2621730,
+    "modified": "2026-12-22T10:59:22.596+08:00",
+    "file_name": "Facet_0.2.6新版.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/UU远程_4.52.0.ipa": {
+    "bundle_id": "com.netease.uuremote",
+    "version": "4.52.0",
+    "build": "215",
+    "name": "UU远程",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/UU远程_4.52.0.ipa",
+    "size": 34818500,
+    "modified": "2026-12-22T10:56:36.484+08:00",
+    "file_name": "UU远程_4.52.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.11_20261222_104731.ipa": {
+    "bundle_id": "com.fengqing.lockipcc27",
+    "version": "2.11",
+    "build": "1",
+    "name": "LockIPCC27",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.11_20261222_104731.ipa",
+    "size": 23221652,
+    "modified": "2026-12-22T10:47:31.624+08:00",
+    "file_name": "LockIPCC27v2.11_20261222_104731.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.11.ipa": {
+    "bundle_id": "com.fengqing.lockipcc27",
+    "version": "2.11",
+    "build": "1",
+    "name": "LockIPCC27",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/LockIPCC27v2.11.ipa",
+    "size": 23221652,
+    "modified": "2026-12-22T10:47:30.87+08:00",
+    "file_name": "LockIPCC27v2.11.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.6@com.severance.mobile.yuhsGW.ipa": {
+    "bundle_id": "com.severance.mobile.yuhsGW",
+    "version": "0.2.6",
+    "build": "1",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.2.6@com.severance.mobile.yuhsGW.ipa",
+    "size": 3234039,
+    "modified": "2026-12-22T13:10:43.805+08:00",
+    "file_name": "Facet_0.2.6@com.severance.mobile.yuhsGW.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/LCSign-1.6-3.ipa": {
+    "bundle_id": "com.huami.LoadController",
+    "version": "1.6",
+    "build": "3",
+    "name": "LCSign",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/LCSign-1.6-3.ipa",
+    "size": 24440346,
+    "modified": "2026-12-22T12:44:23.96+08:00",
+    "file_name": "LCSign-1.6-3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/APP_3.2.6.ipa": {
+    "bundle_id": "com.pxx917144686.App",
+    "version": "3.2.6",
+    "build": "1",
+    "name": "APP",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/APP_3.2.6.ipa",
+    "size": 70396121,
+    "modified": "2026-12-22T10:53:16.88+08:00",
+    "file_name": "APP_3.2.6.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/玻璃助手_1.6.9.ipa": {
+    "bundle_id": "com.ssdsl.qqglasshelper",
+    "version": "1.6.9",
+    "build": "30",
+    "name": "玻璃助手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/玻璃助手_1.6.9.ipa",
+    "size": 2228309,
+    "modified": "2026-12-22T10:49:05.791+08:00",
+    "file_name": "玻璃助手_1.6.9.ipa"
   }
 }
