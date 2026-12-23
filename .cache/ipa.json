@@ -28928,5 +28928,25 @@
     "size": 8624989,
     "modified": "2026-12-23T10:40:01.229+08:00",
     "file_name": "Samae-v2.7-1.ipa"
+  },
+  "/全球资源 - Global resources/V200网盘/iphone/ipa软件/UU远程_4.49.2_永久会员.ipa": {
+    "bundle_id": "com.netease.uuremote",
+    "version": "4.49.2",
+    "build": "210",
+    "name": "UU远程",
+    "path": "/全球资源 - Global resources/V200网盘/iphone/ipa软件/UU远程_4.49.2_永久会员.ipa",
+    "size": 45444525,
+    "modified": "2026-12-24T02:54:57+08:00",
+    "file_name": "UU远程_4.49.2_永久会员.ipa"
+  },
+  "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/UU远程_4.49.2_永久会员.ipa": {
+    "bundle_id": "com.netease.uuremote",
+    "version": "4.49.2",
+    "build": "210",
+    "name": "UU远程",
+    "path": "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/UU远程_4.49.2_永久会员.ipa",
+    "size": 45444525,
+    "modified": "2026-12-24T02:54:57+08:00",
+    "file_name": "UU远程_4.49.2_永久会员.ipa"
   }
 }
