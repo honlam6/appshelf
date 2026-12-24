@@ -28948,5 +28948,95 @@
     "size": 45444525,
     "modified": "2026-12-24T02:54:57+08:00",
     "file_name": "UU远程_4.49.2_永久会员.ipa"
+  },
+  "/苹果应用 - Appstore apps/我比武特牛_0.67.1_无敌秒杀等_不扣金币钻石等所有资源.ipa": {
+    "bundle_id": "com.peakx.idlegongfu.cn",
+    "version": "0.67.1",
+    "build": "1813",
+    "name": "idlegongfu",
+    "path": "/苹果应用 - Appstore apps/我比武特牛_0.67.1_无敌秒杀等_不扣金币钻石等所有资源.ipa",
+    "size": 355388338,
+    "modified": "2026-12-24T09:34:07.309+08:00",
+    "file_name": "我比武特牛_0.67.1_无敌秒杀等_不扣金币钻石等所有资源.ipa"
+  },
+  "/苹果应用 - Appstore apps/梦想生活i_2.2.4_App Store付费游戏_金币加9999999.ipa": {
+    "bundle_id": "jp.co.level5.fli",
+    "version": "2.2.4",
+    "build": "112138",
+    "name": "Fantasy Life i",
+    "path": "/苹果应用 - Appstore apps/梦想生活i_2.2.4_App Store付费游戏_金币加9999999.ipa",
+    "size": 3208633660,
+    "modified": "2026-12-24T09:34:11.252+08:00",
+    "file_name": "梦想生活i_2.2.4_App Store付费游戏_金币加9999999.ipa"
+  },
+  "/苹果应用 - Appstore apps/泰拉瑞亚_14.58005_无敌秒杀等.ipa": {
+    "bundle_id": "com.idreamsky.terraria",
+    "version": "1.4.58005",
+    "build": "303753",
+    "name": "泰拉瑞亚",
+    "path": "/苹果应用 - Appstore apps/泰拉瑞亚_14.58005_无敌秒杀等.ipa",
+    "size": 330480038,
+    "modified": "2026-12-24T09:34:07.296+08:00",
+    "file_name": "泰拉瑞亚_14.58005_无敌秒杀等.ipa"
+  },
+  "/苹果应用 - Appstore apps/彩云天气Pro_7.65.0_解锁会员_证书可能不支持Pro，先安装普通版再安装Pro可解决小组件问题.ipa": {
+    "bundle_id": "net.colorfulclouds.app.pro",
+    "version": "7.65.0",
+    "build": "10",
+    "name": "彩云天气Pro",
+    "path": "/苹果应用 - Appstore apps/彩云天气Pro_7.65.0_解锁会员_证书可能不支持Pro，先安装普通版再安装Pro可解决小组件问题.ipa",
+    "size": 73730214,
+    "modified": "2026-12-24T09:34:07.392+08:00",
+    "file_name": "彩云天气Pro_7.65.0_解锁会员_证书可能不支持Pro，先安装普通版再安装Pro可解决小组件问题.ipa"
+  },
+  "/苹果应用 - Appstore apps/潜水员戴夫_1.0.55_全功能_解锁丛林等全DLC.ipa": {
+    "bundle_id": "com.xd.dave.ios.cn",
+    "version": "1.0.55",
+    "build": "125",
+    "name": "潜水员戴夫",
+    "path": "/苹果应用 - Appstore apps/潜水员戴夫_1.0.55_全功能_解锁丛林等全DLC.ipa",
+    "size": 3234657267,
+    "modified": "2026-12-24T09:34:08.787+08:00",
+    "file_name": "潜水员戴夫_1.0.55_全功能_解锁丛林等全DLC.ipa"
+  },
+  "/苹果应用 - Appstore apps/阿瑞斯病毒2_2.3.1_无敌秒杀等.ipa": {
+    "bundle_id": "com.zzonegame.aresvirus2.ios",
+    "version": "2.2.0",
+    "build": "32",
+    "name": "阿瑞斯病毒2",
+    "path": "/苹果应用 - Appstore apps/阿瑞斯病毒2_2.3.1_无敌秒杀等.ipa",
+    "size": 450469677,
+    "modified": "2026-12-24T09:34:07.358+08:00",
+    "file_name": "阿瑞斯病毒2_2.3.1_无敌秒杀等.ipa"
+  },
+  "/苹果应用 - Appstore apps/彩云天气_7.65.0_解锁会员_签名移除EMB不会提示版本过低.ipa": {
+    "bundle_id": "net.colorfulclouds.app.pro",
+    "version": "7.65.0",
+    "build": "10",
+    "name": "彩云天气",
+    "path": "/苹果应用 - Appstore apps/彩云天气_7.65.0_解锁会员_签名移除EMB不会提示版本过低.ipa",
+    "size": 125068781,
+    "modified": "2026-12-24T09:34:07.28+08:00",
+    "file_name": "彩云天气_7.65.0_解锁会员_签名移除EMB不会提示版本过低.ipa"
+  },
+  "/苹果应用 - Appstore apps/死亡突围_1.1.5_全功能_无限资源无冷却.ipa": {
+    "bundle_id": "com.gravity.qmjsdz.ios",
+    "version": "1.1.5",
+    "build": "1150",
+    "name": "全民僵尸大战",
+    "path": "/苹果应用 - Appstore apps/死亡突围_1.1.5_全功能_无限资源无冷却.ipa",
+    "size": 114071420,
+    "modified": "2026-12-24T09:34:07.496+08:00",
+    "file_name": "死亡突围_1.1.5_全功能_无限资源无冷却.ipa"
+  },
+  "/苹果应用 - Appstore apps/TikTok_48.3.0_支持保存视频、去广告、自动下一条、纯净模式.ipa": {
+    "bundle_id": "com.zhiliaoapp.musically",
+    "version": "48.3.0",
+    "build": "483034",
+    "name": "TikTok",
+    "path": "/苹果应用 - Appstore apps/TikTok_48.3.0_支持保存视频、去广告、自动下一条、纯净模式.ipa",
+    "size": 589688775,
+    "modified": "2026-12-24T09:34:07.47+08:00",
+    "file_name": "TikTok_48.3.0_支持保存视频、去广告、自动下一条、纯净模式.ipa"
   }
 }
