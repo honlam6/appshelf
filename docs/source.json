@@ -7,13 +7,427 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
-    "jp.co.level5.fli",
-    "com.xd.dave.ios.cn",
-    "com.gravity.qmjsdz.ios",
-    "com.zhiliaoapp.musically",
-    "net.colorfulclouds.app.pro"
+    "local.xchat.transfer",
+    "cz.kolbi.wqfiles",
+    "com.tigisoftware.Filza",
+    "com.xiao.ipccwatch",
+    "com.sy.scssst"
   ],
   "apps": [
+    {
+      "name": "WCMigrate",
+      "bundleIdentifier": "local.xchat.transfer",
+      "developerName": "App Shelf",
+      "subtitle": "WCMigrate-1.0.5.ipa",
+      "localizedDescription": "WCMigrate-1.0.5.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/local.xchat.transfer.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.0.5",
+          "buildVersion": "35",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWCMigrate-1.0.5.ipa",
+          "size": 2028469,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "App Shelf",
+      "subtitle": "WQFiles0992.ipa",
+      "localizedDescription": "WQFiles0992.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/cz.kolbi.wqfiles.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQFiles0992.ipa",
+          "size": 4390961,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-23",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQFiles-0.9.90.ipa",
+          "size": 4304521,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.74",
+          "buildVersion": "140",
+          "date": "2026-12-18",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQFiles_0.9.74.ipa",
+          "size": 4032978,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.30",
+          "buildVersion": "115",
+          "date": "2026-12-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.30_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
+          "size": 2268148,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.20",
+          "buildVersion": "114",
+          "date": "2026-11-23",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.20_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
+          "size": 2199929,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.18",
+          "buildVersion": "106",
+          "date": "2026-11-18",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.18_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
+          "size": 2171189,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.12",
+          "buildVersion": "94",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQ%20Files_0.9.12.ipa",
+          "size": 2199251,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.11",
+          "buildVersion": "92",
+          "date": "2026-11-16",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.11.ipa",
+          "size": 1969224,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.3",
+          "buildVersion": "59",
+          "date": "2026-11-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQ%20Files_0.9.3.ipa",
+          "size": 626750,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.9.3",
+          "buildVersion": "59",
+          "date": "2026-11-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.3_%E4%B8%AD%E6%96%87%E7%89%88.ipa",
+          "size": 559984,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.8",
+          "buildVersion": "34",
+          "date": "2026-11-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.8%EF%BC%88%E6%B1%89%E5%8C%96%E7%89%88%EF%BC%89_%E9%80%82%E7%94%A8%E4%BA%8EiOS%2027%E7%9A%84%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8%E3%80%81%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E5%99%A8%E5%92%8C%E7%BC%93%E5%AD%98%E6%B8%85%E7%90%86%E5%99%A8.ipa",
+          "size": 326878,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "0.7",
+          "buildVersion": "26",
+          "date": "2026-11-10",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.7%EF%BC%88%E6%B1%89%E5%8C%96%E7%89%88%EF%BC%89_%E9%80%82%E7%94%A8%E4%BA%8EiOS%2027%E7%9A%84%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8%E3%80%81%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E5%99%A8%E5%92%8C%E7%BC%93%E5%AD%98%E6%B8%85%E7%90%86%E5%99%A8.ipa",
+          "size": 301819,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Filza",
+      "bundleIdentifier": "com.tigisoftware.Filza",
+      "developerName": "App Shelf",
+      "subtitle": "Filza501原版.ipa",
+      "localizedDescription": "Filza501原版.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tigisoftware.Filza.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "5.0.1",
+          "buildVersion": "8",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FFilza501%E5%8E%9F%E7%89%88.ipa",
+          "size": 20709945,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.1",
+          "buildVersion": "0",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8_%E5%AE%98%E6%96%B9%E6%AD%A3%E7%89%88%EF%BC%8C%E6%B2%A1%E6%9C%89%E7%A0%B4%E8%A7%A3.ipa",
+          "size": 20287789,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.0.1",
+          "buildVersion": "0",
+          "date": "2026-11-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E8%A7%A3%E9%94%81%E5%AE%8C%E6%95%B4%E7%89%88.ipa",
+          "size": 20590797,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "IPCC守卫",
+      "bundleIdentifier": "com.xiao.ipccwatch",
+      "developerName": "App Shelf",
+      "subtitle": "IPCC守卫-5.1.2-发烫修复版_20261225_101158.ipa",
+      "localizedDescription": "IPCC守卫-5.1.2-发烫修复版_20261225_101158.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.xiao.ipccwatch.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "5.1.2",
+          "buildVersion": "108",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FIPCC%E5%AE%88%E5%8D%AB-5.1.2-%E5%8F%91%E7%83%AB%E4%BF%AE%E5%A4%8D%E7%89%88_20261225_101158.ipa",
+          "size": 4355235,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.1.2",
+          "buildVersion": "108",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FIPCC%E5%AE%88%E5%8D%AB-5.1.2-%E5%8F%91%E7%83%AB%E4%BF%AE%E5%A4%8D%E7%89%88.ipa",
+          "size": 4355235,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "生存33天",
+      "bundleIdentifier": "com.sy.scssst",
+      "developerName": "App Shelf",
+      "subtitle": "生存33天_2.0.25_全功能_多倍速度加速多倍伤害等.ipa",
+      "localizedDescription": "生存33天_2.0.25_全功能_多倍速度加速多倍伤害等.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.sy.scssst.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.0.25",
+          "buildVersion": "24",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%94%9F%E5%AD%9833%E5%A4%A9_2.0.25_%E5%85%A8%E5%8A%9F%E8%83%BD_%E5%A4%9A%E5%80%8D%E9%80%9F%E5%BA%A6%E5%8A%A0%E9%80%9F%E5%A4%9A%E5%80%8D%E4%BC%A4%E5%AE%B3%E7%AD%89.ipa",
+          "size": 1476090393,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "The Walking Dead",
+      "bundleIdentifier": "com.ares.twd",
+      "developerName": "App Shelf",
+      "subtitle": "行尸走肉_4.2.0_全功能_无限金币，无限钻石，无限体力.ipa",
+      "localizedDescription": "行尸走肉_4.2.0_全功能_无限金币，无限钻石，无限体力.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ares.twd.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "buildVersion": "133",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89_4.2.0_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E9%99%90%E9%87%91%E5%B8%81%EF%BC%8C%E6%97%A0%E9%99%90%E9%92%BB%E7%9F%B3%EF%BC%8C%E6%97%A0%E9%99%90%E4%BD%93%E5%8A%9B.ipa",
+          "size": 962698943,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.0.1",
+          "buildVersion": "130",
+          "date": "2026-12-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89_4.0.1_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 890430048,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.2",
+          "buildVersion": "127",
+          "date": "2026-11-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.2.ipa",
+          "size": 844630800,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.1",
+          "buildVersion": "126",
+          "date": "2026-11-15",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.1.ipa",
+          "size": 844548279,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.0",
+          "buildVersion": "124",
+          "date": "2026-11-11",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.0.ipa",
+          "size": 848001039,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "115",
+          "date": "2026-10-17",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.3.1.ipa",
+          "size": 763043394,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.2",
+          "buildVersion": "109",
+          "date": "2026-10-12",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.2.ipa",
+          "size": 734899293,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.1",
+          "buildVersion": "106",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.1.ipa",
+          "size": 734891919,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Car Parking 2",
+      "bundleIdentifier": "com.olzhas.carparking.multyplayer2.ios",
+      "developerName": "App Shelf",
+      "subtitle": "手动挡停车2_1.4.8_全功能_所有车辆可购买，包括高级付费等.ipa",
+      "localizedDescription": "手动挡停车2_1.4.8_全功能_所有车辆可购买，包括高级付费等.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.olzhas.carparking.multyplayer2.ios.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.4.8",
+          "buildVersion": "142",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%89%8B%E5%8A%A8%E6%8C%A1%E5%81%9C%E8%BD%A62_1.4.8_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%89%80%E6%9C%89%E8%BD%A6%E8%BE%86%E5%8F%AF%E8%B4%AD%E4%B9%B0%EF%BC%8C%E5%8C%85%E6%8B%AC%E9%AB%98%E7%BA%A7%E4%BB%98%E8%B4%B9%E7%AD%89.ipa",
+          "size": 3384223220,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.4.7",
+          "buildVersion": "139",
+          "date": "2026-12-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%89%8B%E5%8A%A8%E6%8C%A1%E5%81%9C%E8%BD%A62_1.4.7_%E6%89%80%E6%9C%89%E8%BD%A6%E8%BE%86%E5%8F%AF%E8%B4%AD%E4%B9%B0%EF%BC%8C%E5%8C%85%E6%8B%AC%E9%AB%98%E7%BA%A7%E4%BB%98%E8%B4%B9%E7%AD%89.ipa",
+          "size": 3139469626,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "SoulKnight",
+      "bundleIdentifier": "com.ChillyRoom.DungeonShooter",
+      "developerName": "App Shelf",
+      "subtitle": "元气骑士_8.9.0_全功能_无限血量无限能量无限技能.ipa",
+      "localizedDescription": "元气骑士_8.9.0_全功能_无限血量无限能量无限技能.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ChillyRoom.DungeonShooter.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "8.9.0",
+          "buildVersion": "1547",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.9.0_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E9%99%90%E8%A1%80%E9%87%8F%E6%97%A0%E9%99%90%E8%83%BD%E9%87%8F%E6%97%A0%E9%99%90%E6%8A%80%E8%83%BD.ipa",
+          "size": 870472251,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.8.1",
+          "buildVersion": "1542",
+          "date": "2026-12-18",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.1_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E9%99%90%E8%A1%80%E9%87%8F%E6%97%A0%E9%99%90%E8%83%BD%E9%87%8F%E6%97%A0%E9%99%90%E6%8A%80%E8%83%BD.ipa",
+          "size": 830382698,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.8.1",
+          "buildVersion": "1542",
+          "date": "2026-12-07",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.1_%E5%85%A8%E5%8A%9F%E8%83%BD_%E5%85%A8%E8%A7%92%E8%89%B2%E8%A7%A3%E9%94%81%E5%85%A8%E7%9A%AE%E8%82%A4%E8%A7%A3%E9%94%81%20.ipa",
+          "size": 830375388,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.8.0",
+          "buildVersion": "1531",
+          "date": "2026-11-20",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 861126221,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.7.0",
+          "buildVersion": "1524",
+          "date": "2026-10-26",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.7.0.ipa",
+          "size": 856065542,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.3.0",
+          "buildVersion": "1501",
+          "date": "2026-07-14",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.3.0.ipa",
+          "size": 839020246,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "地铁跑酷",
+      "bundleIdentifier": "com.kiloo.subwaysurf.cn",
+      "developerName": "App Shelf",
+      "subtitle": "地铁跑酷_7.09.0_全功能_解锁全部人物、滑板、背饰.ipa",
+      "localizedDescription": "地铁跑酷_7.09.0_全功能_解锁全部人物、滑板、背饰.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.kiloo.subwaysurf.cn.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "7.09.0",
+          "buildVersion": "70902",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_7.09.0_%E5%85%A8%E5%8A%9F%E8%83%BD_%E8%A7%A3%E9%94%81%E5%85%A8%E9%83%A8%E4%BA%BA%E7%89%A9%E3%80%81%E6%BB%91%E6%9D%BF%E3%80%81%E8%83%8C%E9%A5%B0.ipa",
+          "size": 724779129,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "7.08.0",
+          "buildVersion": "70800",
+          "date": "2026-11-23",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_7.08.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
+          "size": 657076742,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "影之刃3",
+      "bundleIdentifier": "com.hero.yzr3.ios",
+      "developerName": "App Shelf",
+      "subtitle": "影之刃3_1.2008.285_全功能_多倍移动速度，攻击速度.ipa",
+      "localizedDescription": "影之刃3_1.2008.285_全功能_多倍移动速度，攻击速度.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.hero.yzr3.ios.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.2008.285",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BD%B1%E4%B9%8B%E5%88%833_1.2008.285_%E5%85%A8%E5%8A%9F%E8%83%BD_%E5%A4%9A%E5%80%8D%E7%A7%BB%E5%8A%A8%E9%80%9F%E5%BA%A6%EF%BC%8C%E6%94%BB%E5%87%BB%E9%80%9F%E5%BA%A6.ipa",
+          "size": 125394187,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "Fantasy Life i",
       "bundleIdentifier": "jp.co.level5.fli",
@@ -88,6 +502,22 @@
           "date": "2026-08-17",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%BD%9C%E6%B0%B4%E5%91%98%E6%88%B4%E5%A4%AB_1.0.29.ipa",
           "size": 2701058473,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.25",
+          "buildVersion": "48",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%BD%9C%E6%B0%B4%E5%91%98%E6%88%B4%E5%A4%AB_1.0.25.ipa",
+          "size": 3252202615,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.24",
+          "buildVersion": "48",
+          "date": "2026-07-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%BD%9C%E6%B0%B4%E5%91%98%E6%88%B4%E5%A4%AB_1.0.24.ipa",
+          "size": 2659483711,
           "minOSVersion": "14.0"
         }
       ]
@@ -492,105 +922,6 @@
           "date": "2026-11-10",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FGestaltX_1.0.2_%E9%80%82%E7%94%A8%E4%BA%8EiOS%2027.x%E7%9A%84MobileGestalt%E7%BC%96%E8%BE%91%E5%99%A8%EF%BC%8C%E5%85%B7%E6%9C%89%E5%8C%BA%E5%9F%9F%E4%BB%A3%E7%A0%81%E8%B0%83%E6%95%B4%E3%80%81%E8%AE%BE%E5%A4%87%E9%A2%84%E8%AE%BE%E3%80%81%E5%A4%87%E4%BB%BD%E5%92%8C%E5%AF%B97%E7%A7%8D%E8%AF%AD%E8%A8%80%E7%9A%84%E6%94%AF%E6%8C%81.ipa",
           "size": 2489231,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "WQ Files",
-      "bundleIdentifier": "cz.kolbi.wqfiles",
-      "developerName": "App Shelf",
-      "subtitle": "WQFiles-0.9.90.ipa",
-      "localizedDescription": "WQFiles-0.9.90.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/cz.kolbi.wqfiles.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "0.9.90",
-          "buildVersion": "144",
-          "date": "2026-12-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQFiles-0.9.90.ipa",
-          "size": 4304521,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.74",
-          "buildVersion": "140",
-          "date": "2026-12-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQFiles_0.9.74.ipa",
-          "size": 4032978,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.30",
-          "buildVersion": "115",
-          "date": "2026-12-01",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.30_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
-          "size": 2268148,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.20",
-          "buildVersion": "114",
-          "date": "2026-11-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.20_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
-          "size": 2199929,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.18",
-          "buildVersion": "106",
-          "date": "2026-11-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.18_%E6%94%AF%E6%8C%81iOS26%EF%BD%9EiOS27.3Beta1.ipa",
-          "size": 2171189,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.12",
-          "buildVersion": "94",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQ%20Files_0.9.12.ipa",
-          "size": 2199251,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.11",
-          "buildVersion": "92",
-          "date": "2026-11-16",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.11.ipa",
-          "size": 1969224,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.3",
-          "buildVersion": "59",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWQ%20Files_0.9.3.ipa",
-          "size": 626750,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.9.3",
-          "buildVersion": "59",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.9.3_%E4%B8%AD%E6%96%87%E7%89%88.ipa",
-          "size": 559984,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.8",
-          "buildVersion": "34",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.8%EF%BC%88%E6%B1%89%E5%8C%96%E7%89%88%EF%BC%89_%E9%80%82%E7%94%A8%E4%BA%8EiOS%2027%E7%9A%84%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8%E3%80%81%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E5%99%A8%E5%92%8C%E7%BC%93%E5%AD%98%E6%B8%85%E7%90%86%E5%99%A8.ipa",
-          "size": 326878,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "0.7",
-          "buildVersion": "26",
-          "date": "2026-11-10",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FWQFiles_0.7%EF%BC%88%E6%B1%89%E5%8C%96%E7%89%88%EF%BC%89_%E9%80%82%E7%94%A8%E4%BA%8EiOS%2027%E7%9A%84%E6%96%87%E4%BB%B6%E6%B5%8F%E8%A7%88%E5%99%A8%E3%80%81%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E5%99%A8%E5%92%8C%E7%BC%93%E5%AD%98%E6%B8%85%E7%90%86%E5%99%A8.ipa",
-          "size": 301819,
           "minOSVersion": "14.0"
         }
       ]
@@ -1118,14 +1449,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "7.4.3",
-          "buildVersion": "7.4.3.34",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.4.3.ipa",
-          "size": 337863500,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "7.4.1",
           "buildVersion": "7.4.1.32",
           "date": "2026-11-01",
@@ -1169,27 +1492,11 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "7.4.3",
-          "buildVersion": "7.4.3.33",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.4.3.ipa",
-          "size": 319014291,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "7.4.1",
           "buildVersion": "7.4.1.32",
           "date": "2026-11-01",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.4.1_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
           "size": 311488348,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.3.9",
-          "buildVersion": "7.3.9.32",
-          "date": "2026-10-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.9.ipa",
-          "size": 314438425,
           "minOSVersion": "14.0"
         }
       ]
@@ -1284,14 +1591,6 @@
           "date": "2026-11-21",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.3_%E5%85%A8%E6%96%B0UI_%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%BF%9B%E5%85%A5%E8%BD%AF%E4%BB%B6%E9%80%89%E6%8B%A9%E7%BD%91%E7%BB%9C%E5%90%8E%E5%A4%A7%E9%80%80%E5%9C%A8%E9%87%8D%E6%96%B0%E8%BF%9B%E5%85%A5%E5%8D%B3%E5%8F%AF.ipa",
           "size": 24875404,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "100",
-          "date": "2026-10-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%80%AA%E5%85%BD%E8%81%9A%E5%90%88_1.0.0.ipa",
-          "size": 26370575,
           "minOSVersion": "14.0"
         }
       ]
@@ -1435,27 +1734,11 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "12.38",
-          "buildVersion": "24",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FX_12.38_%E5%85%B7%E6%9C%89%E4%B8%8B%E8%BD%BD%E8%A7%86%E9%A2%91%EF%BC%8C%E7%BF%BB%E8%AF%91%E7%AD%89%E5%A4%9A%E4%B8%AA%E5%8A%9F%E8%83%BD.ipa",
-          "size": 286027629,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "12.35",
           "buildVersion": "27",
           "date": "2026-10-25",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTwitter_12.35.ipa",
           "size": 279793908,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "12.31.1",
-          "buildVersion": "1",
-          "date": "2026-10-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FTwitter_12.31.1.ipa",
-          "size": 273078164,
           "minOSVersion": "14.0"
         }
       ]
@@ -1526,6 +1809,14 @@
           "date": "2026-08-14",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%93%81%E7%94%B2%E9%92%A2%E6%8B%B3%EF%BC%9A%E5%86%A0%E5%86%9B_81.81.107.ipa",
           "size": 671357110,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "81.81.103",
+          "buildVersion": "81.81.103",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%93%81%E7%94%B2%E9%92%A2%E6%8B%B3%EF%BC%9A%E5%86%A0%E5%86%9B_81.81.103.ipa",
+          "size": 672425829,
           "minOSVersion": "14.0"
         }
       ]
@@ -1609,6 +1900,14 @@
           "date": "2026-07-19",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%BE%B9%E7%8B%B1%E5%85%AC%E5%8F%B8_1.109.1.ipa",
           "size": 728080999,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.108.1",
+          "buildVersion": "0",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%BE%B9%E7%8B%B1%E5%85%AC%E5%8F%B8_1.108.1.ipa",
+          "size": 673741643,
           "minOSVersion": "14.0"
         }
       ]
@@ -1717,64 +2016,21 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%8B%99%E5%87%BB%E6%89%8B3D_6.41.0.ipa",
           "size": 202853140,
           "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "SoulKnight",
-      "bundleIdentifier": "com.ChillyRoom.DungeonShooter",
-      "developerName": "App Shelf",
-      "subtitle": "元气骑士_8.8.1_全功能_无限血量无限能量无限技能.ipa",
-      "localizedDescription": "元气骑士_8.8.1_全功能_无限血量无限能量无限技能.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ChillyRoom.DungeonShooter.png",
-      "tintColor": "#6385ef",
-      "versions": [
+        },
         {
-          "version": "8.8.1",
-          "buildVersion": "1542",
-          "date": "2026-12-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.1_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E9%99%90%E8%A1%80%E9%87%8F%E6%97%A0%E9%99%90%E8%83%BD%E9%87%8F%E6%97%A0%E9%99%90%E6%8A%80%E8%83%BD.ipa",
-          "size": 830382698,
+          "version": "6.40.2",
+          "buildVersion": "26771",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%8B%99%E5%87%BB%E6%89%8B3D_6.40.2.ipa",
+          "size": 227088242,
           "minOSVersion": "14.0"
         },
         {
-          "version": "8.8.1",
-          "buildVersion": "1542",
-          "date": "2026-12-07",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.1_%E5%85%A8%E5%8A%9F%E8%83%BD_%E5%85%A8%E8%A7%92%E8%89%B2%E8%A7%A3%E9%94%81%E5%85%A8%E7%9A%AE%E8%82%A4%E8%A7%A3%E9%94%81%20.ipa",
-          "size": 830375388,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.8.0",
-          "buildVersion": "1531",
-          "date": "2026-11-20",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.8.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 861126221,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.7.1",
-          "buildVersion": "1527",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.7.1_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 825202088,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.7.0",
-          "buildVersion": "1524",
-          "date": "2026-10-26",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.7.0.ipa",
-          "size": 856065542,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.3.0",
-          "buildVersion": "1501",
-          "date": "2026-07-14",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%83%E6%B0%94%E9%AA%91%E5%A3%AB_8.3.0.ipa",
-          "size": 839020246,
+          "version": "6.39.0",
+          "buildVersion": "26504",
+          "date": "2026-07-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%8B%99%E5%87%BB%E6%89%8B3D_6.39.0.ipa",
+          "size": 226842242,
           "minOSVersion": "14.0"
         }
       ]
@@ -1843,22 +2099,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "41.5.0",
-          "buildVersion": "415019",
-          "date": "2026-12-10",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.5.0.ipa",
-          "size": 715959118,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.4.0",
-          "buildVersion": "414023",
-          "date": "2026-12-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.4.0%281%29.ipa",
-          "size": 720503125,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "41.3.0",
           "buildVersion": "413036",
           "date": "2026-12-01",
@@ -1867,59 +2107,11 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "41.3.0",
-          "buildVersion": "413036",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.3.0%40com.ss.iphone.ugc.Aweme.ipa",
-          "size": 732013229,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.2.0",
-          "buildVersion": "412021",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.2.0.ipa",
-          "size": 755061274,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "41.2.0",
           "buildVersion": "412021",
           "date": "2026-11-18",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%8A%96%E9%9F%B3_41.2.0_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
           "size": 720034470,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.0.0",
-          "buildVersion": "410017",
-          "date": "2026-11-09",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.0.0.ipa",
-          "size": 766296477,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.9.0",
-          "buildVersion": "409015",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.9.0.ipa",
-          "size": 779849710,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.7.0",
-          "buildVersion": "407019",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.7.0%281%29.ipa",
-          "size": 696838758,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.5.0",
-          "buildVersion": "405020",
-          "date": "2026-09-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_40.5.0.ipa",
-          "size": 709345028,
           "minOSVersion": "14.0"
         }
       ]
@@ -1939,70 +2131,6 @@
           "date": "2026-12-18",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.6.0.ipa",
           "size": 730082960,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.5.0",
-          "buildVersion": "415019",
-          "date": "2026-12-10",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3Pro_41.5.0.ipa",
-          "size": 715959203,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.4.0",
-          "buildVersion": "414023",
-          "date": "2026-12-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3_41.4.0.ipa",
-          "size": 720502858,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.3.0",
-          "buildVersion": "413036",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.3.0.ipa",
-          "size": 713054056,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.2.0",
-          "buildVersion": "412021",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.2.0.ipa",
-          "size": 755061007,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "41.0.0",
-          "buildVersion": "410017",
-          "date": "2026-11-09",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_41.0.0.ipa",
-          "size": 766296617,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.9.0",
-          "buildVersion": "409015",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.9.0.ipa",
-          "size": 779849867,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.7.0",
-          "buildVersion": "407019",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.7.0.ipa",
-          "size": 696838753,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "40.5.0",
-          "buildVersion": "405020",
-          "date": "2026-09-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%8A%96%E9%9F%B3pro_40.5.0.ipa",
-          "size": 709344722,
           "minOSVersion": "14.0"
         }
       ]
@@ -2030,6 +2158,14 @@
           "date": "2026-07-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%A3%9E%E6%9C%BA%E5%B0%84%E5%87%BB1945_15.60.ipa",
           "size": 348173934,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "15.56",
+          "buildVersion": "0",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%A3%9E%E6%9C%BA%E5%B0%84%E5%87%BB1945_15.56.ipa",
+          "size": 348088890,
           "minOSVersion": "14.0"
         }
       ]
@@ -2480,6 +2616,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%8A%A8%E7%89%A9%E7%8E%8B%E8%80%85_6.22.0.ipa",
           "size": 216242799,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "6.21.0",
+          "buildVersion": "41524",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%8A%A8%E7%89%A9%E7%8E%8B%E8%80%85_6.21.0.ipa",
+          "size": 216244987,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -2530,6 +2674,14 @@
           "date": "2026-08-03",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%AD%94%E6%B3%95%E7%90%B4%E9%94%AE3_13.077.011.ipa",
           "size": 323797246,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.073.003",
+          "buildVersion": "2607030629",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%AD%94%E6%B3%95%E7%90%B4%E9%94%AE3_13.073.003.ipa",
+          "size": 337644856,
           "minOSVersion": "14.0"
         }
       ]
@@ -2627,6 +2779,14 @@
           "date": "2026-07-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%97%85%E6%B8%B8%E5%B0%8F%E9%95%87_2.12.1660.ipa",
           "size": 147177415,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.12.1640",
+          "buildVersion": "84509",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%97%85%E6%B8%B8%E5%B0%8F%E9%95%87_2.12.1640.ipa",
+          "size": 147117784,
           "minOSVersion": "14.0"
         }
       ]
@@ -2767,22 +2927,6 @@
         {
           "version": "9.55",
           "buildVersion": "9550815",
-          "date": "2026-11-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55%40com.xingin.discover.ipa",
-          "size": 218830619,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.55",
-          "buildVersion": "9550815",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55.ipa",
-          "size": 211307512,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.55",
-          "buildVersion": "9550815",
           "date": "2026-11-18",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55_%E6%B6%B2%E6%80%81%E7%8E%BB%E7%92%83%2B%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
           "size": 218835455,
@@ -2794,14 +2938,6 @@
           "date": "2026-11-18",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
           "size": 218354829,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.54",
-          "buildVersion": "9540813",
-          "date": "2026-11-09",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.54.ipa",
-          "size": 206494422,
           "minOSVersion": "14.0"
         },
         {
@@ -2821,14 +2957,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "9.52",
-          "buildVersion": "9520815",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.52.ipa",
-          "size": 207682844,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "9.51.1",
           "buildVersion": "9511807",
           "date": "2026-10-23",
@@ -2842,30 +2970,6 @@
           "date": "2026-10-23",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.51.1_%E6%B6%B2%E6%80%81%2B%E7%BA%A2%E8%96%AF213_%E7%A7%8B%E5%90%8D%E5%B1%B1.ipa",
           "size": 214913190,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.50.1",
-          "buildVersion": "9501801",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.50.1.ipa",
-          "size": 211991440,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.49",
-          "buildVersion": "9490866",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.49.ipa",
-          "size": 208220656,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.47.2",
-          "buildVersion": "9472801",
-          "date": "2026-09-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.47.2.ipa",
-          "size": 197282889,
           "minOSVersion": "14.0"
         }
       ]
@@ -2921,46 +3025,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.46.0.ipa",
           "size": 224002103,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.42.0",
-          "buildVersion": "261112180200",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.42.0.ipa",
-          "size": 222345681,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.40.0",
-          "buildVersion": "261022213400",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.40.0.ipa",
-          "size": 218332283,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.39.0",
-          "buildVersion": "261016185800",
-          "date": "2026-10-25",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.39.0.ipa",
-          "size": 220686939,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.38.0",
-          "buildVersion": "260926194400",
-          "date": "2026-10-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.38.0.ipa",
-          "size": 203793322,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.37.0",
-          "buildVersion": "260917180200",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FSOUL_6.37.0.ipa",
-          "size": 192094952,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -2979,30 +3043,6 @@
           "date": "2026-12-15",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.31.0.ipa",
           "size": 208047350,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.29.5",
-          "buildVersion": "7.29.5.2611131836",
-          "date": "2026-11-18",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.29.5.ipa",
-          "size": 203197298,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.27.5",
-          "buildVersion": "7.27.5.2610151544",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.27.5.ipa",
-          "size": 202405237,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.26.6",
-          "buildVersion": "7.26.6.2609201836",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E5%85%A8%E8%83%BD%E7%8E%8B_7.26.6.ipa",
-          "size": 202617515,
           "minOSVersion": "14.0"
         }
       ]
@@ -3284,6 +3324,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%A8%E9%9D%A2%E5%B0%B8%E6%8E%A7_1.26.500.ipa",
           "size": 743243406,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.26.400",
+          "buildVersion": "3585",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%A8%E9%9D%A2%E5%B0%B8%E6%8E%A7_1.26.400.ipa",
+          "size": 737932906,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -3335,6 +3383,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%BD%97%E9%A9%AC%E4%B8%8E%E5%BE%81%E6%9C%8D_1187.ipa",
           "size": 498443980,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1182",
+          "buildVersion": "1182",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%BD%97%E9%A9%AC%E4%B8%8E%E5%BE%81%E6%9C%8D_1182.ipa",
+          "size": 497765475,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -3369,6 +3425,14 @@
           "date": "2026-07-15",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.33.ipa",
           "size": 714106914,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.26.32",
+          "buildVersion": "1.26.32.02",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.32.ipa",
+          "size": 714095764,
           "minOSVersion": "14.0"
         }
       ]
@@ -9284,6 +9348,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_3.66.0.ipa",
           "size": 235236171,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.65.1",
+          "buildVersion": "92710",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_3.65.1.ipa",
+          "size": 229299837,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -9310,6 +9382,14 @@
           "date": "2026-07-19",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%A5%A5%E9%A5%BF%E9%B2%A8%EF%BC%9A%E8%BF%9B%E5%8C%96_14.3.0.ipa",
           "size": 236118884,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "14.2.2",
+          "buildVersion": "14.2.2",
+          "date": "2026-07-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%A5%A5%E9%A5%BF%E9%B2%A8%EF%BC%9A%E8%BF%9B%E5%8C%96_14.2.2.ipa",
+          "size": 233924102,
           "minOSVersion": "14.0"
         }
       ]
@@ -9537,6 +9617,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94_2026.410.ipa",
           "size": 203877505,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "2026.401",
+          "buildVersion": "26916",
+          "date": "2026-07-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%A5%9E%E9%AD%94%E4%B9%8B%E5%A1%94_2026.401.ipa",
+          "size": 209257161,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -9596,6 +9684,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2FPGA%E5%B7%A1%E5%9B%9E%E8%B5%9B_5.18.0.ipa",
           "size": 173399609,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "5.17.0",
+          "buildVersion": "19142",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2FPGA%E5%B7%A1%E5%9B%9E%E8%B5%9B_5.17.0.ipa",
+          "size": 177880344,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -9614,14 +9710,6 @@
           "date": "2026-12-10",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FDJ%E4%B8%B2%E7%83%A7%E9%9B%86_2.7.0.ipa",
           "size": 69395695,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.5.9",
-          "buildVersion": "259",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FDJ%E4%B8%B2%E7%83%A7%E9%9B%86_2.5.9.ipa",
-          "size": 68030314,
           "minOSVersion": "14.0"
         }
       ]
@@ -10092,73 +10180,6 @@
       ]
     },
     {
-      "name": "The Walking Dead",
-      "bundleIdentifier": "com.ares.twd",
-      "developerName": "App Shelf",
-      "subtitle": "行尸走肉_4.0.1_全功能.ipa",
-      "localizedDescription": "行尸走肉_4.0.1_全功能.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.ares.twd.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "4.0.1",
-          "buildVersion": "130",
-          "date": "2026-12-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89_4.0.1_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 890430048,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.1.2",
-          "buildVersion": "127",
-          "date": "2026-11-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.2.ipa",
-          "size": 844630800,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.1.1",
-          "buildVersion": "126",
-          "date": "2026-11-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.1.ipa",
-          "size": 844548279,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.1.0",
-          "buildVersion": "124",
-          "date": "2026-11-11",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_3.1.0.ipa",
-          "size": 848001039,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.3.1",
-          "buildVersion": "115",
-          "date": "2026-10-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.3.1.ipa",
-          "size": 763043394,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.2",
-          "buildVersion": "109",
-          "date": "2026-10-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.2.ipa",
-          "size": 734899293,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.1",
-          "buildVersion": "106",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%A1%8C%E5%B0%B8%E8%B5%B0%E8%82%89%E7%BB%88%E5%B1%80_2.2.1.ipa",
-          "size": 734891919,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "App Shelf",
@@ -10219,22 +10240,6 @@
           "date": "2026-12-01",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FQQ_9.3.90.ipa",
           "size": 387517941,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.3.85",
-          "buildVersion": "9.3.85.614",
-          "date": "2026-11-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FQQ_9.3.85.ipa",
-          "size": 358450720,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.3.75",
-          "buildVersion": "9.3.75.608",
-          "date": "2026-10-19",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FQQ_9.3.75.ipa",
-          "size": 346833452,
           "minOSVersion": "14.0"
         }
       ]
@@ -10298,6 +10303,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%88%80%E9%94%8B%E5%85%BB%E6%88%90_1.78.0.ipa",
           "size": 472168920,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.77.1",
+          "buildVersion": "1",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%88%80%E9%94%8B%E5%85%BB%E6%88%90_1.77.1.ipa",
+          "size": 478524664,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -10316,25 +10329,6 @@
           "date": "2026-12-01",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%A4%A7%E5%B8%88%E5%85%84%E5%BD%B1%E8%A7%86_5.3.0.ipa",
           "size": 39593719,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Car Parking 2",
-      "bundleIdentifier": "com.olzhas.carparking.multyplayer2.ios",
-      "developerName": "App Shelf",
-      "subtitle": "手动挡停车2_1.4.7_所有车辆可购买，包括高级付费等.ipa",
-      "localizedDescription": "手动挡停车2_1.4.7_所有车辆可购买，包括高级付费等.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.olzhas.carparking.multyplayer2.ios.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.4.7",
-          "buildVersion": "139",
-          "date": "2026-12-01",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%89%8B%E5%8A%A8%E6%8C%A1%E5%81%9C%E8%BD%A62_1.4.7_%E6%89%80%E6%9C%89%E8%BD%A6%E8%BE%86%E5%8F%AF%E8%B4%AD%E4%B9%B0%EF%BC%8C%E5%8C%85%E6%8B%AC%E9%AB%98%E7%BA%A7%E4%BB%98%E8%B4%B9%E7%AD%89.ipa",
-          "size": 3139469626,
           "minOSVersion": "14.0"
         }
       ]
@@ -10487,6 +10481,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%94%B5%E5%BD%B1%E7%8C%8E%E6%89%8B_3.1.2.4.ipa",
           "size": 37544283,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.1.1.6",
+          "buildVersion": "202605030918",
+          "date": "2026-07-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%94%B5%E5%BD%B1%E7%8C%8E%E6%89%8B_3.1.1.6.ipa",
+          "size": 24079455,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -10544,14 +10546,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%A3%93%E9%A3%8E%E7%9B%B8%E6%9C%BA_2.0.8_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
           "size": 87726765,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.8.7",
-          "buildVersion": "230",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%A3%93%E9%A3%8E%E7%9B%B8%E6%9C%BA_1.8.7_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98.ipa",
-          "size": 75616823,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -10586,14 +10580,6 @@
           "date": "2026-10-29",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.4.1.ipa",
           "size": 307813329,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.3.9",
-          "buildVersion": "7.3.9.32",
-          "date": "2026-10-12",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.3.9.ipa",
-          "size": 301228169,
           "minOSVersion": "14.0"
         }
       ]
@@ -10795,6 +10781,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%A5%9E%E5%BA%99%E9%80%83%E4%BA%A12_1.135.1.ipa",
           "size": 149249031,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.133.1",
+          "buildVersion": "29683130.1538",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%A5%9E%E5%BA%99%E9%80%83%E4%BA%A12_1.133.1.ipa",
+          "size": 144130368,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -10845,6 +10839,14 @@
           "date": "2026-07-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%A4%AA%E7%A9%BA%E5%B0%84%E5%87%BB_2.003.ipa",
           "size": 278682855,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.995",
+          "buildVersion": "1",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%A4%AA%E7%A9%BA%E5%B0%84%E5%87%BB_1.995.ipa",
+          "size": 285118573,
           "minOSVersion": "14.0"
         }
       ]
@@ -10972,25 +10974,6 @@
           "date": "2026-11-23",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2F%E9%86%92%E5%9B%BE_15.9.0.ipa",
           "size": 410604725,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "地铁跑酷",
-      "bundleIdentifier": "com.kiloo.subwaysurf.cn",
-      "developerName": "App Shelf",
-      "subtitle": "地铁跑酷_7.08.0_全功能.ipa",
-      "localizedDescription": "地铁跑酷_7.08.0_全功能.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.kiloo.subwaysurf.cn.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "7.08.0",
-          "buildVersion": "70800",
-          "date": "2026-11-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7_7.08.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 657076742,
           "minOSVersion": "14.0"
         }
       ]
@@ -11154,30 +11137,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FYouTube_21.39.4_%E6%94%AF%E6%8C%81%E4%B8%8B%E8%BD%BD%E9%AB%98%E6%B8%85%E8%A7%86%E9%A2%91%EF%BC%8C%E5%8E%BB%E9%99%A4%E5%B9%BF%E5%91%8A%E7%AD%89%EF%BC%8C%E6%97%A0%E9%99%90%E4%B8%8B%E8%BD%BD%2B%E7%94%BB%E4%B8%AD%E7%94%BB.ipa",
           "size": 154996839,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "21.42.4",
-          "buildVersion": "21.42.4",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FYouTube_21.42.4.ipa",
-          "size": 170677951,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "21.34.3",
-          "buildVersion": "21.34.3",
-          "date": "2026-09-01",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FYouTube_21.34.3.ipa",
-          "size": 160040647,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "21.30.5",
-          "buildVersion": "21.30.5",
-          "date": "2026-08-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FYouTube_21.30.5.ipa",
-          "size": 143110002,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -11294,6 +11253,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81_18.647.5.ipa",
           "size": 568472774,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "18.400.7",
+          "buildVersion": "18.400.7",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81_18.400.7.ipa",
+          "size": 469945619,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -11339,6 +11306,14 @@
           "minOSVersion": "14.0"
         },
         {
+          "version": "1.290.204",
+          "buildVersion": "129002040",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E8%8B%B1%E9%9B%84%E6%88%98%E4%BA%89_1.290.204.ipa",
+          "size": 156154567,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.284.600",
           "buildVersion": "128406000",
           "date": "2026-07-22",
@@ -11352,6 +11327,14 @@
           "date": "2026-07-19",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%8B%B1%E9%9B%84%E6%88%98%E4%BA%89_1.284.200.ipa",
           "size": 152871894,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.283.300",
+          "buildVersion": "128303000",
+          "date": "2026-07-13",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%8B%B1%E9%9B%84%E6%88%98%E4%BA%89_1.283.300.ipa",
+          "size": 150250309,
           "minOSVersion": "14.0"
         }
       ]
@@ -11690,6 +11673,14 @@
           "date": "2026-07-13",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82_4.1.6.ipa",
           "size": 3236508342,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.1.5",
+          "buildVersion": "4.1.5.360",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%A4%8D%E7%89%A9%E5%A4%A7%E6%88%98%E5%83%B5%E5%B0%B82_4.1.5.ipa",
+          "size": 3218012625,
           "minOSVersion": "14.0"
         }
       ]
@@ -12348,6 +12339,14 @@
           "minOSVersion": "14.0"
         },
         {
+          "version": "2.730",
+          "buildVersion": "2.730",
+          "date": "2026-10-05",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%97%B2%E7%BD%AE%E5%BF%8D%E8%80%85%E5%9C%A8%E7%BA%BF_2.730.ipa",
+          "size": 157766987,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "2.680",
           "buildVersion": "2.680",
           "date": "2026-08-23",
@@ -12369,6 +12368,14 @@
           "date": "2026-07-15",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%97%B2%E7%BD%AE%E5%BF%8D%E8%80%85%E5%9C%A8%E7%BA%BF_2.630%281%29.ipa",
           "size": 159661264,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.620",
+          "buildVersion": "2.620",
+          "date": "2026-07-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%97%B2%E7%BD%AE%E5%BF%8D%E8%80%85%E5%9C%A8%E7%BA%BF_2.620.ipa",
+          "size": 159629689,
           "minOSVersion": "14.0"
         }
       ]
@@ -12396,6 +12403,14 @@
           "date": "2026-10-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%BC%AB%E5%A8%81%EF%BC%9A%E8%B6%85%E7%BA%A7%E4%BA%89%E9%9C%B8%E6%88%98_59.0.0.ipa",
           "size": 2192945770,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "57.0.0",
+          "buildVersion": "1413874",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%BC%AB%E5%A8%81%EF%BC%9A%E8%B6%85%E7%BA%A7%E4%BA%89%E9%9C%B8%E6%88%98_57.0.0.ipa",
+          "size": 2203663761,
           "minOSVersion": "14.0"
         }
       ]
@@ -12445,22 +12460,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "5.0.13",
-          "buildVersion": "237509",
-          "date": "2026-10-30",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.13.ipa",
-          "size": 418696275,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "5.0.12",
-          "buildVersion": "235378",
-          "date": "2026-10-14",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.12.ipa",
-          "size": 418488327,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "5.0.11",
           "buildVersion": "232066",
           "date": "2026-09-23",
@@ -12474,14 +12473,6 @@
           "date": "2026-09-23",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2F%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.11com.tencent.ww.ipa",
           "size": 405050016,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "5.0.11",
-          "buildVersion": "232066",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1_5.0.11.ipa",
-          "size": 415497439,
           "minOSVersion": "14.0"
         }
       ]
@@ -12636,33 +12627,6 @@
           "date": "2026-11-06",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FTurrit_1.5.7_Lead.ipa",
           "size": 102638108,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Filza",
-      "bundleIdentifier": "com.tigisoftware.Filza",
-      "developerName": "App Shelf",
-      "subtitle": "Filza_5.0.1_巨魔专用_官方正版，没有破解.ipa",
-      "localizedDescription": "Filza_5.0.1_巨魔专用_官方正版，没有破解.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tigisoftware.Filza.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "5.0.1",
-          "buildVersion": "0",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8_%E5%AE%98%E6%96%B9%E6%AD%A3%E7%89%88%EF%BC%8C%E6%B2%A1%E6%9C%89%E7%A0%B4%E8%A7%A3.ipa",
-          "size": 20287789,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "5.0.1",
-          "buildVersion": "0",
-          "date": "2026-11-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E8%A7%A3%E9%94%81%E5%AE%8C%E6%95%B4%E7%89%88.ipa",
-          "size": 20590797,
           "minOSVersion": "14.0"
         }
       ]
@@ -13080,52 +13044,6 @@
       ]
     },
     {
-      "name": "D2R Mobile",
-      "bundleIdentifier": "org.d2rmobile.app",
-      "developerName": "App Shelf",
-      "subtitle": "暗黑2重制版_iOS26.ipa",
-      "localizedDescription": "暗黑2重制版_iOS26.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/org.d2rmobile.app.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.0.15",
-          "buildVersion": "1",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%9A%97%E9%BB%912%E9%87%8D%E5%88%B6%E7%89%88_iOS26.ipa",
-          "size": 147790250,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.0.15",
-          "buildVersion": "1",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%9A%97%E9%BB%912%E9%87%8D%E5%88%B6%E7%89%88_iOS18.ipa",
-          "size": 147789281,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "Folia",
-      "bundleIdentifier": "top.izuna.foliaios",
-      "developerName": "App Shelf",
-      "subtitle": "Folia（音乐播放器）_2.2.4.ipa",
-      "localizedDescription": "Folia（音乐播放器）_2.2.4.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/top.izuna.foliaios.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "2.2.4",
-          "buildVersion": "229",
-          "date": "2026-10-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FFolia%EF%BC%88%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8%EF%BC%89_2.2.4.ipa",
-          "size": 60150790,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "机甲堡垒",
       "bundleIdentifier": "mech.fortress.tower.defense.hero.war",
       "developerName": "App Shelf",
@@ -13187,30 +13105,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWallcraft_3.42.ipa",
           "size": 105826755,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.41",
-          "buildVersion": "189",
-          "date": "2026-09-28",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWallcraft_3.41.ipa",
-          "size": 94407543,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.40",
-          "buildVersion": "188",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWallcraft_3.40.ipa",
-          "size": 94474184,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "3.39",
-          "buildVersion": "187",
-          "date": "2026-08-23",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWallcraft_3.39.ipa",
-          "size": 94492765,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -13229,14 +13123,6 @@
           "date": "2026-10-25",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E7%8E%8B_5.17.13.ipa",
           "size": 119501014,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "5.16.17",
-          "buildVersion": "5.16.17",
-          "date": "2026-09-01",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%89%AB%E6%8F%8F%E7%8E%8B_5.16.17.ipa",
-          "size": 118796187,
           "minOSVersion": "14.0"
         }
       ]
@@ -13299,14 +13185,6 @@
           "date": "2026-10-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BF%AB%E6%89%8B_14.8.40.ipa",
           "size": 271735698,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "14.7.10",
-          "buildVersion": "9940",
-          "date": "2026-08-17",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BF%AB%E6%89%8B_14.7.10.ipa",
-          "size": 263534263,
           "minOSVersion": "14.0"
         }
       ]
@@ -13469,6 +13347,22 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%93%B6%E6%B2%B3%E8%A2%AD%E5%87%BB_74.1.ipa",
           "size": 309436733,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "73.7",
+          "buildVersion": "5",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%93%B6%E6%B2%B3%E8%A2%AD%E5%87%BB_73.7.ipa",
+          "size": 304280226,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "73.5",
+          "buildVersion": "11",
+          "date": "2026-07-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%93%B6%E6%B2%B3%E8%A2%AD%E5%87%BB_73.5.ipa",
+          "size": 303845502,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -13565,6 +13459,14 @@
           "date": "2026-08-05",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FLoon%2FLoon_3.5.1%28TF978%29.ipa",
           "size": 27848963,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "3.5.1",
+          "buildVersion": "976",
+          "date": "2026-07-13",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FLoon%2FLoon_3.5.1%28TF976%29.ipa",
+          "size": 27517919,
           "minOSVersion": "14.0"
         }
       ]
@@ -13742,6 +13644,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%8A%B1%E5%9B%AD%E6%99%AF%E8%A7%82_9.8.0.ipa",
           "size": 209430336,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "9.7.5",
+          "buildVersion": "9.7.5",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%8A%B1%E5%9B%AD%E6%99%AF%E8%A7%82_9.7.5.ipa",
+          "size": 209441182,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -13863,6 +13773,14 @@
           "date": "2026-10-15",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81%EF%BC%9A%E7%9A%87%E5%AE%A4%E6%88%98%E4%BA%89_16.402.20.ipa",
           "size": 774368229,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "15.535.13",
+          "buildVersion": "15.535.13",
+          "date": "2026-07-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81%EF%BC%9A%E7%9A%87%E5%AE%A4%E6%88%98%E4%BA%89_15.535.13.ipa",
+          "size": 772637305,
           "minOSVersion": "14.0"
         }
       ]
@@ -14015,6 +13933,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7_1.1.0.ipa",
           "size": 7587460,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.0.9",
+          "buildVersion": "2026070801",
+          "date": "2026-07-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%85%A8%E5%B1%80%E9%AB%98%E5%88%B7_1.0.9.ipa",
+          "size": 14940097,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -14071,6 +13997,14 @@
           "date": "2026-10-12",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7%EF%BC%9A%E5%86%B2%E6%B5%AA%E5%9F%8E_2.6.1.ipa",
           "size": 219505178,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.3.1",
+          "buildVersion": "47450",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E9%93%81%E8%B7%91%E9%85%B7%EF%BC%9A%E5%86%B2%E6%B5%AA%E5%9F%8E_2.3.1.ipa",
+          "size": 215675037,
           "minOSVersion": "14.0"
         }
       ]
@@ -14249,33 +14183,6 @@
       ]
     },
     {
-      "name": "QQ",
-      "bundleIdentifier": "com.tencent.mqq",
-      "developerName": "App Shelf",
-      "subtitle": "QQ_9.3.70.ipa",
-      "localizedDescription": "QQ_9.3.70.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.mqq.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "9.3.70",
-          "buildVersion": "9.3.70.606",
-          "date": "2026-10-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FQQ_9.3.70.ipa",
-          "size": 339390158,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.3.60",
-          "buildVersion": "9.3.60.612",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FQQ%2B_9.3.60%40com.tencent.mqq.ipa",
-          "size": 347987203,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "百度网盘",
       "bundleIdentifier": "com.baidu.netdisk",
       "developerName": "App Shelf",
@@ -14290,6 +14197,14 @@
           "date": "2026-10-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.34.5.ipa",
           "size": 478122254,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "13.30.0",
+          "buildVersion": "13.30.0.16",
+          "date": "2026-08-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98_13.30.0.ipa",
+          "size": 412093641,
           "minOSVersion": "14.0"
         }
       ]
@@ -14425,60 +14340,6 @@
           "date": "2026-10-05",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%92%8C%E5%B9%B3AUG%E6%A8%A1%E5%9E%8B%E6%BC%8F%E6%89%93_%E6%94%AF%E6%8C%81%E7%BA%AF%E5%B7%A8%E9%AD%94%E5%86%85%E6%A0%B815-16.5.1%20%E6%97%A0%E9%9C%80%E8%B6%8A%E7%8B%B1%EF%BC%8C%E6%94%AF%E6%8C%81%E7%BA%AF%E5%B7%A8%E9%AD%9414.0-18.7.1%EF%BC%8C%E6%94%AF%E6%8C%81Relaxin%E8%B6%8A%E7%8B%B1-%E5%B7%A8%E9%AD%94R17.0-17.3.1%EF%BC%8C%E6%94%AF%E6%8C%81%E5%A4%9A%E5%B7%B4%E8%83%BA3.0%E8%B6%8A%E7%8B%B1-%E7%99%BD%E5%B7%A8%E9%AD%9417.0-18.7.1%E6%94%AF%E6%8C%8126-26.01.ipa",
           "size": 14489988,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "红果短剧",
-      "bundleIdentifier": "com.phoenix.video😡",
-      "developerName": "App Shelf",
-      "subtitle": "红果短剧_7.3.9.ipa",
-      "localizedDescription": "红果短剧_7.3.9.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.phoenix.video%F0%9F%98%A1.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "7.3.9",
-          "buildVersion": "7.3.9.32",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.9.ipa",
-          "size": 291471577,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.3.7",
-          "buildVersion": "7.3.7.32",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7_7.3.7.ipa",
-          "size": 282161375,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "红果漫剧",
-      "bundleIdentifier": "com.kylin.readnew😡",
-      "developerName": "App Shelf",
-      "subtitle": "红果漫剧_7.3.9.ipa",
-      "localizedDescription": "红果漫剧_7.3.9.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.kylin.readnew%F0%9F%98%A1.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "7.3.9",
-          "buildVersion": "7.3.9.32",
-          "date": "2026-10-05",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.9.ipa",
-          "size": 315165894,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "7.3.7",
-          "buildVersion": "7.3.7.32",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BA%A2%E6%9E%9C%E6%BC%AB%E5%89%A7_7.3.7.ipa",
-          "size": 308834939,
           "minOSVersion": "14.0"
         }
       ]
@@ -14686,14 +14547,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWhatsApp%20Business_26.35.74.ipa",
           "size": 176151512,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "26.30.77",
-          "buildVersion": "1030479669",
-          "date": "2026-08-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FWhatsApp%20Business_26.30.77.ipa",
-          "size": 159223514,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -14720,6 +14573,22 @@
           "date": "2026-08-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E2%80%8EWhatsApp_26.30.76.ipa",
           "size": 150027704,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "26.29.73",
+          "buildVersion": "1025444319",
+          "date": "2026-08-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E2%80%8EWhatsApp_26.29.73.ipa",
+          "size": 148865888,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "26.25.73",
+          "buildVersion": "1004984925",
+          "date": "2026-07-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E2%80%8EWhatsApp_26.25.73.ipa",
+          "size": 188629586,
           "minOSVersion": "14.0"
         }
       ]
@@ -14824,14 +14693,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.6.7.ipa",
           "size": 237569398,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "6.6.0",
-          "buildVersion": "6.6.0.45",
-          "date": "2026-08-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%95%AA%E8%8C%84%E7%95%85%E5%90%AC_6.6.0.ipa",
-          "size": 237040536,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -14850,14 +14711,6 @@
           "date": "2026-09-01",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FDJ%E5%A4%9A%E5%A4%9A_4.3.5.ipa",
           "size": 40054796,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.3.4",
-          "buildVersion": "4342",
-          "date": "2026-08-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FDJ%E5%A4%9A%E5%A4%9A_4.3.4.ipa",
-          "size": 43974426,
           "minOSVersion": "14.0"
         }
       ]
@@ -15062,6 +14915,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%A2%A6%E5%B9%BB%E5%AE%B6%E5%9B%AD_9.0.103.ipa",
           "size": 193425372,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.9.701",
+          "buildVersion": "10100187",
+          "date": "2026-07-13",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%A2%A6%E5%B9%BB%E5%AE%B6%E5%9B%AD_8.9.701.ipa",
+          "size": 200258650,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -15118,6 +14979,14 @@
           "date": "2026-08-14",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%89%E5%90%88%E6%88%98%E9%98%9F_1.4.81.ipa",
           "size": 659327362,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.4.70",
+          "buildVersion": "328",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%85%89%E5%90%88%E6%88%98%E9%98%9F_1.4.70.ipa",
+          "size": 662098285,
           "minOSVersion": "14.0"
         }
       ]
@@ -15253,44 +15122,6 @@
       ]
     },
     {
-      "name": "番茄小说",
-      "bundleIdentifier": "com.dragon.read😡",
-      "developerName": "App Shelf",
-      "subtitle": "番茄小说_7.2.9.ipa",
-      "localizedDescription": "番茄小说_7.2.9.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.dragon.read%F0%9F%98%A1.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "7.2.9",
-          "buildVersion": "7.2.9.32",
-          "date": "2026-08-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%95%AA%E8%8C%84%E5%B0%8F%E8%AF%B4_7.2.9.ipa",
-          "size": 287318801,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "YouTube Music",
-      "bundleIdentifier": "com.google.ios.youtubemusic",
-      "developerName": "App Shelf",
-      "subtitle": "YouTube Music_9.30.2.ipa",
-      "localizedDescription": "YouTube Music_9.30.2.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.google.ios.youtubemusic.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "9.30.2",
-          "buildVersion": "9.30.2",
-          "date": "2026-08-03",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FYouTube%20Music_9.30.2.ipa",
-          "size": 108931838,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "喜马拉雅",
       "bundleIdentifier": "com.gemd.iting",
       "developerName": "App Shelf",
@@ -15305,6 +15136,25 @@
           "date": "2026-08-03",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85_9.4.94.ipa",
           "size": 238046332,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "网易云音乐",
+      "bundleIdentifier": "com.netease.cloudmusic",
+      "developerName": "App Shelf",
+      "subtitle": "网易云音乐_9.5.55.ipa",
+      "localizedDescription": "网易云音乐_9.5.55.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.netease.cloudmusic.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "9.5.55",
+          "buildVersion": "7096",
+          "date": "2026-08-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90_9.5.55.ipa",
+          "size": 198140967,
           "minOSVersion": "14.0"
         }
       ]
@@ -15332,6 +15182,14 @@
           "date": "2026-07-13",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%87%AA%E5%8A%A8%E5%BC%80%E7%81%AB%E5%85%88%E7%94%9F_4.9.1.ipa",
           "size": 208325775,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.9.0",
+          "buildVersion": "24391422",
+          "date": "2026-07-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E8%87%AA%E5%8A%A8%E5%BC%80%E7%81%AB%E5%85%88%E7%94%9F_4.9.0.ipa",
+          "size": 208323590,
           "minOSVersion": "14.0"
         }
       ]
@@ -15565,6 +15423,25 @@
       ]
     },
     {
+      "name": "uz影视",
+      "bundleIdentifier": "com.uzvideoapp2",
+      "developerName": "App Shelf",
+      "subtitle": "uz影视_1.6.76.ipa",
+      "localizedDescription": "uz影视_1.6.76.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.uzvideoapp2.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.6.76",
+          "buildVersion": "1.6.76",
+          "date": "2026-07-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2Fuz%E5%BD%B1%E8%A7%86_1.6.76.ipa",
+          "size": 46679330,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "巨魔清理",
       "bundleIdentifier": "com.local.trollcleaner",
       "developerName": "App Shelf",
@@ -15598,6 +15475,44 @@
           "date": "2026-07-19",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%9E%81%E5%93%81%E9%A3%9E%E8%BD%A6%EF%BC%9A%E6%97%A0%E9%99%90%E7%8B%82%E9%A3%99_9.4.01.ipa",
           "size": 3143701457,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "天空影视",
+      "bundleIdentifier": "com.yfp.housefen",
+      "developerName": "App Shelf",
+      "subtitle": "天空影视_2.0.0.ipa",
+      "localizedDescription": "天空影视_2.0.0.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.yfp.housefen.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "buildVersion": "190",
+          "date": "2026-07-19",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%A4%A9%E7%A9%BA%E5%BD%B1%E8%A7%86_2.0.0.ipa",
+          "size": 35506416,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "视频一下",
+      "bundleIdentifier": "com.MacXK.ApiTools",
+      "developerName": "App Shelf",
+      "subtitle": "视频一下_1.0.ipa",
+      "localizedDescription": "视频一下_1.0.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.MacXK.ApiTools.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-07-19",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E8%A7%86%E9%A2%91%E4%B8%80%E4%B8%8B_1.0.ipa",
+          "size": 2505084,
           "minOSVersion": "14.0"
         }
       ]
@@ -15660,6 +15575,25 @@
       ]
     },
     {
+      "name": "悟空影视",
+      "bundleIdentifier": "com.xdasda.jiamubao",
+      "developerName": "App Shelf",
+      "subtitle": "悟空影视_1.2.1.ipa",
+      "localizedDescription": "悟空影视_1.2.1.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.xdasda.jiamubao.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.2.1",
+          "buildVersion": "3",
+          "date": "2026-07-14",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%82%9F%E7%A9%BA%E5%BD%B1%E8%A7%86_1.2.1.ipa",
+          "size": 61536660,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
       "name": "狂野飙车8：极速车圣",
       "bundleIdentifier": "com.gameloft.asphalt8",
       "developerName": "App Shelf",
@@ -15693,6 +15627,215 @@
           "date": "2026-07-13",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%A4%A9%E5%A4%A9%E5%8F%B0%E7%90%83_7.4.33.ipa",
           "size": 148399773,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Cude",
+      "bundleIdentifier": "ch.XCNBhp.app",
+      "developerName": "App Shelf",
+      "subtitle": "和平精英稳定绘制_7.10_巨魔专用.ipa",
+      "localizedDescription": "和平精英稳定绘制_7.10_巨魔专用.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/ch.XCNBhp.app.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "c016dd82",
+          "date": "2026-07-10",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2F%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E7%A8%B3%E5%AE%9A%E7%BB%98%E5%88%B6_7.10_%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8.ipa",
+          "size": 10648889,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Shadowrocket",
+      "bundleIdentifier": "com.liguangming.Shadowrocket",
+      "developerName": "App Shelf",
+      "subtitle": "Shadowrocket_2.2.90.ipa",
+      "localizedDescription": "Shadowrocket_2.2.90.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.liguangming.Shadowrocket.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.2.90",
+          "buildVersion": "3378",
+          "date": "2026-07-09",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FShadowrocket%2FShadowrocket_2.2.90.ipa",
+          "size": 22981489,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "神来麻将",
+      "bundleIdentifier": "com.jywx.majiagdaqehy",
+      "developerName": "App Shelf",
+      "subtitle": "神来麻将_2.4.ipa",
+      "localizedDescription": "神来麻将_2.4.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.jywx.majiagdaqehy.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "2.4",
+          "buildVersion": "2.4.0",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%A5%9E%E6%9D%A5%E9%BA%BB%E5%B0%86_2.4.ipa",
+          "size": 190774134,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "欢乐斗地主",
+      "bundleIdentifier": "com.zj.ddz",
+      "developerName": "App Shelf",
+      "subtitle": "欢乐斗地主_7.8.ipa",
+      "localizedDescription": "欢乐斗地主_7.8.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zj.ddz.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "7.8",
+          "buildVersion": "7.8.1",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB_7.8.ipa",
+          "size": 122887166,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "悬疑庄园",
+      "bundleIdentifier": "com.playrix.mystery-matters",
+      "developerName": "App Shelf",
+      "subtitle": "悬疑庄园_3.9.1.ipa",
+      "localizedDescription": "悬疑庄园_3.9.1.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.playrix.mystery-matters.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "3.9.1",
+          "buildVersion": "3.9.1",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%82%AC%E7%96%91%E5%BA%84%E5%9B%AD_3.9.1.ipa",
+          "size": 207354056,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "水果忍者",
+      "bundleIdentifier": "com.halfbrick.FruitNinjaLite",
+      "developerName": "App Shelf",
+      "subtitle": "水果忍者_3.96.7.ipa",
+      "localizedDescription": "水果忍者_3.96.7.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.halfbrick.FruitNinjaLite.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "3.96.7",
+          "buildVersion": "869887",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%B0%B4%E6%9E%9C%E5%BF%8D%E8%80%85_3.96.7.ipa",
+          "size": 308807818,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "魂斗罗：归来",
+      "bundleIdentifier": "com.tencent.shootgame",
+      "developerName": "App Shelf",
+      "subtitle": "魂斗罗：归来_1.83.1366303.ipa",
+      "localizedDescription": "魂斗罗：归来_1.83.1366303.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.shootgame.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.83.1366303",
+          "buildVersion": "1.83.136.6303",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%AD%82%E6%96%97%E7%BD%97%EF%BC%9A%E5%BD%92%E6%9D%A5_1.83.1366303.ipa",
+          "size": 3011867851,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "孤胆车神：维加斯",
+      "bundleIdentifier": "com.gameloft.gangstar4",
+      "developerName": "App Shelf",
+      "subtitle": "孤胆车神：维加斯_9.8.0.ipa",
+      "localizedDescription": "孤胆车神：维加斯_9.8.0.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.gameloft.gangstar4.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "9.8.0",
+          "buildVersion": "9.8.30",
+          "date": "2026-07-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%AD%A4%E8%83%86%E8%BD%A6%E7%A5%9E%EF%BC%9A%E7%BB%B4%E5%8A%A0%E6%96%AF_9.8.0.ipa",
+          "size": 2580272142,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "AppRetro",
+      "bundleIdentifier": "com.iosdump.appretro",
+      "developerName": "App Shelf",
+      "subtitle": "AppRetro_1.1_巨魔升降级应用.ipa",
+      "localizedDescription": "AppRetro_1.1_巨魔升降级应用.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.iosdump.appretro.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "1",
+          "date": "2026-07-04",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FAppRetro_1.1_%E5%B7%A8%E9%AD%94%E5%8D%87%E9%99%8D%E7%BA%A7%E5%BA%94%E7%94%A8.ipa",
+          "size": 1004794,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "OmoFun",
+      "bundleIdentifier": "com.omofuns.com",
+      "developerName": "App Shelf",
+      "subtitle": "OmoFun_1.1.63.ipa",
+      "localizedDescription": "OmoFun_1.1.63.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.omofuns.com.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.1.63",
+          "buildVersion": "25",
+          "date": "2026-07-03",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2FOmoFun_1.1.63.ipa",
+          "size": 73342652,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "微信",
+      "bundleIdentifier": "com.tencent.fan",
+      "developerName": "App Shelf",
+      "subtitle": "微信_8.0.76(1).ipa",
+      "localizedDescription": "微信_8.0.76(1).ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.fan.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "8.0.76",
+          "buildVersion": "8.0.76.17",
+          "date": "2026-06-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.76%281%29.ipa",
+          "size": 401231228,
           "minOSVersion": "14.0"
         }
       ]
