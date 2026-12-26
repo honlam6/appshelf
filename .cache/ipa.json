@@ -29198,5 +29198,25 @@
     "size": 78731938,
     "modified": "2026-12-26T08:25:04.493+08:00",
     "file_name": "世界迷雾_3.8.13_全权限砸壳.ipa"
+  },
+  "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/GestaltEdit-v3.0.4-adhoc.ipa": {
+    "bundle_id": "me.ssus.gestaltedit1",
+    "version": "3.0.4",
+    "build": "18",
+    "name": "GestaltEdit",
+    "path": "/全球资源 - Global resources/小熊网盘/iphone/ipa软件/GestaltEdit-v3.0.4-adhoc.ipa",
+    "size": 6031105,
+    "modified": "2026-12-26T21:34:37+08:00",
+    "file_name": "GestaltEdit-v3.0.4-adhoc.ipa"
+  },
+  "/全球资源 - Global resources/V200网盘/iphone/ipa软件/GestaltEdit-v3.0.4-adhoc.ipa": {
+    "bundle_id": "me.ssus.gestaltedit1",
+    "version": "3.0.4",
+    "build": "18",
+    "name": "GestaltEdit",
+    "path": "/全球资源 - Global resources/V200网盘/iphone/ipa软件/GestaltEdit-v3.0.4-adhoc.ipa",
+    "size": 6031105,
+    "modified": "2026-12-26T21:34:37+08:00",
+    "file_name": "GestaltEdit-v3.0.4-adhoc.ipa"
   }
 }
