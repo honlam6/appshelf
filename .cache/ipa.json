@@ -29148,5 +29148,55 @@
     "size": 125394187,
     "modified": "2026-12-25T08:56:56.269+08:00",
     "file_name": "影之刃3_1.2008.285_全功能_多倍移动速度，攻击速度.ipa"
+  },
+  "/苹果应用 - Appstore apps/呼啦少儿英语_1.47.4_解锁会员功能不显示.ipa": {
+    "bundle_id": "com.mampod.hula",
+    "version": "1.47.4",
+    "build": "147401",
+    "name": "呼啦少儿英语",
+    "path": "/苹果应用 - Appstore apps/呼啦少儿英语_1.47.4_解锁会员功能不显示.ipa",
+    "size": 33211975,
+    "modified": "2026-12-26T08:24:37.396+08:00",
+    "file_name": "呼啦少儿英语_1.47.4_解锁会员功能不显示.ipa"
+  },
+  "/苹果应用 - Appstore apps/土豆兄弟_1.3.437_无限所有资源，包括技能点等.ipa": {
+    "bundle_id": "com.brotato.shooting.survivors.action.games.bullethell.ios",
+    "version": "1.3.437",
+    "build": "1.3.437",
+    "name": "Brotato",
+    "path": "/苹果应用 - Appstore apps/土豆兄弟_1.3.437_无限所有资源，包括技能点等.ipa",
+    "size": 221985726,
+    "modified": "2026-12-26T08:25:25.175+08:00",
+    "file_name": "土豆兄弟_1.3.437_无限所有资源，包括技能点等.ipa"
+  },
+  "/苹果应用 - Appstore apps/梦想城镇_41.1.0_修改金币点卷.ipa": {
+    "bundle_id": "com.plrx.township-cn",
+    "version": "41.1.0",
+    "build": "41.1.0",
+    "name": "Township",
+    "path": "/苹果应用 - Appstore apps/梦想城镇_41.1.0_修改金币点卷.ipa",
+    "size": 189009106,
+    "modified": "2026-12-26T08:25:17.175+08:00",
+    "file_name": "梦想城镇_41.1.0_修改金币点卷.ipa"
+  },
+  "/苹果应用 - Appstore apps/地下城勇士_55.5.0_无敌秒杀等.ipa": {
+    "bundle_id": "com.nexon.gdnf",
+    "version": "55.5.0",
+    "build": "5505000",
+    "name": "妹妹DNF",
+    "path": "/苹果应用 - Appstore apps/地下城勇士_55.5.0_无敌秒杀等.ipa",
+    "size": 142679188,
+    "modified": "2026-12-26T08:25:21.178+08:00",
+    "file_name": "地下城勇士_55.5.0_无敌秒杀等.ipa"
+  },
+  "/苹果应用 - Appstore apps/世界迷雾_3.8.13_全权限砸壳.ipa": {
+    "bundle_id": "com.ollix.FogOfWorld",
+    "version": "3.8.13",
+    "build": "1607",
+    "name": "Fog of World",
+    "path": "/苹果应用 - Appstore apps/世界迷雾_3.8.13_全权限砸壳.ipa",
+    "size": 78731938,
+    "modified": "2026-12-26T08:25:04.493+08:00",
+    "file_name": "世界迷雾_3.8.13_全权限砸壳.ipa"
   }
 }
