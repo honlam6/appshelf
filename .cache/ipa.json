@@ -29328,5 +29328,1435 @@
     "size": 359380203,
     "modified": "2026-12-27T14:27:03.736+08:00",
     "file_name": "红果短剧_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冒险湾_1.66.5.ipa": {
+    "bundle_id": "com.gamegos.adventure.bay.paradise.farm",
+    "version": "1.66.5",
+    "build": "1066007",
+    "name": "冒险湾",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冒险湾_1.66.5.ipa",
+    "size": 231984260,
+    "modified": "2026-05-07T10:12:19.889+08:00",
+    "file_name": "冒险湾_1.66.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置银行大亨_1.88.0.ipa": {
+    "bundle_id": "com.luckyskeletonstudios.idlebanktycoon",
+    "version": "1.88.0",
+    "build": "24619",
+    "name": "闲置银行大亨",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置银行大亨_1.88.0.ipa",
+    "size": 185534081,
+    "modified": "2026-05-07T10:11:59.414+08:00",
+    "file_name": "闲置银行大亨_1.88.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1550.ipa": {
+    "bundle_id": "io.randomco.travel",
+    "version": "2.12.1550",
+    "build": "82556",
+    "name": "旅游小镇",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1550.ipa",
+    "size": 142927818,
+    "modified": "2026-05-07T10:11:53.808+08:00",
+    "file_name": "旅游小镇_2.12.1550.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_53.1.1.ipa": {
+    "bundle_id": "com.GreenT.HornyVilla",
+    "version": "53.1.1",
+    "build": "0",
+    "name": "魅欲别墅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_53.1.1.ipa",
+    "size": 153945814,
+    "modified": "2026-05-07T10:11:38.121+08:00",
+    "file_name": "魅欲别墅_53.1.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/欲都俱乐部_8.3.10.ipa": {
+    "bundle_id": "com.bulka.kinkycats",
+    "version": "8.3.10",
+    "build": "1",
+    "name": "欲都俱乐部",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/欲都俱乐部_8.3.10.ipa",
+    "size": 88270736,
+    "modified": "2026-05-07T10:11:21.228+08:00",
+    "file_name": "欲都俱乐部_8.3.10.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/爱神突袭者_1.2.74.ipa": {
+    "bundle_id": "com.evilzeppelin.erosraiders",
+    "version": "1.2.74",
+    "build": "1",
+    "name": "爱神突袭者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/爱神突袭者_1.2.74.ipa",
+    "size": 357011178,
+    "modified": "2026-05-07T10:11:01.941+08:00",
+    "file_name": "爱神突袭者_1.2.74.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/子弹力量_1.112.0.ipa": {
+    "bundle_id": "com.blayzegames.iosfps",
+    "version": "1.112.0",
+    "build": "1159",
+    "name": "子弹力量",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/子弹力量_1.112.0.ipa",
+    "size": 752046101,
+    "modified": "2026-05-07T10:11:06.385+08:00",
+    "file_name": "子弹力量_1.112.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.71.3.ipa": {
+    "bundle_id": "com.gamegos.mobile.cafeland",
+    "version": "2.71.3",
+    "build": "2071003",
+    "name": "咖啡屋",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.71.3.ipa",
+    "size": 192052931,
+    "modified": "2026-05-07T10:10:50.388+08:00",
+    "file_name": "咖啡屋_2.71.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026050.1.917.ipa": {
+    "bundle_id": "com.Melesta.MyCafe",
+    "version": "2026050.1.917",
+    "build": "1012",
+    "name": "我的咖啡厅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026050.1.917.ipa",
+    "size": 695260778,
+    "modified": "2026-05-07T10:10:02.113+08:00",
+    "file_name": "我的咖啡厅_2026050.1.917.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/花园景观_9.6.0.ipa": {
+    "bundle_id": "com.playrix.gardenscapes-m3-ios",
+    "version": "9.6.0",
+    "build": "9.6.0",
+    "name": "花园景观",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/花园景观_9.6.0.ipa",
+    "size": 212062554,
+    "modified": "2026-05-07T10:09:19.513+08:00",
+    "file_name": "花园景观_9.6.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.10.2.ipa": {
+    "bundle_id": "com.storytaco.p33erolabs",
+    "version": "1.10.2",
+    "build": "0",
+    "name": "零始之门",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.10.2.ipa",
+    "size": 143580965,
+    "modified": "2026-05-07T10:09:36.508+08:00",
+    "file_name": "零始之门_1.10.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.173.0.ipa": {
+    "bundle_id": "com.vng.g6.a.zombie",
+    "version": "6.173.0",
+    "build": "906501",
+    "name": "死亡目标",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.173.0.ipa",
+    "size": 308368453,
+    "modified": "2026-05-07T10:08:50.466+08:00",
+    "file_name": "死亡目标_6.173.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版_0.20.0.0.ipa": {
+    "bundle_id": "com.xiaozhu.pvzhv",
+    "version": "0.20.0.0",
+    "build": "0.20.0.0",
+    "name": "植物大战僵尸杂交版",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版_0.20.0.0.ipa",
+    "size": 414671667,
+    "modified": "2026-05-07T10:08:03.441+08:00",
+    "file_name": "植物大战僵尸杂交版_0.20.0.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/欲望女神_17.0.1.ipa": {
+    "bundle_id": "com.brawea.chickgoddess",
+    "version": "17.0.1",
+    "build": "3",
+    "name": "欲望女神",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/欲望女神_17.0.1.ipa",
+    "size": 170738186,
+    "modified": "2026-05-07T10:06:15.523+08:00",
+    "file_name": "欲望女神_17.0.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.301.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.301",
+    "build": "26590",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.301.ipa",
+    "size": 206944987,
+    "modified": "2026-05-07T10:06:15.239+08:00",
+    "file_name": "神魔之塔_2026.301.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.30.1.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "6.30.1",
+    "build": "25486",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.30.1.ipa",
+    "size": 225058115,
+    "modified": "2026-05-07T10:05:38.64+08:00",
+    "file_name": "狙击手3D_6.30.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.278.000.ipa": {
+    "bundle_id": "com.nexters.titanhunters",
+    "version": "1.278.000",
+    "build": "127800000",
+    "name": "英雄战争",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.278.000.ipa",
+    "size": 147660781,
+    "modified": "2026-05-07T10:05:08.717+08:00",
+    "file_name": "英雄战争_1.278.000.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.5.2.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.5.2",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.5.2.ipa",
+    "size": 208939016,
+    "modified": "2026-05-07T10:05:25.529+08:00",
+    "file_name": "魔法时代_3.5.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/MuteOTA（屏蔽更新）_证书用户_1.8.ipa": {
+    "bundle_id": "com.MuteOTA.hbs",
+    "version": "1.2",
+    "build": "1",
+    "name": "MuteOTA",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/MuteOTA（屏蔽更新）_证书用户_1.8.ipa",
+    "size": 1336398,
+    "modified": "2026-05-07T09:47:58.737+08:00",
+    "file_name": "MuteOTA（屏蔽更新）_证书用户_1.8.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/_4.0.ipa": {
+    "bundle_id": "KTlFJTF.KyJhNryqjH.KWWs",
+    "version": "4.0",
+    "build": "2",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/_4.0.ipa",
+    "size": 548006486,
+    "modified": "2026-05-02T20:25:46.591+08:00",
+    "file_name": "_4.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/探探_7.4.2@com.yaymedialabs.putong.ipa": {
+    "bundle_id": "com.yaymedialabs.putong",
+    "version": "7.4.2",
+    "build": "7.4.2.0",
+    "name": "探探",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/探探_7.4.2@com.yaymedialabs.putong.ipa",
+    "size": 216250064,
+    "modified": "2026-05-07T10:02:09.736+08:00",
+    "file_name": "探探_7.4.2@com.yaymedialabs.putong.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/虫虫英雄：塔防_1.3.1.ipa": {
+    "bundle_id": "com.foursakenmedia.bugheroestd",
+    "version": "1.3.1",
+    "build": "2",
+    "name": "虫虫英雄：塔防",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/虫虫英雄：塔防_1.3.1.ipa",
+    "size": 1088066633,
+    "modified": "2026-04-30T11:23:30.073+08:00",
+    "file_name": "虫虫英雄：塔防_1.3.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/太空射击_1.972.ipa": {
+    "bundle_id": "com.game.space.shooter2",
+    "version": "1.972",
+    "build": "2",
+    "name": "太空射击",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/太空射击_1.972.ipa",
+    "size": 277415879,
+    "modified": "2026-04-30T11:22:24.222+08:00",
+    "file_name": "太空射击_1.972.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.300.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.300",
+    "build": "26540",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.300.ipa",
+    "size": 191002437,
+    "modified": "2026-04-30T11:22:23.407+08:00",
+    "file_name": "神魔之塔_2026.300.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0802.ipa": {
+    "bundle_id": "com.playrion.airportmanager",
+    "version": "2.01.0802",
+    "build": "2.01.0802",
+    "name": "机场模拟器",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0802.ipa",
+    "size": 192547346,
+    "modified": "2026-04-30T11:21:42.91+08:00",
+    "file_name": "机场模拟器_2.01.0802.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/台球世界_6.80.ipa": {
+    "bundle_id": "com.dreamtop.DevelopBall8",
+    "version": "6.80",
+    "build": "6.28",
+    "name": "台球世界",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/台球世界_6.80.ipa",
+    "size": 295044164,
+    "modified": "2026-04-30T11:21:08.884+08:00",
+    "file_name": "台球世界_6.80.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.3.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.1.3",
+    "build": "801030780",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.3.ipa",
+    "size": 358391792,
+    "modified": "2026-04-30T11:19:37.288+08:00",
+    "file_name": "冷酷灵魂_8.1.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/全本小说_2.8.8.ipa": {
+    "bundle_id": "com.taoyue.FNovel",
+    "version": "2.8.8",
+    "build": "552",
+    "name": "全本小说",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/全本小说_2.8.8.ipa",
+    "size": 79451042,
+    "modified": "2026-04-30T11:19:29.947+08:00",
+    "file_name": "全本小说_2.8.8.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Dopamineroothide2.49.24.ipa": {
+    "bundle_id": "com.opa334.Dopamine-roothide",
+    "version": "2.4.9.24",
+    "build": "1",
+    "name": "Dopamine",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Dopamineroothide2.49.24.ipa",
+    "size": 54816344,
+    "modified": "2026-04-23T21:18:36.765+08:00",
+    "file_name": "Dopamineroothide2.49.24.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/‎WhatsApp_26.15.72@net.whatsapp.WhatsApp.ipa": {
+    "bundle_id": "net.whatsapp.WhatsApp",
+    "version": "26.15.72",
+    "build": "945581798",
+    "name": "‎WhatsApp",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/‎WhatsApp_26.15.72@net.whatsapp.WhatsApp.ipa",
+    "size": 175353885,
+    "modified": "2026-04-30T10:07:31.394+08:00",
+    "file_name": "‎WhatsApp_26.15.72@net.whatsapp.WhatsApp.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/僵尸的黎明_2.275.ipa": {
+    "bundle_id": "com.survival.dawn",
+    "version": "2.275",
+    "build": "3034",
+    "name": "僵尸的黎明",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/僵尸的黎明_2.275.ipa",
+    "size": 1162774896,
+    "modified": "2026-04-23T21:13:44.735+08:00",
+    "file_name": "僵尸的黎明_2.275.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.2.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.1.2",
+    "build": "801020779",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.2.ipa",
+    "size": 358806565,
+    "modified": "2026-04-23T21:13:27.679+08:00",
+    "file_name": "冷酷灵魂_8.1.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026041.0.913.ipa": {
+    "bundle_id": "com.Melesta.MyCafe",
+    "version": "2026041.0.913",
+    "build": "1008",
+    "name": "我的咖啡厅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026041.0.913.ipa",
+    "size": 667450963,
+    "modified": "2026-04-23T21:13:29.517+08:00",
+    "file_name": "我的咖啡厅_2026041.0.913.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/武装直升机：生存_1.7.45.ipa": {
+    "bundle_id": "com.flaregames.zombiegunship",
+    "version": "1.7.45",
+    "build": "1007045",
+    "name": "武装直升机：生存",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/武装直升机：生存_1.7.45.ipa",
+    "size": 1093079524,
+    "modified": "2026-04-23T21:11:54.95+08:00",
+    "file_name": "武装直升机：生存_1.7.45.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/樱境物语_2.0.0.ipa": {
+    "bundle_id": "com.neversoft.rpg.erolabsios",
+    "version": "2.0.0",
+    "build": "405",
+    "name": "樱境物语",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/樱境物语_2.0.0.ipa",
+    "size": 228303546,
+    "modified": "2026-04-23T21:09:38.12+08:00",
+    "file_name": "樱境物语_2.0.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/intoLive_4.3.5.ipa": {
+    "bundle_id": "me.imgbase.intolive",
+    "version": "4.3.5",
+    "build": "496",
+    "name": "intoLive",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/intoLive_4.3.5.ipa",
+    "size": 127385685,
+    "modified": "2026-04-23T21:09:51.551+08:00",
+    "file_name": "intoLive_4.3.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.5.0.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.5.0",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.5.0.ipa",
+    "size": 239723244,
+    "modified": "2026-04-23T21:09:12.759+08:00",
+    "file_name": "魔法时代_3.5.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/台球世界_6.79.ipa": {
+    "bundle_id": "com.dreamtop.DevelopBall8",
+    "version": "6.79",
+    "build": "6.28",
+    "name": "台球世界",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/台球世界_6.79.ipa",
+    "size": 295159819,
+    "modified": "2026-04-23T21:08:27.986+08:00",
+    "file_name": "台球世界_6.79.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/梦幻家园_8.8.100.ipa": {
+    "bundle_id": "com.playrix.gardenscapes-sweethome",
+    "version": "8.8.100",
+    "build": "10100136",
+    "name": "梦幻家园",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/梦幻家园_8.8.100.ipa",
+    "size": 193883717,
+    "modified": "2026-04-23T21:08:07.35+08:00",
+    "file_name": "梦幻家园_8.8.100.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/采矿大亨_5.50.0.ipa": {
+    "bundle_id": "com.fluffyfairygames.idleminertycoon",
+    "version": "5.50.0",
+    "build": "95343",
+    "name": "采矿大亨",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/采矿大亨_5.50.0.ipa",
+    "size": 151949610,
+    "modified": "2026-04-23T21:08:01.07+08:00",
+    "file_name": "采矿大亨_5.50.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/游戏王：决斗联盟_10.7.0.ipa": {
+    "bundle_id": "jp.konami.yugiohmobile",
+    "version": "10.7.0",
+    "build": "203",
+    "name": "游戏王：决斗联盟",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/游戏王：决斗联盟_10.7.0.ipa",
+    "size": 82743742,
+    "modified": "2026-04-23T21:07:19.685+08:00",
+    "file_name": "游戏王：决斗联盟_10.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.277.002.ipa": {
+    "bundle_id": "com.nexters.titanhunters",
+    "version": "1.277.002",
+    "build": "127700020",
+    "name": "英雄战争",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.277.002.ipa",
+    "size": 146898227,
+    "modified": "2026-04-21T22:58:22.387+08:00",
+    "file_name": "英雄战争_1.277.002.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地球末日：生存之战_1.48.5.ipa": {
+    "bundle_id": "zombie.survival.craft.z",
+    "version": "1.48.5",
+    "build": "918",
+    "name": "地球末日：生存之战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地球末日：生存之战_1.48.5.ipa",
+    "size": 1038675860,
+    "modified": "2026-04-21T22:59:16.409+08:00",
+    "file_name": "地球末日：生存之战_1.48.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地铁跑酷_3.62.0.ipa": {
+    "bundle_id": "com.kiloo.subwaysurfers",
+    "version": "3.62.0",
+    "build": "90862",
+    "name": "地铁跑酷",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地铁跑酷_3.62.0.ipa",
+    "size": 225127823,
+    "modified": "2026-04-21T22:59:16.362+08:00",
+    "file_name": "地铁跑酷_3.62.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/气球塔防6_54.2.ipa": {
+    "bundle_id": "com.ninjakiwi.bloonstd6",
+    "version": "54.2",
+    "build": "10673",
+    "name": "气球塔防6",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/气球塔防6_54.2.ipa",
+    "size": 92346819,
+    "modified": "2026-04-30T11:18:54.96+08:00",
+    "file_name": "气球塔防6_54.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/开心台球_1.3.11(1).ipa": {
+    "bundle_id": "com.yizhgame.happyeightball",
+    "version": "1.3.11",
+    "build": "3",
+    "name": "开心台球",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/开心台球_1.3.11(1).ipa",
+    "size": 76383032,
+    "modified": "2026-04-21T22:57:56.156+08:00",
+    "file_name": "开心台球_1.3.11(1).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/点击泰坦2_7.21.1.ipa": {
+    "bundle_id": "com.gamehivecorp.taptitans2",
+    "version": "7.21.1",
+    "build": "7.21.1.0",
+    "name": "点击泰坦2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/点击泰坦2_7.21.1.ipa",
+    "size": 211277243,
+    "modified": "2026-04-21T22:57:42.965+08:00",
+    "file_name": "点击泰坦2_7.21.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/东京食种_9.0.0.ipa": {
+    "bundle_id": "com.sega.Kotodaman",
+    "version": "9.0.0",
+    "build": "9.0.0",
+    "name": "东京食种",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/东京食种_9.0.0.ipa",
+    "size": 139429600,
+    "modified": "2026-04-21T22:56:45.055+08:00",
+    "file_name": "东京食种_9.0.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/自动开火先生_4.7.0.ipa": {
+    "bundle_id": "games.lightheart.mrautofire",
+    "version": "4.7.0",
+    "build": "23611735",
+    "name": "自动开火先生",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/自动开火先生_4.7.0.ipa",
+    "size": 198620003,
+    "modified": "2026-04-21T22:54:31.246+08:00",
+    "file_name": "自动开火先生_4.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/疯狂动物园_4.21.0.ipa": {
+    "bundle_id": "com.featherweightgames.stampede",
+    "version": "4.21.0",
+    "build": "871",
+    "name": "疯狂动物园",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/疯狂动物园_4.21.0.ipa",
+    "size": 370364383,
+    "modified": "2026-04-21T22:56:11.749+08:00",
+    "file_name": "疯狂动物园_4.21.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信官替_8.0.71.ipa": {
+    "bundle_id": "com.tencent.xin.watchapp",
+    "version": "8.0.71",
+    "build": "8.0.71.34",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信官替_8.0.71.ipa",
+    "size": 392829974,
+    "modified": "2026-04-21T22:59:17.235+08:00",
+    "file_name": "微信官替_8.0.71.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置忍者在线_2.550.ipa": {
+    "bundle_id": "com.puzzlemonsters.growninja",
+    "version": "2.550",
+    "build": "2.550",
+    "name": "闲置忍者在线",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置忍者在线_2.550.ipa",
+    "size": 158257799,
+    "modified": "2026-04-21T22:53:35.842+08:00",
+    "file_name": "闲置忍者在线_2.550.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.70.3.ipa": {
+    "bundle_id": "com.gamegos.mobile.cafeland",
+    "version": "2.70.3",
+    "build": "2070003",
+    "name": "咖啡屋",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.70.3.ipa",
+    "size": 195202315,
+    "modified": "2026-04-21T22:54:25.122+08:00",
+    "file_name": "咖啡屋_2.70.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1530.ipa": {
+    "bundle_id": "io.randomco.travel",
+    "version": "2.12.1530",
+    "build": "82082",
+    "name": "旅游小镇",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1530.ipa",
+    "size": 140061310,
+    "modified": "2026-04-21T22:53:15.873+08:00",
+    "file_name": "旅游小镇_2.12.1530.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/点击泰坦2_7.21.2.ipa": {
+    "bundle_id": "com.gamehivecorp.taptitans2",
+    "version": "7.21.2",
+    "build": "7.21.2.0",
+    "name": "点击泰坦2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/点击泰坦2_7.21.2.ipa",
+    "size": 211264426,
+    "modified": "2026-04-21T22:53:13.494+08:00",
+    "file_name": "点击泰坦2_7.21.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.71.ipa": {
+    "bundle_id": "com.tencent.qy.xin.watchapp",
+    "version": "8.0.71",
+    "build": "8.0.71.34",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.71.ipa",
+    "size": 392850465,
+    "modified": "2026-04-19T14:04:23.005+08:00",
+    "file_name": "微信_8.0.71.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.71(1).ipa": {
+    "bundle_id": "com.tencent.wx.watchapp",
+    "version": "8.0.71",
+    "build": "8.0.71.34",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.71(1).ipa",
+    "size": 395640761,
+    "modified": "2026-04-19T14:04:17.368+08:00",
+    "file_name": "微信_8.0.71(1).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.1.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.1.1",
+    "build": "801010776",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.1.ipa",
+    "size": 358813584,
+    "modified": "2026-04-19T11:40:43.68+08:00",
+    "file_name": "冷酷灵魂_8.1.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/铁甲钢拳：冠军_80.80.117.ipa": {
+    "bundle_id": "com.reliancegames.rschampions",
+    "version": "80.80.117",
+    "build": "80.80.117",
+    "name": "铁甲钢拳：冠军",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/铁甲钢拳：冠军_80.80.117.ipa",
+    "size": 667819188,
+    "modified": "2026-04-19T11:39:11.967+08:00",
+    "file_name": "铁甲钢拳：冠军_80.80.117.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.27.0.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "6.27.0",
+    "build": "25071",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.27.0.ipa",
+    "size": 224322461,
+    "modified": "2026-04-19T11:37:34.595+08:00",
+    "file_name": "狙击手3D_6.27.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/爱神突袭者_1.2.73.ipa": {
+    "bundle_id": "com.evilzeppelin.erosraiders",
+    "version": "1.2.73",
+    "build": "1",
+    "name": "爱神突袭者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/爱神突袭者_1.2.73.ipa",
+    "size": 357313769,
+    "modified": "2026-04-16T16:30:38.798+08:00",
+    "file_name": "爱神突袭者_1.2.73.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡扳机2_3.1.2.ipa": {
+    "bundle_id": "com.madfingergames.deadtrigger2",
+    "version": "3.1.2",
+    "build": "176",
+    "name": "死亡扳机2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡扳机2_3.1.2.ipa",
+    "size": 640775374,
+    "modified": "2026-04-19T11:37:27.809+08:00",
+    "file_name": "死亡扳机2_3.1.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.276.300.ipa": {
+    "bundle_id": "com.nexters.titanhunters",
+    "version": "1.276.300",
+    "build": "127603000",
+    "name": "英雄战争",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄战争_1.276.300.ipa",
+    "size": 144511616,
+    "modified": "2026-04-19T11:38:06.595+08:00",
+    "file_name": "英雄战争_1.276.300.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/边狱公司_1.103.0.ipa": {
+    "bundle_id": "com.ProjectMoon.LimbusCompany",
+    "version": "1.103.0",
+    "build": "1",
+    "name": "边狱公司",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/边狱公司_1.103.0.ipa",
+    "size": 579667588,
+    "modified": "2026-04-19T11:35:30.731+08:00",
+    "file_name": "边狱公司_1.103.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/异世界佣兵团养成记_2.6.7.ipa": {
+    "bundle_id": "com.blb.ios.Mercenary",
+    "version": "2.6.7",
+    "build": "0",
+    "name": "异世界佣兵团养成记",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/异世界佣兵团养成记_2.6.7.ipa",
+    "size": 437926495,
+    "modified": "2026-04-16T16:30:34.946+08:00",
+    "file_name": "异世界佣兵团养成记_2.6.7.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/黑洞大作战_2.41.11.ipa": {
+    "bundle_id": "com.nguyenvh.holeio",
+    "version": "2.41.11",
+    "build": "22711",
+    "name": "黑洞大作战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/黑洞大作战_2.41.11.ipa",
+    "size": 448406108,
+    "modified": "2026-04-16T16:30:03.268+08:00",
+    "file_name": "黑洞大作战_2.41.11.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版_0.19.1.0.ipa": {
+    "bundle_id": "com.xiaozhu.pvzhv",
+    "version": "0.19.1.0",
+    "build": "0.19.1.0",
+    "name": "植物大战僵尸杂交版",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版_0.19.1.0.ipa",
+    "size": 399059247,
+    "modified": "2026-04-16T16:29:25.348+08:00",
+    "file_name": "植物大战僵尸杂交版_0.19.1.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/气球塔防6_54.0.ipa": {
+    "bundle_id": "com.netflix.NGP.BloonsTDSix",
+    "version": "54.0",
+    "build": "10563",
+    "name": "气球塔防6",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/气球塔防6_54.0.ipa",
+    "size": 154131917,
+    "modified": "2026-04-16T16:28:20.564+08:00",
+    "file_name": "气球塔防6_54.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/职业棒球9_3.8.9.ipa": {
+    "bundle_id": "us.kr.baseballnine",
+    "version": "3.8.9",
+    "build": "535",
+    "name": "职业棒球9",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/职业棒球9_3.8.9.ipa",
+    "size": 283584729,
+    "modified": "2026-04-16T16:29:06.72+08:00",
+    "file_name": "职业棒球9_3.8.9.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.221.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.221",
+    "build": "26476",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.221.ipa",
+    "size": 174886593,
+    "modified": "2026-04-16T16:27:57.168+08:00",
+    "file_name": "神魔之塔_2026.221.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.172.0.ipa": {
+    "bundle_id": "com.vng.g6.a.zombie",
+    "version": "6.172.0",
+    "build": "906501",
+    "name": "死亡目标",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.172.0.ipa",
+    "size": 307471378,
+    "modified": "2026-04-16T16:26:06.791+08:00",
+    "file_name": "死亡目标_6.172.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/飞机射击1945_15.36.ipa": {
+    "bundle_id": "com.os.airforce",
+    "version": "15.36",
+    "build": "0",
+    "name": "飞机射击1945",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/飞机射击1945_15.36.ipa",
+    "size": 345435390,
+    "modified": "2026-04-16T16:26:31.261+08:00",
+    "file_name": "飞机射击1945_15.36.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0700.ipa": {
+    "bundle_id": "com.playrion.airportmanager",
+    "version": "2.01.0700",
+    "build": "2.01.0700",
+    "name": "机场模拟器",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0700.ipa",
+    "size": 210527445,
+    "modified": "2026-04-16T16:24:56.493+08:00",
+    "file_name": "机场模拟器_2.01.0700.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/部落冲突_18.200.19.ipa": {
+    "bundle_id": "nt.nc.ios",
+    "version": "18.200.19",
+    "build": "18.200.19",
+    "name": "部落冲突",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/部落冲突_18.200.19.ipa",
+    "size": 426592230,
+    "modified": "2026-04-16T16:26:56.861+08:00",
+    "file_name": "部落冲突_18.200.19.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地铁跑酷_3.61.1.ipa": {
+    "bundle_id": "com.kiloo.subwaysurfers",
+    "version": "3.61.1",
+    "build": "90649",
+    "name": "地铁跑酷",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地铁跑酷_3.61.1.ipa",
+    "size": 220867788,
+    "modified": "2026-04-16T16:27:28.961+08:00",
+    "file_name": "地铁跑酷_3.61.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.26.0.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "6.26.0",
+    "build": "24935",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.26.0.ipa",
+    "size": 223732249,
+    "modified": "2026-04-16T16:24:50.884+08:00",
+    "file_name": "狙击手3D_6.26.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/边狱公司_1.102.1.ipa": {
+    "bundle_id": "com.ProjectMoon.LimbusCompany",
+    "version": "1.102.1",
+    "build": "1",
+    "name": "边狱公司",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/边狱公司_1.102.1.ipa",
+    "size": 640867230,
+    "modified": "2026-04-12T11:33:57.575+08:00",
+    "file_name": "边狱公司_1.102.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.9.1.ipa": {
+    "bundle_id": "com.storytaco.p33erolabs",
+    "version": "1.9.1",
+    "build": "0",
+    "name": "零始之门",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.9.1.ipa",
+    "size": 143830062,
+    "modified": "2026-04-12T11:33:01.632+08:00",
+    "file_name": "零始之门_1.9.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_52.1.2.ipa": {
+    "bundle_id": "com.GreenT.HornyVilla",
+    "version": "52.1.2",
+    "build": "0",
+    "name": "魅欲别墅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_52.1.2.ipa",
+    "size": 165708981,
+    "modified": "2026-04-12T11:33:09.146+08:00",
+    "file_name": "魅欲别墅_52.1.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.0.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.1.0",
+    "build": "801000775",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.1.0.ipa",
+    "size": 358793401,
+    "modified": "2026-04-12T10:59:01.452+08:00",
+    "file_name": "冷酷灵魂_8.1.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/贤者同盟_3.10.0.ipa": {
+    "bundle_id": "com.studiosages.sage",
+    "version": "3.10.0",
+    "build": "31000",
+    "name": "贤者同盟",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/贤者同盟_3.10.0.ipa",
+    "size": 127521518,
+    "modified": "2026-04-12T10:57:16.254+08:00",
+    "file_name": "贤者同盟_3.10.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/动物王者_6.12.0.ipa": {
+    "bundle_id": "com.fungames.battleroyale",
+    "version": "6.12.0",
+    "build": "36271",
+    "name": "动物王者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/动物王者_6.12.0.ipa",
+    "size": 205737410,
+    "modified": "2026-04-12T10:58:37.265+08:00",
+    "file_name": "动物王者_6.12.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/刀锋养成_1.73.1.ipa": {
+    "bundle_id": "com.mobirix.mbbi",
+    "version": "1.73.1",
+    "build": "1",
+    "name": "刀锋养成",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/刀锋养成_1.73.1.ipa",
+    "size": 475106835,
+    "modified": "2026-04-12T10:58:37.251+08:00",
+    "file_name": "刀锋养成_1.73.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地球末日：生存之战_1.48.0.ipa": {
+    "bundle_id": "zombie.survival.craft.z",
+    "version": "1.48.0",
+    "build": "904",
+    "name": "地球末日：生存之战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/地球末日：生存之战_1.48.0.ipa",
+    "size": 1034898622,
+    "modified": "2026-04-10T12:17:58.834+08:00",
+    "file_name": "地球末日：生存之战_1.48.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/僵尸街头_1.0.65.ipa": {
+    "bundle_id": "com.builditgames.zombiestreets",
+    "version": "1.0.65",
+    "build": "0",
+    "name": "僵尸街头",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/僵尸街头_1.0.65.ipa",
+    "size": 161186262,
+    "modified": "2026-04-10T12:16:59.846+08:00",
+    "file_name": "僵尸街头_1.0.65.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/银河袭击_71.7.ipa": {
+    "bundle_id": "com.alien.shooter.galaxy.attack",
+    "version": "71.7",
+    "build": "7",
+    "name": "银河袭击",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/银河袭击_71.7.ipa",
+    "size": 280996800,
+    "modified": "2026-04-10T12:17:31.43+08:00",
+    "file_name": "银河袭击_71.7.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/太空射击_1.967.ipa": {
+    "bundle_id": "com.game.space.shooter2",
+    "version": "1.967",
+    "build": "3",
+    "name": "太空射击",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/太空射击_1.967.ipa",
+    "size": 271323075,
+    "modified": "2026-04-10T12:16:13.787+08:00",
+    "file_name": "太空射击_1.967.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/动物王者_6.11.0.ipa": {
+    "bundle_id": "com.fungames.battleroyale",
+    "version": "6.11.0",
+    "build": "36125",
+    "name": "动物王者",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/动物王者_6.11.0.ipa",
+    "size": 205464073,
+    "modified": "2026-04-10T12:16:03.87+08:00",
+    "file_name": "动物王者_6.11.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/刀锋养成_1.73.0.ipa": {
+    "bundle_id": "com.mobirix.mbbi",
+    "version": "1.73.0",
+    "build": "14",
+    "name": "刀锋养成",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/刀锋养成_1.73.0.ipa",
+    "size": 475095740,
+    "modified": "2026-04-10T11:39:32.27+08:00",
+    "file_name": "刀锋养成_1.73.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/钓鱼冲突_1.0.457.ipa": {
+    "bundle_id": "com.tensquaregames.letsfish2",
+    "version": "1.0.457",
+    "build": "5570000",
+    "name": "钓鱼冲突",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/钓鱼冲突_1.0.457.ipa",
+    "size": 160660075,
+    "modified": "2026-04-10T11:39:13.489+08:00",
+    "file_name": "钓鱼冲突_1.0.457.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄猎手_10.3.ipa": {
+    "bundle_id": "com.hotheadgames.ios.survivors",
+    "version": "10.3",
+    "build": "1654464",
+    "name": "英雄猎手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄猎手_10.3.ipa",
+    "size": 185401006,
+    "modified": "2026-04-10T11:38:39.288+08:00",
+    "file_name": "英雄猎手_10.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.220.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.220",
+    "build": "26433",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.220.ipa",
+    "size": 176315942,
+    "modified": "2026-04-08T09:48:21.23+08:00",
+    "file_name": "神魔之塔_2026.220.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.70(qy).ipa": {
+    "bundle_id": "com.tencent.qy.xin.watchapp",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.70(qy).ipa",
+    "size": 388287697,
+    "modified": "2026-04-07T11:04:50.142+08:00",
+    "file_name": "微信_8.0.70(qy).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/全面尸控_1.25.810.ipa": {
+    "bundle_id": "com.kingsgroup.ss",
+    "version": "1.25.810",
+    "build": "3479",
+    "name": "全面尸控",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/全面尸控_1.25.810.ipa",
+    "size": 661906188,
+    "modified": "2026-04-08T09:53:52.362+08:00",
+    "file_name": "全面尸控_1.25.810.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/巨魔多开有推送版微信/微信_8.0.70.ipa": {
+    "bundle_id": "com.tencent.mm.xin.watchapp",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/巨魔多开有推送版微信/微信_8.0.70.ipa",
+    "size": 388287700,
+    "modified": "2026-04-07T11:40:36+08:00",
+    "file_name": "微信_8.0.70.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/虫虫英雄：塔防_1.3.ipa": {
+    "bundle_id": "com.foursakenmedia.bugheroestd",
+    "version": "1.3",
+    "build": "10",
+    "name": "虫虫英雄：塔防",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/虫虫英雄：塔防_1.3.ipa",
+    "size": 1092656082,
+    "modified": "2026-04-08T09:54:48.196+08:00",
+    "file_name": "虫虫英雄：塔防_1.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.171.0.ipa": {
+    "bundle_id": "com.vng.g6.a.zombie",
+    "version": "6.171.0",
+    "build": "906501",
+    "name": "死亡目标",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡目标_6.171.0.ipa",
+    "size": 309460934,
+    "modified": "2026-04-10T11:38:50.172+08:00",
+    "file_name": "死亡目标_6.171.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.70(wx).ipa": {
+    "bundle_id": "com.tencent.wx.watchapp",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.70(wx).ipa",
+    "size": 388287619,
+    "modified": "2026-04-07T11:04:21.119+08:00",
+    "file_name": "微信_8.0.70(wx).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信官替_8.0.70.ipa": {
+    "bundle_id": "com.tencent.xin.watchapp",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信官替_8.0.70.ipa",
+    "size": 388287625,
+    "modified": "2026-04-07T11:04:19.66+08:00",
+    "file_name": "微信官替_8.0.70.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.70.ipa": {
+    "bundle_id": "com.tencent.jisuanqi.watchapp",
+    "version": "8.0.70",
+    "build": "8.0.70.33",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.70.ipa",
+    "size": 389595739,
+    "modified": "2026-04-07T11:04:12.096+08:00",
+    "file_name": "计算器_8.0.70.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的世界_1.26.10@com.mojang.minecraftpe.ipa": {
+    "bundle_id": "com.mojang.minecraftpe",
+    "version": "1.26.10",
+    "build": "1.26.10.04",
+    "name": "我的世界",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的世界_1.26.10@com.mojang.minecraftpe.ipa",
+    "size": 638982993,
+    "modified": "2026-04-02T13:03:14.128+08:00",
+    "file_name": "我的世界_1.26.10@com.mojang.minecraftpe.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.68.2.ipa": {
+    "bundle_id": "com.gamegos.mobile.cafeland",
+    "version": "2.68.2",
+    "build": "2068002",
+    "name": "咖啡屋",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/咖啡屋_2.68.2.ipa",
+    "size": 194880585,
+    "modified": "2026-03-27T18:01:38.397+08:00",
+    "file_name": "咖啡屋_2.68.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/七龙珠：爆裂激战_6.0.0.ipa": {
+    "bundle_id": "jp.co.bandainamcogames.BNGI0221",
+    "version": "6.0.0",
+    "build": "26030320",
+    "name": "七龙珠：爆裂激战",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/七龙珠：爆裂激战_6.0.0.ipa",
+    "size": 1065680049,
+    "modified": "2026-03-27T18:02:59.62+08:00",
+    "file_name": "七龙珠：爆裂激战_6.0.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.4.1@com.playkot.ageofmagic.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.4.1",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.4.1@com.playkot.ageofmagic.ipa",
+    "size": 210898905,
+    "modified": "2026-04-02T13:02:23.201+08:00",
+    "file_name": "魔法时代_3.4.1@com.playkot.ageofmagic.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/瘟疫公司_1.23.0@com.ndemiccreations.plagueinc.ipa": {
+    "bundle_id": "com.ndemiccreations.plagueinc",
+    "version": "1.23.0",
+    "build": "2658",
+    "name": "瘟疫公司",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/瘟疫公司_1.23.0@com.ndemiccreations.plagueinc.ipa",
+    "size": 78803267,
+    "modified": "2026-04-02T13:01:40.123+08:00",
+    "file_name": "瘟疫公司_1.23.0@com.ndemiccreations.plagueinc.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/愤怒的小鸟2_8.0.3.ipa": {
+    "bundle_id": "com.rovio.baba",
+    "version": "8.0.3",
+    "build": "50291875",
+    "name": "愤怒的小鸟2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/愤怒的小鸟2_8.0.3.ipa",
+    "size": 631559396,
+    "modified": "2026-03-27T17:59:30.167+08:00",
+    "file_name": "愤怒的小鸟2_8.0.3.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.4.0.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.4.0",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.4.0.ipa",
+    "size": 210789647,
+    "modified": "2026-03-27T17:57:51.948+08:00",
+    "file_name": "魔法时代_3.4.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡扳机2_3.1.0.ipa": {
+    "bundle_id": "com.madfingergames.deadtrigger2",
+    "version": "3.1.0",
+    "build": "162",
+    "name": "死亡扳机2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/死亡扳机2_3.1.0.ipa",
+    "size": 725251249,
+    "modified": "2026-03-27T18:01:02.575+08:00",
+    "file_name": "死亡扳机2_3.1.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026032.0.888.ipa": {
+    "bundle_id": "com.Melesta.MyCafe",
+    "version": "2026032.0.888",
+    "build": "995",
+    "name": "我的咖啡厅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/我的咖啡厅_2026032.0.888.ipa",
+    "size": 662011259,
+    "modified": "2026-03-27T18:00:54.931+08:00",
+    "file_name": "我的咖啡厅_2026032.0.888.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神庙逃亡2_1.130.1.ipa": {
+    "bundle_id": "com.imangi.templerun2",
+    "version": "1.130.1",
+    "build": "29562835.1455",
+    "name": "神庙逃亡2",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神庙逃亡2_1.130.1.ipa",
+    "size": 146631741,
+    "modified": "2026-03-27T17:57:28.377+08:00",
+    "file_name": "神庙逃亡2_1.130.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0603.ipa": {
+    "bundle_id": "com.playrion.airportmanager",
+    "version": "2.01.0603",
+    "build": "2.01.0603",
+    "name": "机场模拟器",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/机场模拟器_2.01.0603.ipa",
+    "size": 209079000,
+    "modified": "2026-03-27T17:56:29.496+08:00",
+    "file_name": "机场模拟器_2.01.0603.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版v0.17.ipa": {
+    "bundle_id": "com.xiaozhu.pvzhv",
+    "version": "0.17.0.0",
+    "build": "0.17.0.0",
+    "name": "植物大战僵尸杂交版",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸杂交版v0.17.ipa",
+    "size": 362019655,
+    "modified": "2026-03-23T11:28:12.764+08:00",
+    "file_name": "植物大战僵尸杂交版v0.17.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1490.ipa": {
+    "bundle_id": "io.randomco.travel",
+    "version": "2.12.1490",
+    "build": "81264",
+    "name": "旅游小镇",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1490.ipa",
+    "size": 147040258,
+    "modified": "2026-03-27T17:56:29.48+08:00",
+    "file_name": "旅游小镇_2.12.1490.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/光合战队_1.4.20.ipa": {
+    "bundle_id": "com.funconnect.lightteam",
+    "version": "1.4.20",
+    "build": "297",
+    "name": "光合战队",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/光合战队_1.4.20.ipa",
+    "size": 633806682,
+    "modified": "2026-03-23T11:28:18.265+08:00",
+    "file_name": "光合战队_1.4.20.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/无尽地下城_1.1.1.ipa": {
+    "bundle_id": "com.emay.wjdxc",
+    "version": "1.1.1",
+    "build": "3",
+    "name": "无尽地下城",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/无尽地下城_1.1.1.ipa",
+    "size": 374175473,
+    "modified": "2026-03-23T11:28:06.332+08:00",
+    "file_name": "无尽地下城_1.1.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1482.ipa": {
+    "bundle_id": "io.randomco.travel",
+    "version": "2.12.1482",
+    "build": "81244",
+    "name": "旅游小镇",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/旅游小镇_2.12.1482.ipa",
+    "size": 146871275,
+    "modified": "2026-03-23T10:19:36.195+08:00",
+    "file_name": "旅游小镇_2.12.1482.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/职业棒球9_3.8.8.ipa": {
+    "bundle_id": "us.kr.baseballnine",
+    "version": "3.8.8",
+    "build": "532",
+    "name": "职业棒球9",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/职业棒球9_3.8.8.ipa",
+    "size": 284997886,
+    "modified": "2026-03-23T10:19:16.994+08:00",
+    "file_name": "职业棒球9_3.8.8.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.8.0.ipa": {
+    "bundle_id": "com.storytaco.p33client",
+    "version": "1.8.0",
+    "build": "0",
+    "name": "零始之门",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/零始之门_1.8.0.ipa",
+    "size": 144060268,
+    "modified": "2026-03-23T10:18:08.129+08:00",
+    "file_name": "零始之门_1.8.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/饥饿鲨世界_7.6.6.ipa": {
+    "bundle_id": "com.ubisoft.hungrysharkworld",
+    "version": "7.6.6",
+    "build": "7.6.6",
+    "name": "饥饿鲨世界",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/饥饿鲨世界_7.6.6.ipa",
+    "size": 207048933,
+    "modified": "2026-03-23T10:18:20.387+08:00",
+    "file_name": "饥饿鲨世界_7.6.6.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.211.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.211",
+    "build": "26341",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.211.ipa",
+    "size": 175695140,
+    "modified": "2026-03-23T10:17:37.947+08:00",
+    "file_name": "神魔之塔_2026.211.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/子弹力量_1.111.1.ipa": {
+    "bundle_id": "com.blayzegames.iosfps",
+    "version": "1.111.1",
+    "build": "1156",
+    "name": "子弹力量",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/子弹力量_1.111.1.ipa",
+    "size": 753614206,
+    "modified": "2026-03-17T12:26:26.689+08:00",
+    "file_name": "子弹力量_1.111.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_50.9.1.ipa": {
+    "bundle_id": "com.GreenT.HornyVilla",
+    "version": "50.9.1",
+    "build": "0",
+    "name": "魅欲别墅",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魅欲别墅_50.9.1.ipa",
+    "size": 134127351,
+    "modified": "2026-03-17T12:26:25.306+08:00",
+    "file_name": "魅欲别墅_50.9.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/孤胆车神：维加斯_9.4.0.ipa": {
+    "bundle_id": "com.gameloft.gangstar4",
+    "version": "9.4.0",
+    "build": "9.4.26",
+    "name": "孤胆车神：维加斯",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/孤胆车神：维加斯_9.4.0.ipa",
+    "size": 2543934248,
+    "modified": "2026-03-17T12:26:23.68+08:00",
+    "file_name": "孤胆车神：维加斯_9.4.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/纪念碑谷3_1.5.20451.ipa": {
+    "bundle_id": "com.ustwogames.mv3",
+    "version": "1.5.20451",
+    "build": "1.5.20451",
+    "name": "纪念碑谷3",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/纪念碑谷3_1.5.20451.ipa",
+    "size": 485864676,
+    "modified": "2026-03-17T12:20:49.99+08:00",
+    "file_name": "纪念碑谷3_1.5.20451.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.3.2.ipa": {
+    "bundle_id": "com.playkot.ageofmagic",
+    "version": "3.3.2",
+    "build": "0",
+    "name": "魔法时代",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/魔法时代_3.3.2.ipa",
+    "size": 243524141,
+    "modified": "2026-03-17T12:22:36.862+08:00",
+    "file_name": "魔法时代_3.3.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.0.5.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.0.5",
+    "build": "800050768",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/冷酷灵魂_8.0.5.ipa",
+    "size": 350263827,
+    "modified": "2026-03-17T12:14:22.104+08:00",
+    "file_name": "冷酷灵魂_8.0.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/杀手：狙击_1.21.10.ipa": {
+    "bundle_id": "com.squareenixmontreal.hitmansniper",
+    "version": "1.21.10",
+    "build": "141",
+    "name": "杀手：狙击",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/杀手：狙击_1.21.10.ipa",
+    "size": 650487550,
+    "modified": "2026-03-17T12:16:13.718+08:00",
+    "file_name": "杀手：狙击_1.21.10.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.21.1.ipa": {
+    "bundle_id": "com.fungames.sniper3d",
+    "version": "6.21.1",
+    "build": "24509",
+    "name": "狙击手3D",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/狙击手3D_6.21.1.ipa",
+    "size": 216071313,
+    "modified": "2026-03-17T12:12:51.887+08:00",
+    "file_name": "狙击手3D_6.21.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸_3.15.0.ipa": {
+    "bundle_id": "com.ea.pvzfree.bv",
+    "version": "3.15.0",
+    "build": "3150",
+    "name": "植物大战僵尸",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/植物大战僵尸_3.15.0.ipa",
+    "size": 126863753,
+    "modified": "2026-03-17T12:11:41.948+08:00",
+    "file_name": "植物大战僵尸_3.15.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.210.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.210",
+    "build": "26299",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/神魔之塔_2026.210.ipa",
+    "size": 175676855,
+    "modified": "2026-03-17T12:11:05.956+08:00",
+    "file_name": "神魔之塔_2026.210.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.67wx.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.67",
+    "build": "8.0.67.35",
+    "name": "微信",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.67wx.ipa",
+    "size": 375124595,
+    "modified": "2026-03-17T12:06:04.302+08:00",
+    "file_name": "微信_8.0.67wx.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/泰拉瑞亚_4.5.0.ipa": {
+    "bundle_id": "com.505games.terraria",
+    "version": "4.5.0",
+    "build": "101483",
+    "name": "泰拉瑞亚",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/泰拉瑞亚_4.5.0.ipa",
+    "size": 193776549,
+    "modified": "2026-03-11T12:18:56.957+08:00",
+    "file_name": "泰拉瑞亚_4.5.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.67.ipa": {
+    "bundle_id": "com.tencent.jisuanqi",
+    "version": "8.0.67",
+    "build": "8.0.67.35",
+    "name": "计算器",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/计算器_8.0.67.ipa",
+    "size": 376450068,
+    "modified": "2026-03-17T12:08:12.434+08:00",
+    "file_name": "计算器_8.0.67.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/无尽冬日_1.12.9@com.gof.china.ipa": {
+    "bundle_id": "com.gof.china",
+    "version": "1.12.9",
+    "build": "116",
+    "name": "无尽冬日",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/无尽冬日_1.12.9@com.gof.china.ipa",
+    "size": 766240655,
+    "modified": "2026-03-17T11:48:49.413+08:00",
+    "file_name": "无尽冬日_1.12.9@com.gof.china.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置银行大亨_1.83.0(1).ipa": {
+    "bundle_id": "com.luckyskeletonstudios.idlebanktycoon",
+    "version": "1.83.0",
+    "build": "23762",
+    "name": "闲置银行大亨",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/闲置银行大亨_1.83.0(1).ipa",
+    "size": 187457840,
+    "modified": "2026-03-11T12:19:05.603+08:00",
+    "file_name": "闲置银行大亨_1.83.0(1).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄猎手_10.2.ipa": {
+    "bundle_id": "com.hotheadgames.ios.survivors",
+    "version": "10.2",
+    "build": "1653732",
+    "name": "英雄猎手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/3/英雄猎手_10.2.ipa",
+    "size": 184714175,
+    "modified": "2026-03-11T12:18:40.322+08:00",
+    "file_name": "英雄猎手_10.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.67_加好友不封.ipa": {
+    "bundle_id": "com.tencent.qy.xin",
+    "version": "8.0.67",
+    "build": "8.0.67.35",
+    "name": "微信",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.67_加好友不封.ipa",
+    "size": 375124603,
+    "modified": "2026-03-09T22:38:37.069+08:00",
+    "file_name": "微信_8.0.67_加好友不封.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.69_多合一官替.ipa": {
+    "bundle_id": "com.tencent.xin",
+    "version": "8.0.69",
+    "build": "8.0.69.33",
+    "name": "微信",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.69_多合一官替.ipa",
+    "size": 429533043,
+    "modified": "2026-03-04T12:00:44.939+08:00",
+    "file_name": "微信_8.0.69_多合一官替.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信TF(8.0.69)_纯净砸壳_20260201_114626.ipa": {
+    "bundle_id": "com.tencent.xin.watchapp",
+    "version": "8.0.69",
+    "build": "8.0.69.16",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信TF(8.0.69)_纯净砸壳_20260201_114626.ipa",
+    "size": 333461501,
+    "modified": "2026-02-01T11:46:26.591+08:00",
+    "file_name": "微信TF(8.0.69)_纯净砸壳_20260201_114626.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信TF(8.0.69)_纯净砸壳.ipa": {
+    "bundle_id": "com.tencent.xin.watchapp",
+    "version": "8.0.69",
+    "build": "8.0.69.16",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信TF(8.0.69)_纯净砸壳.ipa",
+    "size": 333461501,
+    "modified": "2026-02-01T11:46:17.272+08:00",
+    "file_name": "微信TF(8.0.69)_纯净砸壳.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_1.0.ipa": {
+    "bundle_id": "com.unicorns.hy",
+    "version": "1.0",
+    "build": "1",
+    "name": "微信",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_1.0.ipa",
+    "size": 360231359,
+    "modified": "2026-01-15T16:15:09.501+08:00",
+    "file_name": "微信_1.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/神魔之塔_2026.100.ipa": {
+    "bundle_id": "com.madhead.tos.zh",
+    "version": "2026.100",
+    "build": "25813",
+    "name": "神魔之塔",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/神魔之塔_2026.100.ipa",
+    "size": 174098573,
+    "modified": "2026-01-13T14:33:57.968+08:00",
+    "file_name": "神魔之塔_2026.100.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.62_20260113_141309.ipa": {
+    "bundle_id": "com.tencent.wx1",
+    "version": "8.0.62",
+    "build": "8.0.62.38",
+    "name": "微信",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.62_20260113_141309.ipa",
+    "size": 418010426,
+    "modified": "2026-01-13T14:14:24.344+08:00",
+    "file_name": "微信_8.0.62_20260113_141309.ipa"
   }
 }
