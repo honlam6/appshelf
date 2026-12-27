@@ -29278,5 +29278,55 @@
     "size": 1892814138,
     "modified": "2026-12-27T14:27:04.464+08:00",
     "file_name": "逃跑吧!少年_8.44.0_全功能_角色穿墙视野扩大.ipa"
+  },
+  "/苹果应用 - Appstore apps/番茄小说_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa": {
+    "bundle_id": "com.dragon.read",
+    "version": "7.5.1",
+    "build": "7.5.1.32",
+    "name": "番茄小说",
+    "path": "/苹果应用 - Appstore apps/番茄小说_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa",
+    "size": 343470385,
+    "modified": "2026-12-27T14:27:03.671+08:00",
+    "file_name": "番茄小说_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Angry Birds 2 _26.8.1@com.rovio.baba.ipa": {
+    "bundle_id": "com.rovio.baba",
+    "version": "26.8.1",
+    "build": "50411670",
+    "name": "Angry Birds 2 ",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Angry Birds 2 _26.8.1@com.rovio.baba.ipa",
+    "size": 697774727,
+    "modified": "2026-12-27T22:51:34.66+08:00",
+    "file_name": "Angry Birds 2 _26.8.1@com.rovio.baba.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Angry Birds 2 _26.8.1@com.rovio.baba_20261227_225720.ipa": {
+    "bundle_id": "com.rovio.baba",
+    "version": "26.8.1",
+    "build": "50411670",
+    "name": "Angry Birds 2 ",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Angry Birds 2 _26.8.1@com.rovio.baba_20261227_225720.ipa",
+    "size": 697774727,
+    "modified": "2026-12-27T22:57:20.25+08:00",
+    "file_name": "Angry Birds 2 _26.8.1@com.rovio.baba_20261227_225720.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Sniper Battle_1.05.04@com.hypgames.sniperbattle.ipa": {
+    "bundle_id": "com.hypgames.sniperbattle",
+    "version": "1.05.04",
+    "build": "778893",
+    "name": "Sniper Battle",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Sniper Battle_1.05.04@com.hypgames.sniperbattle.ipa",
+    "size": 193899443,
+    "modified": "2026-12-27T22:54:01.798+08:00",
+    "file_name": "Sniper Battle_1.05.04@com.hypgames.sniperbattle.ipa"
+  },
+  "/苹果应用 - Appstore apps/红果短剧_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa": {
+    "bundle_id": "com.phoenix.video",
+    "version": "7.5.1",
+    "build": "7.5.1.33",
+    "name": "红果短剧",
+    "path": "/苹果应用 - Appstore apps/红果短剧_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa",
+    "size": 359380203,
+    "modified": "2026-12-27T14:27:03.736+08:00",
+    "file_name": "红果短剧_7.5.1_解锁会员_提示不安全是设备原因，可使用正常一段时间再用.ipa"
   }
 }
