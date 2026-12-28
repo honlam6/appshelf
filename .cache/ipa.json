@@ -30758,5 +30758,25 @@
     "size": 418010426,
     "modified": "2026-01-13T14:14:24.344+08:00",
     "file_name": "微信_8.0.62_20260113_141309.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/应该是一个更好的版本Operator5GA_1.4.0_b14_unsigned(1).ipa": {
+    "bundle_id": "com.cbn5g.helper.orbitb7636514",
+    "version": "1.4.0",
+    "build": "14",
+    "name": "运营商5GA助手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/应该是一个更好的版本Operator5GA_1.4.0_b14_unsigned(1).ipa",
+    "size": 531173,
+    "modified": "2026-12-28T09:35:01.691+08:00",
+    "file_name": "应该是一个更好的版本Operator5GA_1.4.0_b14_unsigned(1).ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/红果短剧_7.5.1@com.phoenix.video.ipa": {
+    "bundle_id": "com.phoenix.video",
+    "version": "7.5.1",
+    "build": "7.5.1.33",
+    "name": "红果短剧",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/红果短剧_7.5.1@com.phoenix.video.ipa",
+    "size": 378880329,
+    "modified": "2026-12-28T09:47:14.791+08:00",
+    "file_name": "红果短剧_7.5.1@com.phoenix.video.ipa"
   }
 }
