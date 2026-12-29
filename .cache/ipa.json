@@ -34178,5 +34178,15 @@
     "size": 10494332,
     "modified": "2026-12-28T23:30:03+08:00",
     "file_name": "3uFPSync-iOS-1.0.8-iOS宝藏.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Andarium_1.4@com.imxieyi.andarium.ipa": {
+    "bundle_id": "com.imxieyi.andarium",
+    "version": "1.4",
+    "build": "27",
+    "name": "Andarium",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Andarium_1.4@com.imxieyi.andarium.ipa",
+    "size": 1313108743,
+    "modified": "2026-12-29T09:05:50.355+08:00",
+    "file_name": "Andarium_1.4@com.imxieyi.andarium.ipa"
   }
 }
