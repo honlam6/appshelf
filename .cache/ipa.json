@@ -34188,5 +34188,135 @@
     "size": 1313108743,
     "modified": "2026-12-29T09:05:50.355+08:00",
     "file_name": "Andarium_1.4@com.imxieyi.andarium.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/弹壳特攻队_5.5.1.ipa": {
+    "bundle_id": "com.dxx.firenow",
+    "version": "5.5.1",
+    "build": "1",
+    "name": "弹壳特攻队",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/弹壳特攻队_5.5.1.ipa",
+    "size": 826858481,
+    "modified": "2026-12-29T23:37:24.036+08:00",
+    "file_name": "弹壳特攻队_5.5.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/自动枪英雄_1.15.11@com.nitrogames.autoblaster.ipa": {
+    "bundle_id": "com.nitrogames.autoblaster",
+    "version": "1.15.11",
+    "build": "251100",
+    "name": "自动枪英雄",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/自动枪英雄_1.15.11@com.nitrogames.autoblaster.ipa",
+    "size": 248138491,
+    "modified": "2026-12-29T21:51:01.737+08:00",
+    "file_name": "自动枪英雄_1.15.11@com.nitrogames.autoblaster.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.78_20261229_231239.ipa": {
+    "bundle_id": "com.tencent.wx.watchapp",
+    "version": "8.0.78",
+    "build": "8.0.78.34",
+    "name": "WeChat",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/微信ipa/微信_8.0.78_20261229_231239.ipa",
+    "size": 408913396,
+    "modified": "2026-12-29T23:14:13.566+08:00",
+    "file_name": "微信_8.0.78_20261229_231239.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/模拟城市_1.85.1.ipa": {
+    "bundle_id": "com.ea.simcitymobile.bv",
+    "version": "1.85.1",
+    "build": "1.85.1.16842808",
+    "name": "模拟城市",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/模拟城市_1.85.1.ipa",
+    "size": 286070693,
+    "modified": "2026-12-29T23:34:27.756+08:00",
+    "file_name": "模拟城市_1.85.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/猎人起源_2.0.16.ipa": {
+    "bundle_id": "com.hunters.legacy",
+    "version": "2.0.16",
+    "build": "454",
+    "name": "猎人起源",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/猎人起源_2.0.16.ipa",
+    "size": 193653114,
+    "modified": "2026-12-29T23:33:13.384+08:00",
+    "file_name": "猎人起源_2.0.16.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/冷酷灵魂_8.8.2@fantasy.survival.game.rpg.ipa": {
+    "bundle_id": "fantasy.survival.game.rpg",
+    "version": "8.8.2",
+    "build": "808020826",
+    "name": "冷酷灵魂",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/冷酷灵魂_8.8.2@fantasy.survival.game.rpg.ipa",
+    "size": 425285800,
+    "modified": "2026-12-29T21:55:44.458+08:00",
+    "file_name": "冷酷灵魂_8.8.2@fantasy.survival.game.rpg.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/战术射击_2.20.10.ipa": {
+    "bundle_id": "com.panzerdog.tacticool",
+    "version": "2.20.10",
+    "build": "50070000",
+    "name": "战术射击",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/战术射击_2.20.10.ipa",
+    "size": 1109477079,
+    "modified": "2026-12-29T23:37:33.986+08:00",
+    "file_name": "战术射击_2.20.10.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Subway Surfh2597.ipa": {
+    "bundle_id": "com.kiloo.subwaysurfers",
+    "version": "3.72.10",
+    "build": "98540",
+    "name": "Subway Surf",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/Subway Surfh2597.ipa",
+    "size": 248210960,
+    "modified": "2026-12-29T21:58:22.384+08:00",
+    "file_name": "Subway Surfh2597.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/现代战舰_0.112.0.ipa": {
+    "bundle_id": "com.Shooter.ModernWarships",
+    "version": "0.112.0",
+    "build": "11200",
+    "name": "现代战舰",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/现代战舰_0.112.0.ipa",
+    "size": 2867499641,
+    "modified": "2026-12-29T23:41:01.301+08:00",
+    "file_name": "现代战舰_0.112.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/英雄快乐闪_1.8.1.606.ipa": {
+    "bundle_id": "com.ahyqnet.yxmys",
+    "version": "1.8.1.606",
+    "build": "1.8.1.606",
+    "name": "英雄快乐闪",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/英雄快乐闪_1.8.1.606.ipa",
+    "size": 3169964858,
+    "modified": "2026-12-29T23:39:09.471+08:00",
+    "file_name": "英雄快乐闪_1.8.1.606.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/【推荐】Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa": {
+    "bundle_id": "com.cbn5g.helper.orbitb7636514",
+    "version": "1.4.5",
+    "build": "18",
+    "name": "运营商5GA助手",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/【推荐】Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa",
+    "size": 1126245,
+    "modified": "2026-12-29T19:57:21.538+08:00",
+    "file_name": "【推荐】Operator5GA_1.4.5_b18_sdk26.5_unsigned.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet_0.4.0.ipa": {
+    "bundle_id": "com.huami.facet",
+    "version": "0.4.0",
+    "build": "2",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet_0.4.0.ipa",
+    "size": 3953348,
+    "modified": "2026-12-29T20:00:48.024+08:00",
+    "file_name": "Facet_0.4.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.4.0-1.ipa": {
+    "bundle_id": "com.huami.facet",
+    "version": "0.4.0",
+    "build": "2",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet【系统工具】/Facet_0.4.0-1.ipa",
+    "size": 3953348,
+    "modified": "2026-12-29T20:02:09.954+08:00",
+    "file_name": "Facet_0.4.0-1.ipa"
   }
 }
