@@ -7,13 +7,83 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
+    "nt.nc.ios",
+    "com.mojang.minecraftpe",
     "com.Shooter.ModernWarships",
     "com.ahyqnet.yxmys",
-    "com.panzerdog.tacticool",
-    "com.dxx.firenow",
-    "com.hunters.legacy"
+    "com.panzerdog.tacticool"
   ],
   "apps": [
+    {
+      "name": "部落冲突",
+      "bundleIdentifier": "nt.nc.ios",
+      "developerName": "App Shelf",
+      "subtitle": "部落冲突_19.32.21.ipa",
+      "localizedDescription": "部落冲突_19.32.21.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/nt.nc.ios.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "19.32.21",
+          "buildVersion": "19.32.21",
+          "date": "2026-12-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F6%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81_19.32.21.ipa",
+          "size": 576221483,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "18.647.5",
+          "buildVersion": "18.600.7",
+          "date": "2026-11-21",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81_18.647.5.ipa",
+          "size": 568472774,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "我的世界",
+      "bundleIdentifier": "com.mojang.minecraftpe",
+      "developerName": "App Shelf",
+      "subtitle": "我的世界_1.26.71.ipa",
+      "localizedDescription": "我的世界_1.26.71.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.mojang.minecraftpe.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "1.26.71",
+          "buildVersion": "1.26.71.01",
+          "date": "2026-12-30",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F6%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.71.ipa",
+          "size": 727534259,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.26.70",
+          "buildVersion": "1.26.70.03",
+          "date": "2026-12-15",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.70.ipa",
+          "size": 727619672,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.26.52",
+          "buildVersion": "1.26.52.03",
+          "date": "2026-10-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.52.ipa",
+          "size": 717555006,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.26.33",
+          "buildVersion": "1.26.33.01",
+          "date": "2026-07-15",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.33.ipa",
+          "size": 714106914,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "现代战舰",
       "bundleIdentifier": "com.Shooter.ModernWarships",
@@ -3973,41 +4043,6 @@
           "date": "2026-07-22",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E7%BD%97%E9%A9%AC%E4%B8%8E%E5%BE%81%E6%9C%8D_1187.ipa",
           "size": 498443980,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "我的世界",
-      "bundleIdentifier": "com.mojang.minecraftpe",
-      "developerName": "App Shelf",
-      "subtitle": "我的世界_1.26.70.ipa",
-      "localizedDescription": "我的世界_1.26.70.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.mojang.minecraftpe.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.26.70",
-          "buildVersion": "1.26.70.03",
-          "date": "2026-12-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.70.ipa",
-          "size": 727619672,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.26.52",
-          "buildVersion": "1.26.52.03",
-          "date": "2026-10-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.52.ipa",
-          "size": 717555006,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.26.33",
-          "buildVersion": "1.26.33.01",
-          "date": "2026-07-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C_1.26.33.ipa",
-          "size": 714106914,
           "minOSVersion": "14.0"
         }
       ]
@@ -10329,121 +10364,75 @@
     },
     {
       "name": "WeChat",
-      "bundleIdentifier": "com.tencent.wx.watchapp",
+      "bundleIdentifier": "com.tencent.xin.watchapp",
       "developerName": "App Shelf",
-      "subtitle": "微信Vx _8.0.81.ipa",
-      "localizedDescription": "微信Vx _8.0.81.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.wx.watchapp.png",
+      "subtitle": "微信_8.0.81(管替).ipa",
+      "localizedDescription": "微信_8.0.81(管替).ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.xin.watchapp.png",
       "tintColor": "#6385ef",
       "versions": [
         {
           "version": "8.0.81",
           "buildVersion": "8.0.81.35",
           "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1Vx%20_8.0.81.ipa",
-          "size": 492220163,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.81%28%E7%AE%A1%E6%9B%BF%29.ipa",
+          "size": 492220310,
           "minOSVersion": "14.0"
         },
         {
-          "version": "8.0.78",
-          "buildVersion": "8.0.78.34",
-          "date": "2026-12-29",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78_20261229_231239.ipa",
-          "size": 408913396,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.78",
-          "buildVersion": "8.0.78.34",
-          "date": "2026-09-19",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_wx8.0.78.ipa",
-          "size": 425311618,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.78",
-          "buildVersion": "8.0.78.34",
-          "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78wx.ipa",
-          "size": 425383146,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.75",
-          "buildVersion": "8.0.75.33",
-          "date": "2026-07-27",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.75%28wx%29.ipa",
-          "size": 392538076,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "tv",
-      "bundleIdentifier": "rog.v200ddbot.tv",
-      "developerName": "App Shelf",
-      "subtitle": "Selene-iOS-unsigned.ipa",
-      "localizedDescription": "Selene-iOS-unsigned.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/rog.v200ddbot.tv.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "4.0.4",
-          "buildVersion": "2168",
-          "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2FV200%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FSelene-iOS-unsigned.ipa",
-          "size": 19397616,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "4.0.4",
-          "buildVersion": "2168",
-          "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FSelene-iOS-unsigned.ipa",
-          "size": 19397616,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "WeChat",
-      "bundleIdentifier": "com.tencent.jisuan.watchapp",
-      "developerName": "App Shelf",
-      "subtitle": "计算器_8.0.81.ipa",
-      "localizedDescription": "计算器_8.0.81.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.jisuan.watchapp.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "8.0.81",
-          "buildVersion": "8.0.81.35",
-          "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.81.ipa",
-          "size": 493547131,
+          "version": "8.0.80",
+          "buildVersion": "8.0.80.34",
+          "date": "2026-10-24",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.80%2F%E5%BE%AE%E4%BF%A1_8.0.80%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89.ipa",
+          "size": 422203801,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.78",
           "buildVersion": "8.0.78.34",
           "date": "2026-09-19",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.78.ipa",
-          "size": 426636480,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78.ipa",
+          "size": 425311612,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.78",
           "buildVersion": "8.0.78.34",
           "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1%E8%AE%A1%E7%AE%97_8.0.78.ipa",
-          "size": 426707861,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78%28%E5%AE%98%E6%9B%BF2%29.ipa",
+          "size": 425383148,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.78",
+          "buildVersion": "8.0.78.34",
+          "date": "2026-09-08",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.78%2F%E5%BE%AE%E4%BF%A1%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89_8.0.78_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS15%E7%B3%BB%E7%BB%9F.ipa",
+          "size": 391130400,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.76",
+          "buildVersion": "8.0.76.36",
+          "date": "2026-08-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.76%2F%E5%BE%AE%E4%BF%A1_8.0.76%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS15%E7%B3%BB%E7%BB%9F.ipa",
+          "size": 379491904,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.75",
           "buildVersion": "8.0.75.33",
           "date": "2026-07-27",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.75.ipa",
-          "size": 393863004,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_%E5%AE%98%E6%9B%BF8.0.75.ipa",
+          "size": 392538475,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.75",
+          "buildVersion": "8.0.75.33",
+          "date": "2026-07-22",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
+          "size": 363808518,
           "minOSVersion": "14.0"
         }
       ]
@@ -10452,8 +10441,8 @@
       "name": "WeChat",
       "bundleIdentifier": "com.tencent.qy.xin.watchapp",
       "developerName": "App Shelf",
-      "subtitle": "微信纯净_8.0.81.ipa",
-      "localizedDescription": "微信纯净_8.0.81.ipa",
+      "subtitle": "微信_8.0.81qy.ipa",
+      "localizedDescription": "微信_8.0.81qy.ipa",
       "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.qy.xin.watchapp.png",
       "tintColor": "#6385ef",
       "versions": [
@@ -10461,16 +10450,16 @@
           "version": "8.0.81",
           "buildVersion": "8.0.81.35",
           "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1%E7%BA%AF%E5%87%80_8.0.81.ipa",
-          "size": 450992933,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.81qy.ipa",
+          "size": 492220327,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.81",
           "buildVersion": "8.0.81.35",
           "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.81qy.ipa",
-          "size": 492220327,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1%E7%BA%AF%E5%87%80_8.0.81.ipa",
+          "size": 450992933,
           "minOSVersion": "14.0"
         },
         {
@@ -10541,75 +10530,121 @@
     },
     {
       "name": "WeChat",
-      "bundleIdentifier": "com.tencent.xin.watchapp",
+      "bundleIdentifier": "com.tencent.wx.watchapp",
       "developerName": "App Shelf",
-      "subtitle": "微信_8.0.81(管替).ipa",
-      "localizedDescription": "微信_8.0.81(管替).ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.xin.watchapp.png",
+      "subtitle": "微信Vx _8.0.81.ipa",
+      "localizedDescription": "微信Vx _8.0.81.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.wx.watchapp.png",
       "tintColor": "#6385ef",
       "versions": [
         {
           "version": "8.0.81",
           "buildVersion": "8.0.81.35",
           "date": "2026-12-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.81%28%E7%AE%A1%E6%9B%BF%29.ipa",
-          "size": 492220310,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1Vx%20_8.0.81.ipa",
+          "size": 492220163,
           "minOSVersion": "14.0"
         },
         {
-          "version": "8.0.80",
-          "buildVersion": "8.0.80.34",
-          "date": "2026-10-24",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.80%2F%E5%BE%AE%E4%BF%A1_8.0.80%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89.ipa",
-          "size": 422203801,
+          "version": "8.0.78",
+          "buildVersion": "8.0.78.34",
+          "date": "2026-12-29",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78_20261229_231239.ipa",
+          "size": 408913396,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.78",
           "buildVersion": "8.0.78.34",
           "date": "2026-09-19",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78.ipa",
-          "size": 425311612,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_wx8.0.78.ipa",
+          "size": 425311618,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.78",
           "buildVersion": "8.0.78.34",
           "date": "2026-09-15",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78%28%E5%AE%98%E6%9B%BF2%29.ipa",
-          "size": 425383148,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.78",
-          "buildVersion": "8.0.78.34",
-          "date": "2026-09-08",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.78%2F%E5%BE%AE%E4%BF%A1%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89_8.0.78_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS15%E7%B3%BB%E7%BB%9F.ipa",
-          "size": 391130400,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "8.0.76",
-          "buildVersion": "8.0.76.36",
-          "date": "2026-08-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.76%2F%E5%BE%AE%E4%BF%A1_8.0.76%EF%BC%88%E7%BA%AF%E5%87%80%E7%89%88%EF%BC%89_%E6%9C%80%E4%BD%8E%E6%94%AF%E6%8C%81iOS15%E7%B3%BB%E7%BB%9F.ipa",
-          "size": 379491904,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.78wx.ipa",
+          "size": 425383146,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.75",
           "buildVersion": "8.0.75.33",
           "date": "2026-07-27",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_%E5%AE%98%E6%9B%BF8.0.75.ipa",
-          "size": 392538475,
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1_8.0.75%28wx%29.ipa",
+          "size": 392538076,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "WeChat",
+      "bundleIdentifier": "com.tencent.jisuan.watchapp",
+      "developerName": "App Shelf",
+      "subtitle": "计算器_8.0.81.ipa",
+      "localizedDescription": "计算器_8.0.81.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.tencent.jisuan.watchapp.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "8.0.81",
+          "buildVersion": "8.0.81.35",
+          "date": "2026-12-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.81.ipa",
+          "size": 493547131,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.78",
+          "buildVersion": "8.0.78.34",
+          "date": "2026-09-19",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.78.ipa",
+          "size": 426636480,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "8.0.78",
+          "buildVersion": "8.0.78.34",
+          "date": "2026-09-15",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E5%BE%AE%E4%BF%A1%E8%AE%A1%E7%AE%97_8.0.78.ipa",
+          "size": 426707861,
           "minOSVersion": "14.0"
         },
         {
           "version": "8.0.75",
           "buildVersion": "8.0.75.33",
-          "date": "2026-07-22",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%BE%AE%E4%BF%A1%E5%A4%9A%E5%BC%80%20-%20WeChat%20multi-open%2F8.0.75%2F%E5%BE%AE%E4%BF%A1_8.0.75_%E7%BA%AF%E5%87%80%E7%89%88.ipa",
-          "size": 363808518,
+          "date": "2026-07-27",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E5%BE%AE%E4%BF%A1ipa%2F%E8%AE%A1%E7%AE%97%E5%99%A8_8.0.75.ipa",
+          "size": 393863004,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "tv",
+      "bundleIdentifier": "rog.v200ddbot.tv",
+      "developerName": "App Shelf",
+      "subtitle": "Selene-iOS-unsigned.ipa",
+      "localizedDescription": "Selene-iOS-unsigned.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/rog.v200ddbot.tv.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "4.0.4",
+          "buildVersion": "2168",
+          "date": "2026-12-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2FV200%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FSelene-iOS-unsigned.ipa",
+          "size": 19397616,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "4.0.4",
+          "buildVersion": "2168",
+          "date": "2026-12-06",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E5%B0%8F%E7%86%8A%E7%BD%91%E7%9B%98%2Fiphone%2Fipa%E8%BD%AF%E4%BB%B6%2FSelene-iOS-unsigned.ipa",
+          "size": 19397616,
           "minOSVersion": "14.0"
         }
       ]
@@ -11197,14 +11232,6 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%A4%AA%E7%A9%BA%E5%B0%84%E5%87%BB_2.003.ipa",
           "size": 278682855,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.995",
-          "buildVersion": "1",
-          "date": "2026-07-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%A4%AA%E7%A9%BA%E5%B0%84%E5%87%BB_1.995.ipa",
-          "size": 285118573,
-          "minOSVersion": "14.0"
         }
       ]
     },
@@ -11582,25 +11609,6 @@
           "date": "2026-07-15",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E9%A5%A5%E9%A5%BF%E9%B2%A8%E4%B8%96%E7%95%8C_8.0.2.ipa",
           "size": 207010631,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "部落冲突",
-      "bundleIdentifier": "nt.nc.ios",
-      "developerName": "App Shelf",
-      "subtitle": "部落冲突_18.647.5.ipa",
-      "localizedDescription": "部落冲突_18.647.5.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/nt.nc.ios.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "18.647.5",
-          "buildVersion": "18.600.7",
-          "date": "2026-11-21",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F5%2F%E9%83%A8%E8%90%BD%E5%86%B2%E7%AA%81_18.647.5.ipa",
-          "size": 568472774,
           "minOSVersion": "14.0"
         }
       ]
@@ -15861,25 +15869,6 @@
           "date": "2026-07-06",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%AC%A2%E4%B9%90%E6%96%97%E5%9C%B0%E4%B8%BB_7.8.ipa",
           "size": 122887166,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "悬疑庄园",
-      "bundleIdentifier": "com.playrix.mystery-matters",
-      "developerName": "App Shelf",
-      "subtitle": "悬疑庄园_3.9.1.ipa",
-      "localizedDescription": "悬疑庄园_3.9.1.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.playrix.mystery-matters.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "3.9.1",
-          "buildVersion": "3.9.1",
-          "date": "2026-07-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E6%82%AC%E7%96%91%E5%BA%84%E5%9B%AD_3.9.1.ipa",
-          "size": 207354056,
           "minOSVersion": "14.0"
         }
       ]

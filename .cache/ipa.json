@@ -34318,5 +34318,25 @@
     "size": 3953348,
     "modified": "2026-12-29T20:02:09.954+08:00",
     "file_name": "Facet_0.4.0-1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/我的世界_1.26.71.ipa": {
+    "bundle_id": "com.mojang.minecraftpe",
+    "version": "1.26.71",
+    "build": "1.26.71.01",
+    "name": "我的世界",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/我的世界_1.26.71.ipa",
+    "size": 727534259,
+    "modified": "2026-12-30T12:05:23.367+08:00",
+    "file_name": "我的世界_1.26.71.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/部落冲突_19.32.21.ipa": {
+    "bundle_id": "nt.nc.ios",
+    "version": "19.32.21",
+    "build": "19.32.21",
+    "name": "部落冲突",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/部落冲突_19.32.21.ipa",
+    "size": 576221483,
+    "modified": "2026-12-30T12:05:26.61+08:00",
+    "file_name": "部落冲突_19.32.21.ipa"
   }
 }
