@@ -34338,5 +34338,25 @@
     "size": 576221483,
     "modified": "2026-12-30T12:05:26.61+08:00",
     "file_name": "部落冲突_19.32.21.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/小小勇士-1.17.5.ipa": {
+    "bundle_id": "com.nlabsoft.defense.tinywarriors",
+    "version": "1.17.5",
+    "build": "266",
+    "name": "Tiny Warriors",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/游戏ipa/6/小小勇士-1.17.5.ipa",
+    "size": 167139887,
+    "modified": "2026-12-30T15:08:00.372+08:00",
+    "file_name": "小小勇士-1.17.5.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/iPlayer_2.1.8.ipa": {
+    "bundle_id": "com.kang.iPlayer.swift",
+    "version": "2.1.8",
+    "build": "61",
+    "name": "iPlayer",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/iPlayer_2.1.8.ipa",
+    "size": 16794967,
+    "modified": "2026-12-30T16:45:22.553+08:00",
+    "file_name": "iPlayer_2.1.8.ipa"
   }
 }
