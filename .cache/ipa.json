@@ -34358,5 +34358,125 @@
     "size": 16794967,
     "modified": "2026-12-30T16:45:22.553+08:00",
     "file_name": "iPlayer_2.1.8.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet_0.4.7-181_仅支持27.0-27.2.1.ipa": {
+    "bundle_id": "com.huami.facet",
+    "version": "0.4.7",
+    "build": "8",
+    "name": "Facet",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Facet_0.4.7-181_仅支持27.0-27.2.1.ipa",
+    "size": 4242849,
+    "modified": "2026-12-31T08:18:17.138+08:00",
+    "file_name": "Facet_0.4.7-181_仅支持27.0-27.2.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Cyanide-2.0.10-beta8.ipa": {
+    "bundle_id": "com.zeroxjf.ios-cyanide1",
+    "version": "2.0.10",
+    "build": "2000010",
+    "name": "Cyanide Terminus",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Cyanide-2.0.10-beta8.ipa",
+    "size": 8261975,
+    "modified": "2026-12-31T08:32:33.678+08:00",
+    "file_name": "Cyanide-2.0.10-beta8.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/小红书_9.61.2.ipa": {
+    "bundle_id": "com.xingin.discover",
+    "version": "9.61.2",
+    "build": "9612801",
+    "name": "小红书",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/小红书_9.61.2.ipa",
+    "size": 214857633,
+    "modified": "2026-12-31T08:32:51.184+08:00",
+    "file_name": "小红书_9.61.2.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/支付宝_12.12.68.ipa": {
+    "bundle_id": "com.alipay.iphoneclient",
+    "version": "12.12.68",
+    "build": "12.12.68.6000",
+    "name": "支付宝",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/支付宝_12.12.68.ipa",
+    "size": 187479979,
+    "modified": "2026-12-31T08:16:37.158+08:00",
+    "file_name": "支付宝_12.12.68.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/扫描全能王_7.32.0.ipa": {
+    "bundle_id": "com.intsig.CamScannerLite",
+    "version": "7.32.0",
+    "build": "7.32.0.2612172122",
+    "name": "扫描全能王",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/扫描全能王_7.32.0.ipa",
+    "size": 210845179,
+    "modified": "2026-12-31T08:17:11.521+08:00",
+    "file_name": "扫描全能王_7.32.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/SOUL_6.47.0.ipa": {
+    "bundle_id": "com.soulapp.cn",
+    "version": "6.47.0",
+    "build": "261217214900",
+    "name": "SOUL",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/SOUL_6.47.0.ipa",
+    "size": 224531537,
+    "modified": "2026-12-31T08:39:00.77+08:00",
+    "file_name": "SOUL_6.47.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.80.ipa": {
+    "bundle_id": "com.taobao.fleamarket",
+    "version": "7.29.80",
+    "build": "61669175",
+    "name": "闲鱼",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/闲鱼_7.29.80.ipa",
+    "size": 174688534,
+    "modified": "2026-12-31T08:32:35.466+08:00",
+    "file_name": "闲鱼_7.29.80.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/红果漫剧_7.5.1.ipa": {
+    "bundle_id": "com.kylin.readnew",
+    "version": "7.5.1",
+    "build": "7.5.1.32",
+    "name": "红果漫剧",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/红果漫剧_7.5.1.ipa",
+    "size": 366365449,
+    "modified": "2026-12-31T08:22:15.064+08:00",
+    "file_name": "红果漫剧_7.5.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.7.0.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme",
+    "version": "41.7.0",
+    "build": "417015",
+    "name": "抖音",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音_41.7.0.ipa",
+    "size": 715530571,
+    "modified": "2026-12-31T08:39:26.342+08:00",
+    "file_name": "抖音_41.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音Pro_41.7.0.ipa": {
+    "bundle_id": "com.ss.iphone.ugc.Aweme😡",
+    "version": "41.7.0",
+    "build": "417015",
+    "name": "抖音Pro",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/抖音Pro_41.7.0.ipa",
+    "size": 718045294,
+    "modified": "2026-12-31T08:32:32.93+08:00",
+    "file_name": "抖音Pro_41.7.0.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/DJ串烧集_2.7.1.ipa": {
+    "bundle_id": "com.lanhaizhixing.chuanShaoJi",
+    "version": "2.7.1",
+    "build": "271",
+    "name": "DJ串烧集",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/DJ串烧集_2.7.1.ipa",
+    "size": 76818581,
+    "modified": "2026-12-31T08:16:37.063+08:00",
+    "file_name": "DJ串烧集_2.7.1.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/Walli_2.0.23.ipa": {
+    "bundle_id": "com.stanga.projectKu",
+    "version": "2.0.23",
+    "build": "18",
+    "name": "Walli",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/Walli_2.0.23.ipa",
+    "size": 101658225,
+    "modified": "2026-12-31T08:16:22.782+08:00",
+    "file_name": "Walli_2.0.23.ipa"
   }
 }
