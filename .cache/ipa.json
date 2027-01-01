@@ -34998,5 +34998,25 @@
     "size": 904616426,
     "modified": "2027-01-01T00:55:07.509+08:00",
     "file_name": "欲望之城_6.45.0_骨骼绘制等多种绘制.ipa"
+  },
+  "/苹果应用 - Appstore apps/现代战舰_0.112.0_无敌秒杀_移动速度调节_攻击速度调节_无限子弹等.ipa": {
+    "bundle_id": "com.Shooter.ModernWarships",
+    "version": "0.112.0",
+    "build": "11200",
+    "name": "Modern Warships",
+    "path": "/苹果应用 - Appstore apps/现代战舰_0.112.0_无敌秒杀_移动速度调节_攻击速度调节_无限子弹等.ipa",
+    "size": 2849277580,
+    "modified": "2027-01-01T01:11:30.571+08:00",
+    "file_name": "现代战舰_0.112.0_无敌秒杀_移动速度调节_攻击速度调节_无限子弹等.ipa"
+  },
+  "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开wx精简LC版1228.ipa": {
+    "bundle_id": "com.tencent.wx",
+    "version": "8.0.80",
+    "build": "8.0.80.34",
+    "name": "微信",
+    "path": "/微信多开 - WeChat multi-open/8.0.80/微信8.0.80多开wx精简LC版1228.ipa",
+    "size": 482340708,
+    "modified": "2027-01-01T00:46:33.946+08:00",
+    "file_name": "微信8.0.80多开wx精简LC版1228.ipa"
   }
 }
