@@ -7,13 +7,116 @@
   "headerURL": "https://github.com/honlam6.png",
   "tintColor": "#6385ef",
   "featuredApps": [
-    "com.Shooter.ModernWarships",
-    "com.tencent.xin",
-    "com.tencent.qy.xin",
-    "com.tencent.wx",
-    "gg.oneupgames.ggclient"
+    "com.bilibili.heaven",
+    "com.levelinfinite.sgameGlobal",
+    "com.sm.widget",
+    "com.zerone.hidesktop",
+    "com.meitu.action"
   ],
   "apps": [
+    {
+      "name": "炽焰天穹",
+      "bundleIdentifier": "com.bilibili.heaven",
+      "developerName": "App Shelf",
+      "subtitle": "炽焰天穹_6.10.1_无敌秒杀_速度调节等.ipa",
+      "localizedDescription": "炽焰天穹_6.10.1_无敌秒杀_速度调节等.ipa",
+      "iconURL": "https://github.com/honlam6.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "6.10.1",
+          "buildVersion": "11",
+          "date": "2027-01-02",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%82%BD%E7%84%B0%E5%A4%A9%E7%A9%B9_6.10.1_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80_%E9%80%9F%E5%BA%A6%E8%B0%83%E8%8A%82%E7%AD%89.ipa",
+          "size": 1298709649,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Honor of Kings",
+      "bundleIdentifier": "com.levelinfinite.sgameGlobal",
+      "developerName": "App Shelf",
+      "subtitle": "王者国际版_12.2.1012_透视自瞄_解锁所有皮肤，自动技能功能等.ipa",
+      "localizedDescription": "王者国际版_12.2.1012_透视自瞄_解锁所有皮肤，自动技能功能等.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.levelinfinite.sgameGlobal.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "12.2.1012",
+          "buildVersion": "2",
+          "date": "2027-01-02",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E8%80%85%E5%9B%BD%E9%99%85%E7%89%88_12.2.1012_%E9%80%8F%E8%A7%86%E8%87%AA%E7%9E%84_%E8%A7%A3%E9%94%81%E6%89%80%E6%9C%89%E7%9A%AE%E8%82%A4%EF%BC%8C%E8%87%AA%E5%8A%A8%E6%8A%80%E8%83%BD%E5%8A%9F%E8%83%BD%E7%AD%89.ipa",
+          "size": 480416165,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "12.2.1012",
+          "buildVersion": "2",
+          "date": "2027-01-01",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E8%80%85%E5%9B%BD%E9%99%85%E7%89%88_12.2.1012_%E5%B0%8F%E5%9C%B0%E5%9B%BE%E9%9B%B7%E8%BE%BE_%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E8%8B%B1%E9%9B%84%E6%8A%80%E8%83%BD%E8%87%AA%E7%9E%84%E7%AD%89.ipa",
+          "size": 480225091,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Colorful Widget",
+      "bundleIdentifier": "com.sm.widget",
+      "developerName": "App Shelf",
+      "subtitle": "Colorful Widget_19.6.0_解锁会员_桌面主题万能壁纸图标.ipa",
+      "localizedDescription": "Colorful Widget_19.6.0_解锁会员_桌面主题万能壁纸图标.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.sm.widget.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "19.6.0",
+          "buildVersion": "1085",
+          "date": "2027-01-02",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FColorful%20Widget_19.6.0_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%A1%8C%E9%9D%A2%E4%B8%BB%E9%A2%98%E4%B8%87%E8%83%BD%E5%A3%81%E7%BA%B8%E5%9B%BE%E6%A0%87.ipa",
+          "size": 410607854,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "iScreen",
+      "bundleIdentifier": "com.zerone.hidesktop",
+      "developerName": "App Shelf",
+      "subtitle": "我的桌面·iScreen_5.1.51_解锁会员_桌面主题万能壁纸图标.ipa",
+      "localizedDescription": "我的桌面·iScreen_5.1.51_解锁会员_桌面主题万能壁纸图标.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.zerone.hidesktop.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "5.1.51",
+          "buildVersion": "5",
+          "date": "2027-01-02",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%88%91%E7%9A%84%E6%A1%8C%E9%9D%A2%C2%B7iScreen_5.1.51_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E6%A1%8C%E9%9D%A2%E4%B8%BB%E9%A2%98%E4%B8%87%E8%83%BD%E5%A3%81%E7%BA%B8%E5%9B%BE%E6%A0%87.ipa",
+          "size": 368014519,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
+    {
+      "name": "Action",
+      "bundleIdentifier": "com.meitu.action",
+      "developerName": "App Shelf",
+      "subtitle": "开拍_4.5.00_解锁会员_巨魔专用.ipa",
+      "localizedDescription": "开拍_4.5.00_解锁会员_巨魔专用.ipa",
+      "iconURL": "https://appshelf-egm.pages.dev/icons/com.meitu.action.png",
+      "tintColor": "#6385ef",
+      "versions": [
+        {
+          "version": "4.5.00",
+          "buildVersion": "9440",
+          "date": "2027-01-02",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%BC%80%E6%8B%8D_4.5.00_%E8%A7%A3%E9%94%81%E4%BC%9A%E5%91%98_%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8.ipa",
+          "size": 157282920,
+          "minOSVersion": "14.0"
+        }
+      ]
+    },
     {
       "name": "Modern Warships",
       "bundleIdentifier": "com.Shooter.ModernWarships",
@@ -5414,25 +5517,6 @@
       ]
     },
     {
-      "name": "Honor of Kings",
-      "bundleIdentifier": "com.levelinfinite.sgameGlobal",
-      "developerName": "App Shelf",
-      "subtitle": "王者国际版_12.2.1012_小地图雷达_自动识别英雄技能自瞄等.ipa",
-      "localizedDescription": "王者国际版_12.2.1012_小地图雷达_自动识别英雄技能自瞄等.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.levelinfinite.sgameGlobal.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "12.2.1012",
-          "buildVersion": "2",
-          "date": "2027-01-01",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E7%8E%8B%E8%80%85%E5%9B%BD%E9%99%85%E7%89%88_12.2.1012_%E5%B0%8F%E5%9C%B0%E5%9B%BE%E9%9B%B7%E8%BE%BE_%E8%87%AA%E5%8A%A8%E8%AF%86%E5%88%AB%E8%8B%B1%E9%9B%84%E6%8A%80%E8%83%BD%E8%87%AA%E7%9E%84%E7%AD%89.ipa",
-          "size": 480225091,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
       "name": "劍與遠征",
       "bundleIdentifier": "com.lilithgame.hgame.ios.tw",
       "developerName": "App Shelf",
@@ -5898,14 +5982,6 @@
           "date": "2026-11-18",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.55_%E5%8E%BB%E6%B0%B4%E5%8D%B0.ipa",
           "size": 218354829,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "9.53",
-          "buildVersion": "9530833",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%B0%8F%E7%BA%A2%E4%B9%A6_9.53_%E5%8E%BB%E6%B0%B4%E5%8D%B0%2B%E6%B6%B2%E6%80%81%E7%8E%BB%E7%92%83.ipa",
-          "size": 213303678,
           "minOSVersion": "14.0"
         },
         {
@@ -7112,14 +7188,6 @@
           "date": "2026-12-13",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%9C%9F%E8%B1%86%E5%85%84%E5%BC%9F_1.3.430_%E5%85%A8%E5%8A%9F%E8%83%BD_%E6%97%A0%E9%99%90%E6%89%80%E6%9C%89%E8%B5%84%E6%BA%90%EF%BC%8C%E5%8C%85%E6%8B%AC%E6%8A%80%E8%83%BD%E7%82%B9%E7%AD%89.ipa",
           "size": 220314696,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.3.410",
-          "buildVersion": "1.3.410",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%9C%9F%E8%B1%86%E5%85%84%E5%BC%9F_1.3.410_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 213535321,
           "minOSVersion": "14.0"
         }
       ]
@@ -9020,14 +9088,6 @@
           "minOSVersion": "14.0"
         },
         {
-          "version": "1.84.1",
-          "buildVersion": "1.84.1.16211726",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E6%A8%A1%E6%8B%9F%E5%9F%8E%E5%B8%82_1.84.1_%E6%97%A0%E9%99%90%E8%B5%84%E6%BA%90.ipa",
-          "size": 271688572,
-          "minOSVersion": "14.0"
-        },
-        {
           "version": "1.83.3",
           "buildVersion": "1.83.3.15965422",
           "date": "2026-10-25",
@@ -9111,14 +9171,6 @@
           "date": "2026-11-10",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FCS2%E6%89%8B%E6%B8%B8_5.8.78_1.4.1_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
           "size": 1830224781,
-          "minOSVersion": "14.0"
-        },
-        {
-          "version": "1.4",
-          "buildVersion": "6",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2FCS2%E6%89%8B%E6%B8%B8_5.8.76_1.4_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 1762806488,
           "minOSVersion": "14.0"
         }
       ]
@@ -13248,25 +13300,6 @@
           "date": "2026-11-06",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%AD%94%E6%B3%95%E5%B7%A5%E8%89%BA_1.2.45_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80.ipa",
           "size": 769665386,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "向僵尸开炮",
-      "bundleIdentifier": "com.wiwi.azssx",
-      "developerName": "App Shelf",
-      "subtitle": "向僵尸开炮_500.0.0_全功能.ipa",
-      "localizedDescription": "向僵尸开炮_500.0.0_全功能.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.wiwi.azssx.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "500.0.0",
-          "buildVersion": "2",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E5%90%91%E5%83%B5%E5%B0%B8%E5%BC%80%E7%82%AE_500.0.0_%E5%85%A8%E5%8A%9F%E8%83%BD.ipa",
-          "size": 1878031723,
           "minOSVersion": "14.0"
         }
       ]

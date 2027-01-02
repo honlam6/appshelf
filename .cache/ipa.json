@@ -35018,5 +35018,55 @@
     "size": 482340708,
     "modified": "2027-01-01T00:46:33.946+08:00",
     "file_name": "微信8.0.80多开wx精简LC版1228.ipa"
+  },
+  "/苹果应用 - Appstore apps/炽焰天穹_6.10.1_无敌秒杀_速度调节等.ipa": {
+    "bundle_id": "com.bilibili.heaven",
+    "version": "6.10.1",
+    "build": "11",
+    "name": "炽焰天穹",
+    "path": "/苹果应用 - Appstore apps/炽焰天穹_6.10.1_无敌秒杀_速度调节等.ipa",
+    "size": 1298709649,
+    "modified": "2027-01-02T08:38:01.911+08:00",
+    "file_name": "炽焰天穹_6.10.1_无敌秒杀_速度调节等.ipa"
+  },
+  "/苹果应用 - Appstore apps/我的桌面·iScreen_5.1.51_解锁会员_桌面主题万能壁纸图标.ipa": {
+    "bundle_id": "com.zerone.hidesktop",
+    "version": "5.1.51",
+    "build": "5",
+    "name": "iScreen",
+    "path": "/苹果应用 - Appstore apps/我的桌面·iScreen_5.1.51_解锁会员_桌面主题万能壁纸图标.ipa",
+    "size": 368014519,
+    "modified": "2027-01-02T08:36:19.085+08:00",
+    "file_name": "我的桌面·iScreen_5.1.51_解锁会员_桌面主题万能壁纸图标.ipa"
+  },
+  "/苹果应用 - Appstore apps/王者国际版_12.2.1012_透视自瞄_解锁所有皮肤，自动技能功能等.ipa": {
+    "bundle_id": "com.levelinfinite.sgameGlobal",
+    "version": "12.2.1012",
+    "build": "2",
+    "name": "Honor of Kings",
+    "path": "/苹果应用 - Appstore apps/王者国际版_12.2.1012_透视自瞄_解锁所有皮肤，自动技能功能等.ipa",
+    "size": 480416165,
+    "modified": "2027-01-02T08:37:03.083+08:00",
+    "file_name": "王者国际版_12.2.1012_透视自瞄_解锁所有皮肤，自动技能功能等.ipa"
+  },
+  "/苹果应用 - Appstore apps/Colorful Widget_19.6.0_解锁会员_桌面主题万能壁纸图标.ipa": {
+    "bundle_id": "com.sm.widget",
+    "version": "19.6.0",
+    "build": "1085",
+    "name": "Colorful Widget",
+    "path": "/苹果应用 - Appstore apps/Colorful Widget_19.6.0_解锁会员_桌面主题万能壁纸图标.ipa",
+    "size": 410607854,
+    "modified": "2027-01-02T08:36:36.203+08:00",
+    "file_name": "Colorful Widget_19.6.0_解锁会员_桌面主题万能壁纸图标.ipa"
+  },
+  "/苹果应用 - Appstore apps/开拍_4.5.00_解锁会员_巨魔专用.ipa": {
+    "bundle_id": "com.meitu.action",
+    "version": "4.5.00",
+    "build": "9440",
+    "name": "Action",
+    "path": "/苹果应用 - Appstore apps/开拍_4.5.00_解锁会员_巨魔专用.ipa",
+    "size": 157282920,
+    "modified": "2027-01-02T08:34:56.341+08:00",
+    "file_name": "开拍_4.5.00_解锁会员_巨魔专用.ipa"
   }
 }
