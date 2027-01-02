@@ -8403,6 +8403,14 @@
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E7%90%83%E6%9C%AB%E6%97%A5%EF%BC%9A%E7%94%9F%E5%AD%98%E4%B9%8B%E6%88%98_1.50.0.ipa",
           "size": 1044991195,
           "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.49.9",
+          "buildVersion": "943",
+          "date": "2026-07-14",
+          "downloadURL": "https://pan.qlam.cc/d/%2F%E5%85%A8%E7%90%83%E8%B5%84%E6%BA%90%20-%20Global%20resources%2F%E6%9E%9C%E7%B2%89%E7%8C%AB%E7%BD%91%E7%9B%98%2Fipa%E5%88%86%E4%BA%AB%2F%E6%B8%B8%E6%88%8Fipa%2F4%2F%E5%9C%B0%E7%90%83%E6%9C%AB%E6%97%A5%EF%BC%9A%E7%94%9F%E5%AD%98%E4%B9%8B%E6%88%98_1.49.9.ipa",
+          "size": 1036172106,
+          "minOSVersion": "14.0"
         }
       ]
     },
@@ -13292,25 +13300,6 @@
           "date": "2026-11-08",
           "downloadURL": "https://pan.qlam.cc/d/%2F%E5%B7%A8%E9%AD%94%E5%95%86%E5%BA%97%20-%20TrollStore%2FFilza_5.0.1_%E5%B7%A8%E9%AD%94%E4%B8%93%E7%94%A8_%E5%AE%98%E6%96%B9%E6%AD%A3%E7%89%88%EF%BC%8C%E6%B2%A1%E6%9C%89%E7%A0%B4%E8%A7%A3_%E4%B8%8D%E6%94%AF%E6%8C%81%20UrlScheme%20%E8%B7%B3%E8%BD%AC%EF%BC%8C%E9%80%82%E5%90%88%E5%AE%B9%E6%98%93%E8%A2%AB%E6%A3%80%E6%B5%8B%E7%9A%84%E5%9C%BA%E6%99%AF.ipa",
           "size": 20287776,
-          "minOSVersion": "14.0"
-        }
-      ]
-    },
-    {
-      "name": "魔法工艺",
-      "bundleIdentifier": "com.bilibili.mfgy",
-      "developerName": "App Shelf",
-      "subtitle": "魔法工艺_1.2.45_无敌秒杀.ipa",
-      "localizedDescription": "魔法工艺_1.2.45_无敌秒杀.ipa",
-      "iconURL": "https://appshelf-egm.pages.dev/icons/com.bilibili.mfgy.png",
-      "tintColor": "#6385ef",
-      "versions": [
-        {
-          "version": "1.2.45",
-          "buildVersion": "2",
-          "date": "2026-11-06",
-          "downloadURL": "https://pan.qlam.cc/d/%2F%E8%8B%B9%E6%9E%9C%E5%BA%94%E7%94%A8%20-%20Appstore%20apps%2F%E9%AD%94%E6%B3%95%E5%B7%A5%E8%89%BA_1.2.45_%E6%97%A0%E6%95%8C%E7%A7%92%E6%9D%80.ipa",
-          "size": 769665386,
           "minOSVersion": "14.0"
         }
       ]
