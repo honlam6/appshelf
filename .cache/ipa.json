@@ -35068,5 +35068,15 @@
     "size": 157282920,
     "modified": "2027-01-02T08:34:56.341+08:00",
     "file_name": "开拍_4.5.00_解锁会员_巨魔专用.ipa"
+  },
+  "/全球资源 - Global resources/果粉猫网盘/ipa分享/美团外卖商家版_7.50.1.ipa": {
+    "bundle_id": "com.meituan.itakeawaybiz1",
+    "version": "7.50.1",
+    "build": "38182",
+    "name": "美团外卖商家版",
+    "path": "/全球资源 - Global resources/果粉猫网盘/ipa分享/美团外卖商家版_7.50.1.ipa",
+    "size": 168209953,
+    "modified": "2027-01-02T18:42:46.129+08:00",
+    "file_name": "美团外卖商家版_7.50.1.ipa"
   }
 }
